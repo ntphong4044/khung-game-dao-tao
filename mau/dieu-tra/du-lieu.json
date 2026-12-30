@@ -1,0 +1,452 @@
+{
+ "kieu": "dieu-tra",
+ "tieuDe": "Cú ngã lúc 14:20",
+ "boiCanh": "Một nhân viên kho bị xe nâng quẹt ngã. Ai cũng nói mình làm đúng. Bạn có buổi chiều để tìm ra chuyện gì thật sự đã xảy ra.",
+ "nutBatDau": "Nhận vụ này",
+ "vuViec": "14:20, xe nâng của Tài quẹt ngã anh Phúc ở lối số 2. Anh Phúc trật cổ tay. Tìm nguyên nhân, đừng tìm người để đổ lỗi.",
+ "uyTin": 6,
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật",
+ "nguoiGiao": {
+  "ten": "Chị Mai",
+  "vai": "giám đốc kho",
+  "loi": "“Tôi cần sự thật trước 6 giờ. Đừng mang về cho tôi một câu do bất cẩn.”",
+  "ao": "#7a2f45",
+  "kieuToc": "dai",
+  "toc": "#2b2320",
+  "nen": "#dcd3cf"
+ },
+ "canh": [
+  {
+   "id": "kho",
+   "ten": "Lối số 2",
+   "t": "Hiện trường còn giữ nguyên. Chạm vào thứ bạn thấy đáng ngờ.",
+   "anhCanh": {
+    "anh": "kho.svg"
+   },
+   "vat": [
+    {
+     "id": "nuoc",
+     "x": 29.4,
+     "y": 84.5,
+     "w": 15.6,
+     "h": 9.0,
+     "ten": "Vũng nước giữa lối xe",
+     "thay": "Nước đọng thành vũng, không có biển cảnh báo.",
+     "vi": "Sàn ướt mà không ai đặt biển, xe phanh không ăn.",
+     "muc": "2.1",
+     "cau": "Sàn ướt phải đặt biển cảnh báo ngay và lau khô trong 15 phút.",
+     "giu": true
+    },
+    {
+     "id": "phanh",
+     "x": 45.9,
+     "y": 78.5,
+     "w": 15.3,
+     "h": 17.5,
+     "ten": "Hai vệt phanh dài",
+     "thay": "Vệt đen kéo dài gần 4 mét, cong về phía lối đi bộ.",
+     "vi": "Chạy 5 km/h thì không để lại vệt dài như vậy.",
+     "muc": "1.3",
+     "cau": "Xe nâng chạy tối đa 5 km/h trong kho.",
+     "giu": true
+    },
+    {
+     "id": "thung",
+     "x": 80.6,
+     "y": 50.0,
+     "w": 11.9,
+     "h": 26.0,
+     "ten": "Thùng hàng trên lối đi bộ",
+     "thay": "Hai thùng chắn ngang vạch dành cho người đi bộ.",
+     "vi": "Người đi bộ bị ép phải bước ra lối xe.",
+     "muc": "2.2",
+     "cau": "Lối đi bộ trong kho không được để hàng, dù chỉ tạm thời.",
+     "giu": true
+    },
+    {
+     "id": "binh",
+     "x": 29.4,
+     "y": 39.0,
+     "w": 4.4,
+     "h": 15.0,
+     "ten": "Bình chữa cháy",
+     "thay": "Bình treo trên cột, kim đồng hồ ở vạch xanh.",
+     "vi": "Bình đặt đúng chỗ, không dính tới vụ này.",
+     "muc": "2.3",
+     "cau": "Bình chữa cháy treo đúng chỗ, không bị che."
+    },
+    {
+     "id": "mu",
+     "x": 66.9,
+     "y": 31.5,
+     "w": 5.6,
+     "h": 5.2,
+     "ten": "Mũ bảo hộ trên giá",
+     "thay": "Một chiếc mũ treo ngay ngắn.",
+     "vi": "Mũ dự phòng treo đúng nơi quy định.",
+     "muc": "3.1",
+     "cau": "Vào kho phải đội mũ bảo hộ, hết ca treo lại trên giá."
+    }
+   ]
+  },
+  {
+   "id": "phong",
+   "ten": "Phòng điều phối",
+   "t": "Nơi giao chìa khóa, ghi sổ và nhận tin báo.",
+   "anhCanh": {
+    "anh": "dieu-phoi.svg"
+   },
+   "tro": {
+    "kieu": "sap-xep",
+    "thoiGian": 70,
+    "tieuDe": "Dựng lại buổi chiều",
+    "boiCanh": "Phòng khóa cửa. Bảo vệ chỉ mở khi bạn kể đúng trình tự mọi việc theo camera.",
+    "quyTrinh": [
+     {
+      "ten": "Theo camera lối số 2",
+      "canh": "Việc nào xảy ra trước?",
+      "muc": "2.1",
+      "cau": "Sàn ướt phải đặt biển cảnh báo ngay và lau khô trong 15 phút.",
+      "buoc": [
+       {
+        "t": "Máy lạnh bắt đầu rò nước"
+       },
+       {
+        "t": "Có người gọi báo phòng điều phối",
+        "som": "Nước chưa rò thì chưa có gì để báo."
+       },
+       {
+        "t": "Hai thùng hàng được đặt lên lối đi bộ",
+        "som": "Camera cho thấy cuộc gọi diễn ra trước."
+       },
+       {
+        "t": "Anh Phúc bước ra lối xe",
+        "som": "Lúc này lối đi bộ vẫn còn trống."
+       },
+       {
+        "t": "Xe nâng phanh gấp",
+        "som": "Trên lối xe chưa có ai."
+       }
+      ]
+     }
+    ]
+   },
+   "vat": [
+    {
+     "id": "the",
+     "x": 5.9,
+     "y": 24.5,
+     "w": 29.4,
+     "h": 7.2,
+     "ten": "Thẻ lái của Tài",
+     "thay": "Dòng ghi tên Tài: hết hạn ngày 12/11.",
+     "vi": "Hết hạn hơn một tháng mà vẫn được giao xe.",
+     "muc": "1.2",
+     "cau": "Chỉ người có thẻ lái còn hạn mới được lái xe nâng.",
+     "giu": true
+    },
+    {
+     "id": "so",
+     "x": 18.8,
+     "y": 52.0,
+     "w": 18.8,
+     "h": 12.0,
+     "ten": "Sổ kiểm tra xe",
+     "thay": "Hôm qua Tài có ký. Dòng hôm nay để trống.",
+     "vi": "Xe chưa kiểm tra mà vẫn chạy.",
+     "muc": "1.1",
+     "cau": "Đầu mỗi ca phải kiểm tra xe nâng và ký sổ. Chưa ký thì không được nổ máy.",
+     "giu": true
+    },
+    {
+     "id": "giay",
+     "x": 47.5,
+     "y": 52.0,
+     "w": 13.4,
+     "h": 12.0,
+     "ten": "Mẩu giấy ghi lúc 13:40",
+     "thay": "“13:40, máy lạnh rò nước, lối số 2.”",
+     "vi": "Phòng điều phối biết trước 40 phút.",
+     "muc": "2.1",
+     "cau": "Sàn ướt phải đặt biển cảnh báo ngay và lau khô trong 15 phút.",
+     "giu": true
+    },
+    {
+     "id": "lich",
+     "x": 42.5,
+     "y": 11.0,
+     "w": 20.6,
+     "h": 26.0,
+     "ten": "Lịch phân ca",
+     "thay": "Lịch tuần, ca chiều nay có Tài và Phúc.",
+     "vi": "Lịch dán đúng chỗ, không có gì lạ.",
+     "muc": "3.2",
+     "cau": "Lịch phân ca phải dán ở phòng điều phối."
+    },
+    {
+     "id": "coc",
+     "x": 65.6,
+     "y": 56.0,
+     "w": 6.1,
+     "h": 8.0,
+     "ten": "Cốc cà phê",
+     "thay": "Cốc còn nửa, đã nguội.",
+     "vi": "Uống cà phê ở đây không trái quy định nào.",
+     "muc": "3.2",
+     "cau": "Lịch phân ca phải dán ở phòng điều phối."
+    }
+   ]
+  }
+ ],
+ "nhanChung": [
+  {
+   "id": "tai",
+   "ten": "Tài",
+   "vai": "lái xe nâng",
+   "ao": "#d98324",
+   "kieuToc": "ngan",
+   "nen": "#cfd8d6",
+   "chao": "Tôi lái 5 năm rồi, chưa từng đụng ai.",
+   "khai": [
+    {
+     "id": "t1",
+     "t": "Đầu ca tôi kiểm tra xe đầy đủ rồi mới chạy.",
+     "sai": {
+      "ten": "Chạy xe chưa kiểm tra",
+      "muc": "1.1",
+      "cau": "Đầu mỗi ca phải kiểm tra xe nâng và ký sổ. Chưa ký thì không được nổ máy.",
+      "bang": [
+       "so"
+      ],
+      "vi": "Dòng hôm nay trong sổ để trống.",
+      "lo": {
+       "t": "Tôi vội nên bỏ qua. Phanh kêu từ sáng mà tôi nghĩ ráng được.",
+       "id": "phanhkeu",
+       "ten": "Lời khai: phanh kêu từ sáng"
+      }
+     }
+    },
+    {
+     "id": "t2",
+     "t": "Tôi chạy rất chậm, đúng tốc độ trong kho.",
+     "sai": {
+      "ten": "Chạy quá tốc độ",
+      "muc": "1.3",
+      "cau": "Xe nâng chạy tối đa 5 km/h trong kho.",
+      "bang": [
+       "phanh"
+      ],
+      "vi": "Vệt phanh dài gần 4 mét không thể có ở tốc độ 5 km/h.",
+      "lo": {
+       "t": "Tôi đang trễ hai chuyến. Tôi có đi nhanh hơn một chút."
+      }
+     }
+    },
+    {
+     "id": "t3",
+     "t": "Anh Phúc bước ra đột ngột, tôi phanh ngay lập tức."
+    }
+   ]
+  },
+  {
+   "id": "hanh",
+   "ten": "Hạnh",
+   "vai": "điều phối",
+   "ao": "#2f6f86",
+   "kieuToc": "dai",
+   "toc": "#4a2f22",
+   "nen": "#e6dcc6",
+   "chao": "Chiều nay điện thoại reo không ngừng.",
+   "khai": [
+    {
+     "id": "h1",
+     "t": "Không ai báo tôi là sàn đang ướt.",
+     "sai": {
+      "ten": "Biết sàn ướt mà không xử lý",
+      "muc": "2.1",
+      "cau": "Sàn ướt phải đặt biển cảnh báo ngay và lau khô trong 15 phút.",
+      "bang": [
+       "giay",
+       "nuoc"
+      ],
+      "vi": "Mẩu giấy ở bàn ghi rõ 13:40, máy lạnh rò nước ở lối số 2.",
+      "lo": {
+       "t": "Tôi có ghi lại, định gọi tạp vụ rồi quên mất."
+      }
+     }
+    },
+    {
+     "id": "h2",
+     "t": "Tôi giao chìa khóa cho người có thẻ lái đàng hoàng.",
+     "sai": {
+      "ten": "Giao xe cho người hết hạn thẻ",
+      "muc": "1.2",
+      "cau": "Chỉ người có thẻ lái còn hạn mới được lái xe nâng.",
+      "bang": [
+       "the"
+      ],
+      "vi": "Thẻ của Tài hết hạn từ 12/11, bảng treo ngay sau lưng Hạnh.",
+      "lo": {
+       "t": "Tài quen mặt quá nên tôi không nhìn bảng.",
+       "id": "quenmat",
+       "ten": "Lời khai: giao chìa vì quen mặt"
+      }
+     }
+    },
+    {
+     "id": "h3",
+     "t": "14:25 tôi gọi y tế ngay khi nghe tin."
+    }
+   ]
+  },
+  {
+   "id": "phuc",
+   "ten": "Phúc",
+   "vai": "nhân viên kho, người bị ngã",
+   "ao": "#4e7a4a",
+   "kieuToc": "ngan",
+   "toc": "#1d1a18",
+   "nen": "#d8dfd0",
+   "da": "#d9a57c",
+   "chao": "Cổ tay tôi băng rồi. Mọi người cứ hỏi, tôi kể.",
+   "khai": [
+    {
+     "id": "p1",
+     "t": "Tôi đi đúng trên lối đi bộ từ đầu tới cuối.",
+     "sai": {
+      "ten": "Để hàng chắn lối đi bộ",
+      "muc": "2.2",
+      "cau": "Lối đi bộ trong kho không được để hàng, dù chỉ tạm thời.",
+      "bang": [
+       "thung"
+      ],
+      "vi": "Lối đi bộ bị hai thùng hàng chắn kín, không ai đi qua được.",
+      "lo": {
+       "t": "Tới chỗ hai cái thùng thì tôi phải bước ra ngoài. Tôi sợ bị nói là đi sai."
+      }
+     }
+    },
+    {
+     "id": "p2",
+     "t": "Tôi có đội mũ bảo hộ suốt ca."
+    }
+   ]
+  }
+ ],
+ "ketLuan": [
+  {
+   "hoi": "Vì sao anh Phúc lại đứng trên lối xe?",
+   "ten": "Để hàng chắn lối đi bộ",
+   "muc": "2.2",
+   "cau": "Lối đi bộ trong kho không được để hàng, dù chỉ tạm thời.",
+   "bang": [
+    "thung"
+   ],
+   "chon": [
+    {
+     "t": "Lối đi bộ bị hàng chắn",
+     "dung": true,
+     "vi": "Không còn đường nào khác để đi."
+    },
+    {
+     "t": "Anh Phúc muốn đi tắt cho nhanh",
+     "vi": "Lối đi bộ mới là đường ngắn hơn, nếu nó trống."
+    },
+    {
+     "t": "Anh Phúc không để ý vạch kẻ",
+     "vi": "Anh biết có vạch, anh kể rõ chỗ phải bước ra."
+    }
+   ]
+  },
+  {
+   "hoi": "Vì sao Tài phanh mà xe không dừng kịp?",
+   "ten": "Sàn ướt không cảnh báo",
+   "muc": "2.1",
+   "cau": "Sàn ướt phải đặt biển cảnh báo ngay và lau khô trong 15 phút.",
+   "bang": [
+    "nuoc",
+    "phanh",
+    "giay",
+    "phanhkeu"
+   ],
+   "chon": [
+    {
+     "t": "Xe chạy nhanh trên sàn ướt",
+     "dung": true,
+     "vi": "Sàn trơn, tốc độ cao, phanh lại đang có vấn đề."
+    },
+    {
+     "t": "Tài mệt nên phản ứng quá chậm",
+     "vi": "Không có bằng chứng nào nói Tài mệt."
+    },
+    {
+     "t": "Xe chở hàng quá nặng",
+     "vi": "Càng xe lúc đó không có hàng."
+    }
+   ]
+  },
+  {
+   "hoi": "Đáng lẽ chiếc xe này bị chặn lại ở bước nào?",
+   "ten": "Chạy xe chưa kiểm tra",
+   "muc": "1.1",
+   "cau": "Đầu mỗi ca phải kiểm tra xe nâng và ký sổ. Chưa ký thì không được nổ máy.",
+   "bang": [
+    "so",
+    "phanhkeu",
+    "the",
+    "quenmat"
+   ],
+   "chon": [
+    {
+     "t": "Lúc giao chìa khóa đầu ca",
+     "dung": true,
+     "vi": "Sổ chưa ký, thẻ hết hạn, chỉ cần nhìn là thấy."
+    },
+    {
+     "t": "Lúc xe rẽ vào lối số 2",
+     "vi": "Tới lúc đó thì đã muộn."
+    },
+    {
+     "t": "Lúc bảo trì cuối tháng",
+     "vi": "Phanh kêu từ sáng nay, không đợi được tới cuối tháng."
+    }
+   ]
+  },
+  {
+   "hoi": "Đề xuất nào ngăn được chuyện này lặp lại?",
+   "ten": "Giao xe cho người hết hạn thẻ",
+   "muc": "1.2",
+   "cau": "Chỉ người có thẻ lái còn hạn mới được lái xe nâng.",
+   "bang": [
+    "the",
+    "so",
+    "quenmat"
+   ],
+   "chon": [
+    {
+     "t": "Chưa ký sổ, hết hạn thẻ: không giao chìa",
+     "dung": true,
+     "vi": "Chặn từ gốc, không phụ thuộc ai quen ai."
+    },
+    {
+     "t": "Phạt nặng Tài để cả kho cùng nhớ lâu",
+     "vi": "Phạt xong thì tuần sau vẫn có người lấy được chìa."
+    },
+    {
+     "t": "Nhắc mọi người cẩn thận hơn ở đầu giờ họp",
+     "vi": "Ai cũng tưởng mình đã cẩn thận rồi."
+    }
+   ]
+  }
+ ],
+ "ket": {
+  "tot": {
+   "tieu": "Tìm ra gốc rễ",
+   "t": "Chị Mai đọc báo cáo hai lần rồi gọi thợ lắp tủ chìa khóa có mã. Từ mai, chưa ký sổ thì tủ không mở."
+  },
+  "xau": {
+   "tieu": "Vụ án khép lại vội",
+   "t": "Báo cáo ghi “do bất cẩn”. Ba tuần sau, lối số 2 lại có người ngã."
+  }
+ }
+}

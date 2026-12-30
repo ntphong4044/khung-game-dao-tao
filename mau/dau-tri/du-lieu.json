@@ -1,0 +1,636 @@
+{
+ "kieu": "dau-tri",
+ "tieuDe": "Quầy khó nhất cửa hàng",
+ "boiCanh": "Ngày đầu bạn đứng quầy chăm sóc khách của một cửa hàng điện máy. Trên tầng cao nhất có một vị khách mà ai cũng né.",
+ "nutBatDau": "Mở quầy",
+ "uyTin": 60,
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật",
+ "nguoiChoi": {
+  "ten": "Bạn",
+  "vai": "nhân viên mới",
+  "loi": "Trong tay có sáu quy định đã thuộc. Gặp càng nhiều khách, bạn càng gom được thêm.",
+  "ao": "#2f7f86",
+  "kieuToc": "ngan",
+  "nen": "#d5e5e6"
+ },
+ "the": [
+  {
+   "id": "doi7",
+   "ten": "Đổi trong 7 ngày",
+   "t": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày.",
+   "muc": "1.1",
+   "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày.",
+   "co": true
+  },
+  {
+   "id": "hoadon",
+   "ten": "Tra số điện thoại",
+   "t": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng.",
+   "muc": "1.2",
+   "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng.",
+   "co": true
+  },
+  {
+   "id": "ngam",
+   "ten": "Vào nước không bảo hành",
+   "t": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí.",
+   "muc": "1.3",
+   "cau": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí.",
+   "co": true,
+   "suc": 10
+  },
+  {
+   "id": "muon",
+   "ten": "Cho mượn máy",
+   "t": "Sửa quá 3 ngày thì khách được mượn máy dùng tạm.",
+   "muc": "2.1",
+   "cau": "Sửa quá 3 ngày thì khách được mượn máy dùng tạm.",
+   "co": true
+  },
+  {
+   "id": "gia",
+   "ten": "Hoàn tiền chênh",
+   "t": "Mua xong giảm giá trong 5 ngày thì hoàn phần chênh.",
+   "muc": "2.2",
+   "cau": "Mua xong giảm giá trong 5 ngày thì hoàn phần chênh.",
+   "co": true
+  },
+  {
+   "id": "giao",
+   "ten": "Trễ thì miễn phí giao",
+   "t": "Giao trễ hẹn quá 2 giờ thì miễn phí giao hàng.",
+   "muc": "2.3",
+   "cau": "Giao trễ hẹn quá 2 giờ thì miễn phí giao hàng.",
+   "co": true
+  },
+  {
+   "id": "dulieu",
+   "ten": "Tự sao lưu trước",
+   "t": "Trước khi sửa, khách ký xác nhận đã sao lưu dữ liệu.",
+   "muc": "3.1",
+   "cau": "Trước khi sửa, khách ký xác nhận đã sao lưu dữ liệu.",
+   "suc": 13
+  },
+  {
+   "id": "tragop",
+   "ten": "Đọc đủ phí trả góp",
+   "t": "Tư vấn trả góp phải nói đủ lãi, phí và tổng tiền.",
+   "muc": "3.2",
+   "cau": "Tư vấn trả góp phải nói đủ lãi, phí và tổng tiền.",
+   "suc": 13
+  },
+  {
+   "id": "laplai",
+   "ten": "Lắp lại miễn phí",
+   "t": "Lắp đặt lỗi trong 30 ngày thì lắp lại miễn phí.",
+   "muc": "3.3",
+   "cau": "Lắp đặt lỗi trong 30 ngày thì lắp lại miễn phí.",
+   "suc": 13
+  },
+  {
+   "id": "quanly",
+   "ten": "Mời quản lý",
+   "t": "Yêu cầu vượt quyền thì mời quản lý trong 5 phút, không hứa thay.",
+   "muc": "4.1",
+   "cau": "Yêu cầu vượt quyền thì mời quản lý trong 5 phút, không hứa thay.",
+   "suc": 15,
+   "gia": 2
+  }
+ ],
+ "doiThu": [
+  {
+   "id": "hung",
+   "ten": "Anh Hùng",
+   "vai": "mua tai nghe hôm qua",
+   "mau": 50,
+   "ap": 12,
+   "ao": "#4e7a4a",
+   "kieuToc": "ngan",
+   "nen": "#d8dfd0",
+   "chao": "Bạn ơi, hôm qua mua, hôm nay hỏng. Tính sao đây?",
+   "thua": "Ừ, vậy được. Lần sau tôi lại ghé.",
+   "cau": [
+    {
+     "t": "Tai nghe mới mua hôm qua, một bên không có tiếng.",
+     "the": [
+      "doi7"
+     ],
+     "vi": "Lỗi nhà sản xuất, mới một ngày, đổi mới được ngay.",
+     "ten": "Hàng lỗi mới mua",
+     "muc": "1.1",
+     "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+    },
+    {
+     "t": "Tôi vứt hóa đơn rồi. Chắc hết cách rồi hả?",
+     "the": [
+      "hoadon"
+     ],
+     "vi": "Không cần hóa đơn giấy, số điện thoại là đủ.",
+     "ten": "Khách mất hóa đơn",
+     "muc": "1.2",
+     "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng."
+    },
+    {
+     "t": "Sáng nay thấy bên bạn giảm 200 nghìn. Tôi mua hớ à?",
+     "the": [
+      "gia"
+     ],
+     "vi": "Mới mua hôm qua, vẫn trong 5 ngày.",
+     "ten": "Giảm giá sau khi mua",
+     "muc": "2.2",
+     "cau": "Mua xong giảm giá trong 5 ngày thì hoàn phần chênh."
+    }
+   ]
+  },
+  {
+   "id": "thu",
+   "ten": "Cô Thu",
+   "vai": "đợi tủ lạnh từ sáng",
+   "mau": 66,
+   "ap": 14,
+   "ao": "#8a4b6b",
+   "kieuToc": "bui",
+   "toc": "#5c5552",
+   "nen": "#e6dcc6",
+   "chao": "Tôi xin nghỉ cả buổi để đợi cái tủ lạnh đấy!",
+   "thua": "Nói vậy từ đầu có phải hay không. Cảm ơn cháu.",
+   "cau": [
+    {
+     "t": "Hẹn 9 giờ mà 12 giờ chưa thấy ai. Tôi còn phải trả phí giao à?",
+     "the": [
+      "giao"
+     ],
+     "vi": "Trễ quá 2 giờ thì miễn phí giao hàng.",
+     "ten": "Giao hàng trễ",
+     "muc": "2.3",
+     "cau": "Giao trễ hẹn quá 2 giờ thì miễn phí giao hàng."
+    },
+    {
+     "t": "Tủ mới mà ngăn đá không đông. Mới mở hôm kia thôi.",
+     "the": [
+      "doi7"
+     ],
+     "vi": "Hai ngày, lỗi nhà sản xuất, được đổi mới.",
+     "ten": "Hàng lỗi mới mua",
+     "muc": "1.1",
+     "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+    },
+    {
+     "t": "Giấy tờ con trai tôi giữ, nó đi công tác rồi.",
+     "the": [
+      "hoadon"
+     ],
+     "vi": "Chỉ cần số điện thoại mua hàng.",
+     "ten": "Khách mất hóa đơn",
+     "muc": "1.2",
+     "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng."
+    },
+    {
+     "t": "Thợ lắp xong tủ kêu ầm ầm, chắc kê lệch.",
+     "the": [
+      "laplai"
+     ],
+     "vi": "Lỗi lắp đặt trong 30 ngày thì lắp lại miễn phí.",
+     "ten": "Lắp đặt lỗi",
+     "muc": "3.3",
+     "cau": "Lắp đặt lỗi trong 30 ngày thì lắp lại miễn phí."
+    }
+   ]
+  },
+  {
+   "id": "khoa",
+   "ten": "Khoa",
+   "vai": "sinh viên, máy tính rơi vào nước",
+   "mau": 70,
+   "ap": 14,
+   "ao": "#2456a6",
+   "kieuToc": "ngan",
+   "kinh": true,
+   "nen": "#cfe3ea",
+   "chao": "Em có bài phải nộp thứ Hai. Cứu em với!",
+   "thua": "Trời ơi, cảm ơn mọi người nhiều!",
+   "cau": [
+    {
+     "t": "Em làm đổ ly trà vào máy. Máy còn bảo hành mà, đúng không?",
+     "the": [
+      "ngam"
+     ],
+     "vi": "Vào nước thì không bảo hành, nhưng báo giá sửa miễn phí.",
+     "ten": "Máy vào nước",
+     "muc": "1.3",
+     "cau": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí."
+    },
+    {
+     "t": "Sửa cả tuần thì em lấy gì làm bài?",
+     "the": [
+      "muon"
+     ],
+     "vi": "Sửa quá 3 ngày thì được mượn máy.",
+     "ten": "Sửa lâu ngày",
+     "muc": "2.1",
+     "cau": "Sửa quá 3 ngày thì khách được mượn máy dùng tạm."
+    },
+    {
+     "t": "Trong máy có đồ án của em. Sửa xong có mất không?",
+     "the": [
+      "dulieu"
+     ],
+     "vi": "Sao lưu và ký xác nhận trước khi sửa.",
+     "ten": "Mất dữ liệu khi sửa",
+     "muc": "3.1",
+     "cau": "Trước khi sửa, khách ký xác nhận đã sao lưu dữ liệu."
+    },
+    {
+     "t": "Em mua bằng số của mẹ, không có hóa đơn gì hết.",
+     "the": [
+      "hoadon"
+     ],
+     "vi": "Tra bằng số điện thoại mua hàng là ra.",
+     "ten": "Khách mất hóa đơn",
+     "muc": "1.2",
+     "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng."
+    }
+   ]
+  },
+  {
+   "id": "ngan",
+   "ten": "Chị Ngân",
+   "vai": "kế toán, tính từng đồng",
+   "mau": 88,
+   "ap": 17,
+   "gian": "Chị Ngân lấy máy tính ra bấm.",
+   "ao": "#33363f",
+   "kieuToc": "dai",
+   "kinh": true,
+   "nen": "#dcd3cf",
+   "chao": "Tôi đọc kỹ lắm rồi mới tới đây. Đừng nói vòng vo.",
+   "thua": "Con số khớp rồi. Tôi ký.",
+   "cau": [
+    {
+     "t": "Trả góp 0 đồng mà cộng lại đắt hơn 1 triệu. Giải thích đi.",
+     "the": [
+      "tragop"
+     ],
+     "vi": "Phải nói đủ lãi, phí và tổng tiền.",
+     "ten": "Giấu phí trả góp",
+     "muc": "3.2",
+     "cau": "Tư vấn trả góp phải nói đủ lãi, phí và tổng tiền."
+    },
+    {
+     "t": "Tôi mua thứ Hai, thứ Tư giảm 500 nghìn. Tiền đó đâu?",
+     "the": [
+      "gia"
+     ],
+     "vi": "Trong 5 ngày thì hoàn phần chênh.",
+     "ten": "Giảm giá sau khi mua",
+     "muc": "2.2",
+     "cau": "Mua xong giảm giá trong 5 ngày thì hoàn phần chênh."
+    },
+    {
+     "t": "Hẹn 2 giờ, 5 giờ mới giao. Phí 80 nghìn tôi vẫn phải trả?",
+     "the": [
+      "giao"
+     ],
+     "vi": "Trễ quá 2 giờ thì miễn phí giao.",
+     "ten": "Giao hàng trễ",
+     "muc": "2.3",
+     "cau": "Giao trễ hẹn quá 2 giờ thì miễn phí giao hàng."
+    },
+    {
+     "t": "Máy in gửi sửa 5 ngày. Cả phòng tôi ngồi chơi à?",
+     "the": [
+      "muon"
+     ],
+     "vi": "Quá 3 ngày thì được mượn máy.",
+     "ten": "Sửa lâu ngày",
+     "muc": "2.1",
+     "cau": "Sửa quá 3 ngày thì khách được mượn máy dùng tạm."
+    },
+    {
+     "t": "Bạn giảm riêng cho tôi thêm 2 triệu đi, tôi mua 5 cái.",
+     "the": [
+      "quanly"
+     ],
+     "vi": "Vượt quyền thì mời quản lý, đừng hứa thay.",
+     "ten": "Hứa vượt quyền",
+     "muc": "4.1",
+     "cau": "Yêu cầu vượt quyền thì mời quản lý trong 5 phút, không hứa thay."
+    }
+   ]
+  },
+  {
+   "id": "long",
+   "ten": "Ông Long",
+   "vai": "khách quen 10 năm, đang phát trực tiếp",
+   "mau": 140,
+   "ap": 19,
+   "trum": true,
+   "gian": "Ông Long giơ điện thoại lên: “Cả nghìn người đang xem đây!”",
+   "ao": "#5a1f2b",
+   "kieuToc": "ngan",
+   "toc": "#8b8886",
+   "nen": "#c9cfd6",
+   "da": "#e5b48d",
+   "chao": "Mười năm tôi mua ở đây. Hôm nay tôi nói cho mọi người biết các bạn làm ăn thế nào!",
+   "thua": "Thôi được. Mọi người ơi, chỗ này xử lý đàng hoàng đấy.",
+   "cau": [
+    {
+     "t": "Ti vi 40 triệu, ba ngày đã sọc màn hình!",
+     "the": [
+      "doi7"
+     ],
+     "vi": "Ba ngày, lỗi nhà sản xuất, đổi mới.",
+     "ten": "Hàng lỗi mới mua",
+     "muc": "1.1",
+     "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+    },
+    {
+     "t": "Máy của tôi đi mưa về không lên nguồn. Bảo hành đi!",
+     "the": [
+      "ngam"
+     ],
+     "vi": "Vào nước thì không bảo hành, nói thẳng và báo giá sửa miễn phí.",
+     "ten": "Máy vào nước",
+     "muc": "1.3",
+     "cau": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí."
+    },
+    {
+     "t": "Sửa mười ngày! Mười ngày tôi xem bằng gì?",
+     "the": [
+      "muon"
+     ],
+     "vi": "Quá 3 ngày thì được mượn máy.",
+     "ten": "Sửa lâu ngày",
+     "muc": "2.1",
+     "cau": "Sửa quá 3 ngày thì khách được mượn máy dùng tạm."
+    },
+    {
+     "t": "Hôm qua hẹn sáng, tối mịt mới giao. Còn thu phí!",
+     "the": [
+      "giao"
+     ],
+     "vi": "Trễ quá 2 giờ thì miễn phí giao.",
+     "ten": "Giao hàng trễ",
+     "muc": "2.3",
+     "cau": "Giao trễ hẹn quá 2 giờ thì miễn phí giao hàng."
+    },
+    {
+     "t": "Tôi đòi đền gấp ba. Bạn quyết ngay trên sóng đi!",
+     "the": [
+      "quanly"
+     ],
+     "vi": "Không hứa thay, mời quản lý trong 5 phút.",
+     "ten": "Hứa vượt quyền",
+     "muc": "4.1",
+     "cau": "Yêu cầu vượt quyền thì mời quản lý trong 5 phút, không hứa thay."
+    },
+    {
+     "t": "Treo ti vi xong nó nghiêng một bên, nhìn đi!",
+     "the": [
+      "laplai"
+     ],
+     "vi": "Lắp lỗi trong 30 ngày thì lắp lại miễn phí.",
+     "ten": "Lắp đặt lỗi",
+     "muc": "3.3",
+     "cau": "Lắp đặt lỗi trong 30 ngày thì lắp lại miễn phí."
+    },
+    {
+     "t": "Hóa đơn tôi mất từ lâu. Định làm khó tôi hả?",
+     "the": [
+      "hoadon"
+     ],
+     "vi": "Tra số điện thoại là đủ.",
+     "ten": "Khách mất hóa đơn",
+     "muc": "1.2",
+     "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng."
+    }
+   ]
+  }
+ ],
+ "duong": [
+  [
+   {
+    "loai": "dau",
+    "doiThu": "hung"
+   }
+  ],
+  [
+   {
+    "loai": "hoc"
+   },
+   {
+    "loai": "luyen"
+   }
+  ],
+  [
+   {
+    "loai": "dau",
+    "doiThu": "thu"
+   },
+   {
+    "loai": "dau",
+    "doiThu": "khoa"
+   }
+  ],
+  [
+   {
+    "loai": "tro",
+    "ten": "Quầy đổi trả",
+    "tro": {
+     "kieu": "duyet-nhanh",
+     "thoiGian": 60,
+     "giayMoiThe": 11,
+     "tieuDe": "Quầy đổi trả lúc cao điểm",
+     "boiCanh": "Tám người xếp hàng. Ai được đổi mới, ai không, bạn quyết thật nhanh.",
+     "nhan": {
+      "trai": "Không đổi",
+      "phai": "Đổi mới"
+     },
+     "noiThat": "cua-hang",
+     "the": [
+      {
+       "noiDung": "Loa không lên tiếng",
+       "chiTiet": [
+        [
+         "Mua",
+         "2 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "phai",
+       "hauQua": "Trong 7 ngày, lỗi nhà sản xuất.",
+       "ten": "Loa không lên tiếng",
+       "muc": "1.1",
+       "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+      },
+      {
+       "noiDung": "Điện thoại rơi vào bồn nước",
+       "chiTiet": [
+        [
+         "Mua",
+         "3 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Vào nước"
+        ]
+       ],
+       "dung": "trai",
+       "hauQua": "Vào nước thì chỉ báo giá sửa.",
+       "ten": "Điện thoại rơi vào bồn nước",
+       "muc": "1.3",
+       "cau": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí."
+      },
+      {
+       "noiDung": "Nồi cơm không nóng",
+       "chiTiet": [
+        [
+         "Mua",
+         "10 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "trai",
+       "hauQua": "Quá 7 ngày, chuyển sang bảo hành.",
+       "ten": "Nồi cơm không nóng",
+       "muc": "1.1",
+       "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+      },
+      {
+       "noiDung": "Quạt gãy cánh từ trong hộp",
+       "chiTiet": [
+        [
+         "Mua",
+         "Hôm qua"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "phai",
+       "hauQua": "Lỗi có sẵn từ nhà máy.",
+       "ten": "Quạt gãy cánh từ trong hộp",
+       "muc": "1.1",
+       "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+      },
+      {
+       "noiDung": "Đồng hồ đọng hơi nước",
+       "chiTiet": [
+        [
+         "Mua",
+         "5 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Đeo đi bơi"
+        ]
+       ],
+       "dung": "trai",
+       "hauQua": "Vào nước không được đổi.",
+       "ten": "Đồng hồ đọng hơi nước",
+       "muc": "1.3",
+       "cau": "Máy vào nước không được bảo hành, nhưng được báo giá sửa miễn phí."
+      },
+      {
+       "noiDung": "Bàn phím liệt nút, mất hóa đơn",
+       "chiTiet": [
+        [
+         "Tra số điện thoại",
+         "Mua 4 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "phai",
+       "hauQua": "Mất hóa đơn vẫn tra được.",
+       "ten": "Bàn phím liệt nút, mất hóa đơn",
+       "muc": "1.2",
+       "cau": "Mất hóa đơn vẫn bảo hành được, tra bằng số điện thoại mua hàng."
+      },
+      {
+       "noiDung": "Ti vi sọc màn hình",
+       "chiTiet": [
+        [
+         "Mua",
+         "6 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "phai",
+       "hauQua": "Ngày thứ 6 vẫn trong hạn.",
+       "ten": "Ti vi sọc màn hình",
+       "muc": "1.1",
+       "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+      },
+      {
+       "noiDung": "Máy sấy cháy mùi khét",
+       "chiTiet": [
+        [
+         "Mua",
+         "8 ngày trước"
+        ],
+        [
+         "Lỗi",
+         "Nhà sản xuất"
+        ]
+       ],
+       "dung": "trai",
+       "hauQua": "Quá 7 ngày, nhận bảo hành.",
+       "ten": "Máy sấy cháy mùi khét",
+       "muc": "1.1",
+       "cau": "Hàng lỗi do nhà sản xuất được đổi mới trong 7 ngày."
+      }
+     ]
+    }
+   },
+   {
+    "loai": "nghi"
+   }
+  ],
+  [
+   {
+    "loai": "dau",
+    "doiThu": "ngan"
+   }
+  ],
+  [
+   {
+    "loai": "nghi"
+   },
+   {
+    "loai": "hoc"
+   },
+   {
+    "loai": "luyen"
+   }
+  ],
+  [
+   {
+    "loai": "dau",
+    "doiThu": "long"
+   }
+  ]
+ ],
+ "ket": {
+  "tot": {
+   "tieu": "Ông Long tắt máy quay",
+   "t": "Ông bắt tay bạn trước cả nghìn người xem. Chiều đó, cửa hàng có thêm 40 khách mới."
+  },
+  "xau": {
+   "tieu": "Hết uy tín",
+   "t": "Khách bỏ đi, đoạn phim lên mạng. Quản lý bảo bạn về đọc lại quy định rồi mai thử lại."
+  }
+ }
+}

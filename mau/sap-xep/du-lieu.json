@@ -1,0 +1,58 @@
+{
+ "kieu": "sap-xep",
+ "tieuDe": "Bàn giao xe mới",
+ "boiCanh": "Khách tới nhận chiếc xe điện đầu tiên của gia đình. Làm sai thứ tự là hỏng cả buổi giao xe.",
+ "nutBatDau": "Bắt đầu bàn giao",
+ "thoiGian": 80,
+ "quyTrinh": [
+  {
+   "ten": "Trước khi khách tới",
+   "muc": "1.1",
+   "cau": "Kiểm tra xe, sạc đủ pin, rửa xe rồi mới đưa ra khu bàn giao.",
+   "buoc": [
+    {
+     "t": "Kiểm tra xe theo phiếu"
+    },
+    {
+     "t": "Sạc pin lên ít nhất 80%",
+     "som": "Chưa kiểm tra mà sạc, có lỗi lại phải tháo ra làm lại."
+    },
+    {
+     "t": "Rửa xe và lau khô",
+     "som": "Rửa xong mới đem đi sạc và kiểm tra thì xe lại bẩn."
+    },
+    {
+     "t": "Đưa xe ra khu bàn giao",
+     "som": "Xe chưa sẵn sàng mà khách đã nhìn thấy."
+    }
+   ]
+  },
+  {
+   "ten": "Khi khách có mặt",
+   "muc": "2.2",
+   "cau": "Đối chiếu giấy tờ trước, khách xem xe xong mới ký, ký xong mới giao chìa khóa.",
+   "buoc": [
+    {
+     "t": "Đối chiếu giấy tờ của khách"
+    },
+    {
+     "t": "Cùng khách xem quanh xe",
+     "som": "Chưa biết có đúng người mua hay không."
+    },
+    {
+     "t": "Hướng dẫn sạc và phanh khẩn cấp",
+     "som": "Khách chưa xem xong xe thì khó tập trung nghe."
+    },
+    {
+     "t": "Khách ký biên bản",
+     "som": "Khách ký khi chưa xem, sau này dễ tranh cãi."
+    },
+    {
+     "t": "Trao chìa khóa",
+     "som": "Chưa ký mà giao chìa, có va quẹt thì không rõ ai chịu."
+    }
+   ]
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

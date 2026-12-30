@@ -1,0 +1,115 @@
+{
+ "kieu": "trac-nghiem",
+ "tieuDe": "Ca tối ở quầy lễ tân",
+ "boiCanh": "22 giờ, chỉ còn mình bạn ở quầy. Khách vẫn lần lượt tới với đủ kiểu yêu cầu.",
+ "nutBatDau": "Nhận ca",
+ "tim": 3,
+ "cauHoi": [
+  {
+   "canh": "Một người nói là chồng của khách phòng 1204 và xin thêm thẻ phòng. Tên người này không có trong đặt phòng.",
+   "ten": "Cấp thẻ phòng cho người lạ",
+   "muc": "2.1",
+   "cau": "Chỉ cấp thẻ phòng cho người có tên trong đặt phòng.",
+   "chon": [
+    {
+     "t": "Gọi lên phòng 1204 hỏi khách",
+     "vi": "Khách trong phòng xác nhận và xuống quầy thì mới xử lý tiếp.",
+     "dung": true
+    },
+    {
+     "t": "Xem căn cước rồi cấp thẻ",
+     "vi": "Căn cước chỉ cho biết người đó là ai, không cho biết khách phòng có đồng ý hay không."
+    },
+    {
+     "t": "Từ chối và mời ra khỏi sảnh",
+     "vi": "Có thể đó là người nhà thật. Bạn vừa làm mất lòng khách mà chưa kiểm tra gì."
+    }
+   ]
+  },
+  {
+   "canh": "Khách gọi xuống: phòng bên cạnh hát karaoke, con nhỏ không ngủ được.",
+   "ten": "Khách báo ồn ban đêm",
+   "muc": "3.4",
+   "cau": "Báo ồn sau 22 giờ phải có người lên kiểm tra trong 10 phút.",
+   "chon": [
+    {
+     "t": "Báo bảo vệ lên kiểm tra ngay",
+     "vi": "Có người lên tận nơi thì hai bên không phải tự nói chuyện với nhau.",
+     "dung": true
+    },
+    {
+     "t": "Đề nghị khách đổi sang phòng khác",
+     "vi": "Người bị làm phiền lại phải dọn đồ lúc nửa đêm, còn tiếng ồn vẫn ở đó."
+    },
+    {
+     "t": "Hẹn sáng mai nhắc phòng bên cạnh",
+     "vi": "Đêm nay cả nhà khách vẫn mất ngủ."
+    }
+   ]
+  },
+  {
+   "canh": "Dọn sảnh, bạn nhặt được một chiếc ví có tiền và giấy tờ của khách.",
+   "ten": "Nhặt được đồ của khách",
+   "muc": "4.2",
+   "cau": "Đồ nhặt được phải lập phiếu có hai người ký trước khi cất giữ.",
+   "chon": [
+    {
+     "t": "Gọi bảo vệ tới cùng lập phiếu",
+     "vi": "Có hai người cùng đếm và ký thì không ai bị nghi oan.",
+     "dung": true
+    },
+    {
+     "t": "Cất vào ngăn kéo rồi gọi khách",
+     "vi": "Không có phiếu, nếu khách nói thiếu tiền thì bạn không chứng minh được gì."
+    },
+    {
+     "t": "Đăng ảnh giấy tờ vào nhóm chung",
+     "vi": "Thông tin cá nhân của khách bị lộ cho cả nhóm."
+    }
+   ]
+  },
+  {
+   "canh": "Có người gọi tới, xưng là đồng nghiệp của khách, hỏi khách đang ở phòng số mấy.",
+   "ten": "Lộ số phòng của khách",
+   "muc": "2.3",
+   "cau": "Không cho người ngoài biết số phòng hay việc khách có đang lưu trú.",
+   "chon": [
+    {
+     "t": "Nhận lời nhắn, không nói gì thêm",
+     "vi": "Nếu khách có ở đây, họ sẽ tự gọi lại.",
+     "dung": true
+    },
+    {
+     "t": "Nói số phòng nếu họ biết tên khách",
+     "vi": "Biết tên không có nghĩa là được khách cho phép."
+    },
+    {
+     "t": "Nói khách có ở đây nhưng giấu số phòng",
+     "vi": "Chỉ riêng việc khách đang ở đây cũng là thông tin phải giữ kín."
+    }
+   ]
+  },
+  {
+   "canh": "Chuông báo cháy tầng 5 kêu. Tuần trước nó vừa kêu nhầm một lần.",
+   "ten": "Chuông báo cháy",
+   "muc": "5.1",
+   "cau": "Mọi chuông báo cháy đều phải xử lý như cháy thật cho tới khi kiểm tra xong.",
+   "chon": [
+    {
+     "t": "Báo đội trực và làm theo quy trình cháy",
+     "vi": "Kiểm tra xong mà báo nhầm thì chỉ mất vài phút.",
+     "dung": true
+    },
+    {
+     "t": "Tắt chuông rồi lên xem thử",
+     "vi": "Nếu cháy thật, khách mất đi những phút quan trọng nhất."
+    },
+    {
+     "t": "Chờ thêm một phút xem có tự tắt",
+     "vi": "Một phút là đủ để khói lan ra hành lang."
+    }
+   ]
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

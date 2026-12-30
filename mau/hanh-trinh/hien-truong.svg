@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="Segoe UI,Arial,sans-serif">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe5e3"/><stop offset="1" stop-color="#cfd8d6"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8f8c"/><stop offset="1" stop-color="#6e716f"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26415c"/><stop offset=".65" stop-color="#d98a5a"/><stop offset="1" stop-color="#f3c886"/></linearGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c69a6b"/><stop offset="1" stop-color="#b38455"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7dd" stop-opacity=".65"/><stop offset="1" stop-color="#fff7dd" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="720" fill="url(#wall)"/><rect y="720" width="1600" height="280" fill="url(#floor)"/>
+<rect y="700" width="1600" height="22" fill="#f1f3f1"/><rect width="1600" height="46" fill="#eef1ef"/>
+<g stroke="#5f6361" stroke-width="2" opacity=".5"><path d="M0 800H1600M0 900H1600M300 720L120 1000M700 720L620 1000M1000 720L1040 1000M1350 720L1500 1000"/></g>
+<rect x="330" y="30" width="330" height="22" rx="4" fill="#fffbe8"/><path d="M330 52L190 420H800L660 52z" fill="url(#light)"/>
+<rect x="1080" y="30" width="330" height="22" rx="4" fill="#fffbe8"/><path d="M1080 52L980 420H1510L1410 52z" fill="url(#light)"/>
+<!-- cửa sổ -->
+<g><rect x="50" y="100" width="300" height="330" fill="#39474b"/><rect x="62" y="112" width="276" height="306" fill="url(#sky)"/>
+<g fill="#1d2f3d"><path d="M62 418V300h40v-40h34v158zM140 418V230h46v188zM190 418V290h50v128zM244 418V200h30v-26h14v26h12v218zM304 418V280h34v138z"/></g>
+<g fill="#ffd98a"><path d="M70 320h8v8h-8zM86 340h8v8h-8zM112 280h8v8h-8zM150 250h8v8h-8zM166 276h8v8h-8zM150 320h8v8h-8zM204 310h8v8h-8zM222 340h8v8h-8zM252 220h8v8h-8zM274 260h8v8h-8zM252 310h8v8h-8zM314 300h8v8h-8z"/></g>
+<path d="M200 112V418M62 265H338" stroke="#39474b" stroke-width="8"/><rect x="40" y="426" width="320" height="16" fill="#f4f6f4"/></g>
+<!-- đồng hồ, bảng trắng -->
+<circle cx="430" cy="160" r="42" fill="#fff" stroke="#39474b" stroke-width="7"/><path d="M430 160V132M430 160L446 186" stroke="#1d2529" stroke-width="6" stroke-linecap="round"/>
+<g><rect x="560" y="100" width="380" height="210" rx="6" fill="#fff" stroke="#9aa5a4" stroke-width="8"/><text x="590" y="148" font-size="26" font-weight="700" fill="#14323a">Kế hoạch tuần 52</text><path d="M592 178H820M592 208H880M592 238H770" stroke="#8fb0b8" stroke-width="7" stroke-linecap="round"/><path d="M830 270l20-40 22 24 34-52" stroke="#c8321f" stroke-width="6" fill="none"/><rect x="690" y="310" width="120" height="10" fill="#9aa5a4"/></g>
+<!-- cửa thoát hiểm -->
+<rect x="1052" y="150" width="196" height="52" rx="6" fill="#1d7d57"/><text x="1150" y="186" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">LỐI THOÁT</text>
+<rect x="1036" y="222" width="228" height="498" fill="#5b686b"/><rect x="1050" y="236" width="200" height="484" fill="#93a5a6"/><rect x="1074" y="264" width="152" height="150" rx="4" fill="#b9cbd0"/><rect x="1064" y="484" width="172" height="20" rx="8" fill="#c8321f"/>
+<!-- thùng chắn cửa -->
+<g stroke="#7b5733" stroke-width="3"><rect x="1070" y="650" width="150" height="130" fill="#c79a63"/><path d="M1070 690H1220" /><rect x="1190" y="690" width="130" height="112" fill="#bb8c55"/><rect x="1096" y="560" width="120" height="92" fill="#d2a670"/><path d="M1156 560V652M1145 650V780M1255 690V802" stroke="#e8d3ae" stroke-width="13"/></g>
+<!-- bình chữa cháy -->
+<rect x="1318" y="402" width="74" height="42" rx="4" fill="#c8321f"/><text x="1355" y="430" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">PCCC</text>
+<g><path d="M1355 478q34-6 30 60v50" fill="none" stroke="#222" stroke-width="7"/><rect x="1330" y="496" width="50" height="138" rx="20" fill="#d23a25"/><rect x="1344" y="470" width="22" height="28" fill="#333"/><path d="M1336 470h42" stroke="#333" stroke-width="9" stroke-linecap="round"/><rect x="1336" y="544" width="38" height="44" fill="#fff"/></g>
+<!-- bàn sau bên phải -->
+<g><path d="M1420 640H1600V672H1404z" fill="url(#wood)"/><rect x="1404" y="672" width="196" height="16" fill="#94693f"/><rect x="1420" y="688" width="14" height="150" fill="#39474b"/>
+<rect x="1456" y="528" width="128" height="88" rx="6" fill="#262e31"/><rect x="1463" y="535" width="114" height="74" fill="#16323c"/><rect x="1506" y="570" width="28" height="22" rx="3" fill="#fff"/><path d="M1511 570v-7a9 9 0 0118 0v7" fill="none" stroke="#fff" stroke-width="4"/><path d="M1448 640l10-24h126l10 24z" fill="#aab4b5"/></g>
+<!-- bàn chính -->
+<path d="M168 584H872L926 672H112z" fill="url(#wood)"/><rect x="112" y="672" width="814" height="22" fill="#94693f"/>
+<rect x="136" y="694" width="20" height="216" fill="#39474b"/><rect x="884" y="694" width="20" height="216" fill="#39474b"/>
+<g><rect x="694" y="694" width="172" height="196" fill="#a9784a"/><path d="M694 758H866M694 824H866" stroke="#7b5733" stroke-width="4"/><path d="M760 728h40M760 792h40M760 858h40" stroke="#e8d3ae" stroke-width="7" stroke-linecap="round"/></g>
+<!-- màn hình chưa khóa -->
+<rect x="498" y="540" width="40" height="52" fill="#30393c"/><ellipse cx="518" cy="596" rx="74" ry="9" fill="#30393c"/>
+<rect x="378" y="352" width="280" height="194" rx="9" fill="#262e31"/><rect x="390" y="364" width="256" height="166" fill="#fff"/><rect x="390" y="364" width="256" height="22" fill="#1d7d57"/><text x="399" y="381" font-size="14" font-weight="700" fill="#fff">Bảng lương tháng 12.xlsx</text>
+<g stroke="#c9d3d1" stroke-width="2"><path d="M390 408H646M390 430H646M390 452H646M390 474H646M390 496H646M460 386V530M540 386V530M596 386V530"/></g>
+<g fill="#66737a" font-size="13"><text x="397" y="402" font-weight="700">Họ tên</text><text x="468" y="402" font-weight="700">Chức vụ</text><text x="547" y="402" font-weight="700">Lương</text></g><g fill="#9fb0b0"><rect x="397" y="415" width="50" height="8"/><rect x="468" y="415" width="60" height="8"/><rect x="547" y="415" width="40" height="8"/><rect x="397" y="437" width="44" height="8"/><rect x="468" y="437" width="50" height="8"/><rect x="547" y="437" width="40" height="8"/><rect x="397" y="459" width="54" height="8"/><rect x="468" y="459" width="56" height="8"/><rect x="547" y="459" width="40" height="8"/><rect x="397" y="481" width="40" height="8"/><rect x="468" y="481" width="46" height="8"/><rect x="547" y="481" width="40" height="8"/></g>
+<!-- giấy dán mật khẩu -->
+<g transform="rotate(5 672 440)"><rect x="640" y="408" width="74" height="70" fill="#ffd94f"/><text x="645" y="434" font-size="14" font-weight="700" fill="#1d2529">Mật khẩu</text><text x="645" y="458" font-size="15" font-weight="700" fill="#c8321f">Ha@2026</text></g>
+<!-- bàn phím, chuột -->
+<path d="M412 618H606L616 646H402z" fill="#30393c"/><path d="M420 625H600M416 633H606M412 640H610" stroke="#7d8a8c" stroke-width="3" stroke-dasharray="9 4"/><ellipse cx="652" cy="634" rx="13" ry="9" fill="#30393c"/>
+<!-- tài liệu mật -->
+<g transform="rotate(-4 262 624)"><rect x="196" y="594" width="130" height="62" fill="#f6f3ea" transform="translate(6 -5)"/><rect x="196" y="596" width="130" height="62" rx="3" fill="#a33527"/><rect x="216" y="609" width="88" height="34" fill="none" stroke="#ffe3b0" stroke-width="3"/><text x="260" y="634" text-anchor="middle" font-size="23" font-weight="800" fill="#ffe3b0">MẬT</text></g>
+<!-- cốc có nắp -->
+<path d="M716 546h42l-5 62h-32z" fill="#2f6f73"/><rect x="711" y="536" width="52" height="13" rx="5" fill="#1b2426"/><rect x="722" y="566" width="31" height="20" fill="#e8d3ae"/>
+<!-- cây và khung ảnh -->
+<g><path d="M802 556q-28-34-6-62 18 24 14 50 2-44 26-54 8 34-14 66z" fill="#3c8a57"/><path d="M790 554h46l-6 40h-34z" fill="#d9dfda"/></g>
+<!-- giấy nháp -->
+<g transform="rotate(3 372 650)"><path d="M332 600l44-4 10 26-46 4z" fill="#fff"/><path d="M344 607l24-2M347 614l28-3" stroke="#a9b6b6" stroke-width="3"/></g>
+<!-- thẻ nhân viên -->
+<g><path d="M790 632q30-34 66-20t26 26" fill="none" stroke="#2456a6" stroke-width="6"/><g transform="rotate(-8 800 646)"><rect x="768" y="622" width="66" height="42" rx="5" fill="#fff" stroke="#2456a6" stroke-width="3"/><circle cx="786" cy="641" r="9" fill="#d8a67c"/><path d="M803 634h24M803 645h18" stroke="#66737a" stroke-width="4"/></g></g>
+<!-- ghế trống -->
+<g><rect x="428" y="716" width="180" height="128" rx="26" fill="#2b4c57"/><rect x="446" y="732" width="144" height="94" rx="18" fill="#36606d"/><rect x="418" y="842" width="200" height="30" rx="14" fill="#223d46"/><path d="M518 872V926M518 922L440 950M518 922L596 950M518 922V956" stroke="#1b2426" stroke-width="12" stroke-linecap="round"/></g>
+<!-- ổ cắm nối tiếp -->
+<g><rect x="60" y="640" width="40" height="40" rx="4" fill="#fff" stroke="#9aa5a4" stroke-width="3"/><path d="M80 662C70 780 90 880 190 906" fill="none" stroke="#f4f4f0" stroke-width="7"/><rect x="186" y="892" width="118" height="28" rx="7" fill="#f4f4f0"/><path d="M206 900v12M218 900v12M246 900v12M258 900v12" stroke="#444" stroke-width="4"/><rect x="276" y="888" width="22" height="22" rx="4" fill="#1b2426"/><path d="M296 900C330 870 330 960 366 942" fill="none" stroke="#1b2426" stroke-width="7"/><rect x="360" y="928" width="118" height="28" rx="7" fill="#f4f4f0" transform="rotate(4 419 942)"/><path d="M382 938v12M394 938v12M420 940v12M432 940v12" stroke="#444" stroke-width="4"/></g>
+<!-- thùng rác có danh sách khách -->
+<g><path d="M960 810l26-46 60 14-12 50z" fill="#fff" stroke="#b9c3c2" stroke-width="2"/><g transform="rotate(13 1000 790)"><text x="982" y="780" font-size="11" font-weight="700" fill="#c8321f">Danh sách</text><text x="982" y="793" font-size="11" font-weight="700" fill="#c8321f">khách hàng</text></g><path d="M944 812H1050L1036 932H958z" fill="#4a5a5e"/><rect x="938" y="804" width="118" height="14" rx="7" fill="#5d7075"/><path d="M972 832l5 84M997 832v84M1022 832l-5 84" stroke="#37464a" stroke-width="5"/></g>
+<!-- máy hủy giấy -->
+<g><rect x="1452" y="740" width="116" height="150" rx="8" fill="#30393c"/><rect x="1452" y="740" width="116" height="42" rx="8" fill="#465358"/><rect x="1470" y="754" width="80" height="7" fill="#111"/><text x="1510" y="836" text-anchor="middle" font-size="16" font-weight="700" fill="#cfd8d6">Hủy giấy</text></g>
+</svg>

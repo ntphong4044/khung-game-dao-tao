@@ -1,0 +1,876 @@
+{
+ "kieu": "dieu-hanh",
+ "tieuDe": "Đêm trực ở Bãi Dừa",
+ "boiCanh": "Khu nghỉ dưỡng kín phòng, bão đang vào gần. Quản lý trực bị ốm, tối nay bạn thay.",
+ "nutBatDau": "Nhận ca trực",
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật",
+ "quanLy": {
+  "ten": "Chị Trâm",
+  "vai": "giám đốc khu nghỉ",
+  "loi": "“Đội của bạn có bốn người, việc thì nhiều hơn thế. Chọn đúng người, đúng việc nhé.”",
+  "ao": "#31576b",
+  "kieuToc": "bui",
+  "toc": "#2b2320",
+  "nen": "#e3d8c2"
+ },
+ "chiSo": [
+  {
+   "id": "hl",
+   "ten": "Hài lòng",
+   "dau": 65
+  },
+  {
+   "id": "at",
+   "ten": "An toàn",
+   "dau": 65
+  }
+ ],
+ "nhom": [
+  {
+   "id": "le",
+   "ten": "Lễ tân"
+  },
+  {
+   "id": "an",
+   "ten": "An ninh, cứu hộ"
+  },
+  {
+   "id": "ky",
+   "ten": "Kỹ thuật"
+  },
+  {
+   "id": "bep",
+   "ten": "Bếp"
+  }
+ ],
+ "doi": [
+  {
+   "id": "ngoc",
+   "ten": "Ngọc",
+   "vai": "lễ tân",
+   "gioi": [
+    "le"
+   ],
+   "ao": "#a8503a",
+   "kieuToc": "dai",
+   "nen": "#f0dfc9"
+  },
+  {
+   "id": "dat",
+   "ten": "Đạt",
+   "vai": "cứu hộ",
+   "gioi": [
+    "an"
+   ],
+   "ao": "#c8321f",
+   "kieuToc": "ngan",
+   "nen": "#cfe3ea",
+   "da": "#d9a57c"
+  },
+  {
+   "id": "khai",
+   "ten": "Khải",
+   "vai": "kỹ thuật",
+   "gioi": [
+    "ky"
+   ],
+   "ao": "#2456a6",
+   "kieuToc": "ngan",
+   "kinh": true,
+   "nen": "#dfe3e6"
+  },
+  {
+   "id": "loan",
+   "ten": "Loan",
+   "vai": "bếp trưởng",
+   "gioi": [
+    "bep",
+    "le"
+   ],
+   "ao": "#f4f1e8",
+   "co": "#c8321f",
+   "kieuToc": "bui",
+   "nen": "#dcd3cf"
+  }
+ ],
+ "viTri": [
+  {
+   "id": "sanh",
+   "ten": "Sảnh",
+   "noiThat": "sanh"
+  },
+  {
+   "id": "phong",
+   "ten": "Khu phòng",
+   "noiThat": "phong-ngu"
+  },
+  {
+   "id": "ho",
+   "ten": "Hồ bơi",
+   "noiThat": "be-boi"
+  },
+  {
+   "id": "nha",
+   "ten": "Nhà hàng",
+   "noiThat": "nha-hang"
+  },
+  {
+   "id": "bep",
+   "ten": "Bếp",
+   "noiThat": "bep"
+  },
+  {
+   "id": "bai",
+   "ten": "Bãi xe",
+   "noiThat": "cong"
+  }
+ ],
+ "ca": [
+  {
+   "ten": "Chiều đông khách",
+   "t": "16 giờ. Khách nhận phòng dồn dập, hồ bơi kín người.",
+   "suCo": [
+    "chia",
+    "be",
+    "nuoc",
+    "diung",
+    "on",
+    "xe"
+   ],
+   "tro": {
+    "kieu": "phan-loai",
+    "thoiGian": 70,
+    "giayRoi": 7,
+    "tieuDe": "Gọi đúng số",
+    "boiCanh": "Giờ giao ca. Đội đang cãi nhau việc nào gọi ai. Xếp nhanh, đúng nhiều thì mọi chỉ số tăng.",
+    "nhom": [
+     {
+      "id": "c",
+      "ten": "Gọi 115",
+      "mau": "#a33527"
+     },
+     {
+      "id": "n",
+      "ten": "Tự xử lý",
+      "mau": "#1d7d57"
+     }
+    ],
+    "mon": [
+     {
+      "t": "Khách bất tỉnh ở sảnh",
+      "nhom": "c",
+      "ten": "Khách bất tỉnh ở sảnh",
+      "muc": "2.2",
+      "cau": "Khách bất tỉnh: gọi cấp cứu 115 trước, rồi sơ cứu trong lúc chờ.",
+      "hauQua": "Gọi trước, sơ cứu trong lúc chờ."
+     },
+     {
+      "t": "Khách quên thẻ phòng",
+      "nhom": "n",
+      "ten": "Khách quên thẻ phòng",
+      "muc": "1.1",
+      "cau": "Mất chìa khóa: xác minh tên và giấy tờ trước khi mở cửa phòng cho khách.",
+      "hauQua": "Lễ tân xác minh là xong."
+     },
+     {
+      "t": "Khách khó thở sau bữa tối",
+      "nhom": "c",
+      "ten": "Khách khó thở sau bữa tối",
+      "muc": "2.2",
+      "cau": "Khách bất tỉnh: gọi cấp cứu 115 trước, rồi sơ cứu trong lúc chờ.",
+      "hauQua": "Khó thở là việc của cấp cứu."
+     },
+     {
+      "t": "Phòng bên hát to",
+      "nhom": "n",
+      "ten": "Phòng bên hát to",
+      "muc": "1.2",
+      "cau": "Khách phàn nàn: nghe hết, xin lỗi, hẹn giờ xử lý cụ thể.",
+      "hauQua": "Hẹn giờ xử lý cụ thể."
+     },
+     {
+      "t": "Xe đỗ trước cổng cứu hỏa",
+      "nhom": "n",
+      "ten": "Xe đỗ trước cổng cứu hỏa",
+      "muc": "5.2",
+      "cau": "Xe chắn lối cứu hỏa: phải dời ngay, không chờ chủ xe ăn xong.",
+      "hauQua": "An ninh mời chủ xe dời ngay."
+     },
+     {
+      "t": "Bé đuối nước vừa vớt lên",
+      "nhom": "c",
+      "ten": "Bé đuối nước vừa vớt lên",
+      "muc": "2.2",
+      "cau": "Khách bất tỉnh: gọi cấp cứu 115 trước, rồi sơ cứu trong lúc chờ.",
+      "hauQua": "Gọi 115 ngay, vừa sơ cứu vừa chờ."
+     },
+     {
+      "t": "Khách xin đổi món",
+      "nhom": "n",
+      "ten": "Khách xin đổi món",
+      "muc": "3.2",
+      "cau": "Khách báo dị ứng: báo bếp trưởng, đổi dụng cụ, không chỉ gắp món đó ra.",
+      "hauQua": "Báo bếp trưởng."
+     },
+     {
+      "t": "Người lạ hỏi số phòng",
+      "nhom": "n",
+      "ten": "Người lạ hỏi số phòng",
+      "muc": "5.1",
+      "cau": "Người lạ hỏi số phòng khách: không cung cấp, đề nghị gọi qua lễ tân.",
+      "hauQua": "Không cho, gọi qua lễ tân."
+     }
+    ]
+   }
+  },
+  {
+   "ten": "Tối, bão vào gần",
+   "t": "20 giờ. Gió mạnh dần, nhà hàng kín bàn. Mọi việc tới nhanh hơn.",
+   "suCo": [
+    "dau",
+    "hoi",
+    "set",
+    "ket",
+    "ngo",
+    "va",
+    "be",
+    "nuoc"
+   ]
+  },
+  {
+   "ten": "Nửa đêm, bão đổ bộ",
+   "t": "23 giờ. Đây là lúc khó nhất. Việc cũ quay lại, việc mới phải quyết hai bước liền.",
+   "suCo": [
+    "xe",
+    "chay2",
+    "on",
+    "ngat",
+    "dien",
+    "diung",
+    "hoi",
+    "ket",
+    "dau"
+   ]
+  }
+ ],
+ "suCo": [
+  {
+   "id": "chia",
+   "viTri": "phong",
+   "ten": "Khách mất chìa khóa",
+   "t": "Một người đàn ông đứng trước phòng 305, nói để quên thẻ bên trong, nhờ mở cửa.",
+   "nhom": "le",
+   "mat": {
+    "hl": -12,
+    "at": -6
+   },
+   "duoc": {
+    "hl": 6
+   },
+   "buoc": [
+    {
+     "ten": "Mở phòng không xác minh",
+     "muc": "1.1",
+     "cau": "Mất chìa khóa: xác minh tên và giấy tờ trước khi mở cửa phòng cho khách.",
+     "chon": [
+      {
+       "t": "Hỏi tên, xem giấy tờ rồi mới mở",
+       "vi": "Người đứng trước cửa chưa chắc là khách phòng đó.",
+       "dung": true
+      },
+      {
+       "t": "Mở luôn, khách đang đợi",
+       "vi": "Có thể bạn vừa mở phòng cho người lạ."
+      },
+      {
+       "t": "Bảo khách chờ tới khi có quản lý",
+       "vi": "Khách phải đứng chờ vô ích, lễ tân xác minh được."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "be",
+   "viTri": "ho",
+   "ten": "Hai bé bơi một mình",
+   "t": "Hai bé chừng 8 tuổi nhảy xuống hồ, quanh đó không có người lớn nào.",
+   "nhom": "an",
+   "mat": {
+    "at": -18
+   },
+   "duoc": {
+    "at": 7
+   },
+   "buoc": [
+    {
+     "ten": "Trẻ bơi không có người lớn",
+     "muc": "2.1",
+     "cau": "Trẻ em dưới 12 tuổi xuống hồ bơi phải có người lớn đi cùng.",
+     "chon": [
+      {
+       "t": "Mời hai bé lên bờ, tìm bố mẹ",
+       "vi": "Dưới 12 tuổi phải có người lớn đi cùng.",
+       "dung": true
+      },
+      {
+       "t": "Đứng trên bờ canh giúp hai bé",
+       "vi": "Nhân viên không thay được người lớn đi cùng."
+      },
+      {
+       "t": "Nhắc hai bé chỉ bơi chỗ nông",
+       "vi": "Chỗ nông vẫn có thể đuối nước."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nuoc",
+   "viTri": "sanh",
+   "ten": "Trần sảnh rò nước",
+   "t": "Nước nhỏ xuống ngay cạnh ổ điện sàn, khách đang kéo vali đi qua.",
+   "nhom": "ky",
+   "mat": {
+    "at": -15,
+    "hl": -6
+   },
+   "duoc": {
+    "at": 6
+   },
+   "buoc": [
+    {
+     "ten": "Lau nước gần ổ điện",
+     "muc": "4.3",
+     "cau": "Rò nước gần ổ điện: ngắt điện khu đó trước khi lau.",
+     "chon": [
+      {
+       "t": "Ngắt điện khu đó rồi mới lau",
+       "vi": "Nước và điện, ngắt nguồn luôn là việc đầu tiên.",
+       "dung": true
+      },
+      {
+       "t": "Lau thật nhanh kẻo khách trượt",
+       "vi": "Người lau có thể bị điện giật."
+      },
+      {
+       "t": "Đặt xô hứng, chờ hết giờ cao điểm",
+       "vi": "Nước vẫn bắn vào ổ điện."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diung",
+   "viTri": "nha",
+   "ten": "Khách dị ứng tôm",
+   "t": "Bàn 6 vừa báo dị ứng tôm, món gỏi đã trộn sẵn có tôm.",
+   "nhom": "bep",
+   "mat": {
+    "at": -14,
+    "hl": -8
+   },
+   "duoc": {
+    "hl": 7
+   },
+   "buoc": [
+    {
+     "ten": "Xử lý sai khi khách dị ứng",
+     "muc": "3.2",
+     "cau": "Khách báo dị ứng: báo bếp trưởng, đổi dụng cụ, không chỉ gắp món đó ra.",
+     "chon": [
+      {
+       "t": "Báo bếp làm đĩa mới, dụng cụ sạch",
+       "vi": "Chỉ một chút nước tôm cũng đủ gây dị ứng.",
+       "dung": true
+      },
+      {
+       "t": "Gắp hết tôm ra rồi mang lên lại",
+       "vi": "Nước tôm đã thấm vào cả đĩa."
+      },
+      {
+       "t": "Khuyên khách gọi món khác cho chắc",
+       "vi": "Món khác nấu chung dụng cụ vẫn nguy hiểm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on",
+   "viTri": "phong",
+   "ten": "Phòng bên quá ồn",
+   "t": "Khách phòng 210 gọi lần thứ hai vì phòng bên hát karaoke.",
+   "nhom": "le",
+   "mat": {
+    "hl": -14
+   },
+   "duoc": {
+    "hl": 8
+   },
+   "buoc": [
+    {
+     "ten": "Xử lý phàn nàn qua loa",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn: nghe hết, xin lỗi, hẹn giờ xử lý cụ thể.",
+     "chon": [
+      {
+       "t": "Xin lỗi, hẹn 10 phút nữa gọi lại",
+       "vi": "Khách cần biết lúc nào mọi việc xong.",
+       "dung": true
+      },
+      {
+       "t": "Nói đã ghi nhận rồi cúp máy",
+       "vi": "Khách nghe câu này lần thứ hai rồi."
+      },
+      {
+       "t": "Bảo khách thông cảm, đang mùa lễ",
+       "vi": "Khách không trả tiền để thông cảm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xe",
+   "viTri": "bai",
+   "ten": "Xe chắn lối cứu hỏa",
+   "t": "Một chiếc xe bảy chỗ đỗ ngay trước cổng cứu hỏa. Chủ xe đang ăn tối.",
+   "nhom": "an",
+   "mat": {
+    "at": -14
+   },
+   "duoc": {
+    "at": 6
+   },
+   "buoc": [
+    {
+     "ten": "Để xe chắn lối cứu hỏa",
+     "muc": "5.2",
+     "cau": "Xe chắn lối cứu hỏa: phải dời ngay, không chờ chủ xe ăn xong.",
+     "chon": [
+      {
+       "t": "Mời chủ xe ra dời ngay bây giờ",
+       "vi": "Cháy không đợi khách ăn xong.",
+       "dung": true
+      },
+      {
+       "t": "Để giấy nhắc trên kính xe",
+       "vi": "Lối vẫn bị chắn tới khi khách đọc giấy."
+      },
+      {
+       "t": "Chờ khách ăn xong rồi nhắc khéo",
+       "vi": "Trong một tiếng đó xe cứu hỏa không vào được."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dau",
+   "viTri": "bep",
+   "ten": "Chảo dầu bốc cháy",
+   "t": "Lửa bùng lên từ chảo dầu, phụ bếp đang với tay lấy xô nước.",
+   "nhom": "bep",
+   "mat": {
+    "at": -22
+   },
+   "duoc": {
+    "at": 9
+   },
+   "buoc": [
+    {
+     "ten": "Tạt nước vào dầu cháy",
+     "muc": "3.1",
+     "cau": "Dầu cháy: tắt bếp, đậy nắp, không bao giờ tạt nước.",
+     "chon": [
+      {
+       "t": "Tắt bếp, đậy nắp chảo",
+       "vi": "Lửa thiếu không khí sẽ tắt.",
+       "dung": true
+      },
+      {
+       "t": "Tạt nước thật nhiều cho mau tắt",
+       "vi": "Nước làm dầu bắn tung, lửa lan khắp bếp."
+      },
+      {
+       "t": "Bê chảo ra ngoài sân",
+       "vi": "Dầu sóng ra tay và lan lửa dọc đường."
+      }
+     ]
+    }
+   ],
+   "gap": 19
+  },
+  {
+   "id": "set",
+   "viTri": "ho",
+   "ten": "Trời nổi sấm",
+   "t": "Có tiếng sét gần, hồ vẫn còn hơn 20 khách.",
+   "nhom": "an",
+   "mat": {
+    "at": -17
+   },
+   "duoc": {
+    "at": 7
+   },
+   "buoc": [
+    {
+     "ten": "Để khách bơi khi có sét",
+     "muc": "2.3",
+     "cau": "Có sét trong bán kính 10 km thì mời mọi người lên khỏi hồ.",
+     "chon": [
+      {
+       "t": "Mời tất cả lên bờ ngay",
+       "vi": "Nước dẫn điện, không chờ tới lúc mưa.",
+       "dung": true
+      },
+      {
+       "t": "Chờ có mưa rồi mới mời lên",
+       "vi": "Sét thường tới trước mưa."
+      },
+      {
+       "t": "Bật loa nhắc khách tự cân nhắc",
+       "vi": "Khách không biết sét cách bao xa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoi",
+   "viTri": "sanh",
+   "ten": "Người lạ hỏi số phòng",
+   "t": "Một người nói là bạn của khách tên Lan, xin số phòng để tạo bất ngờ.",
+   "nhom": "le",
+   "mat": {
+    "at": -12,
+    "hl": -5
+   },
+   "duoc": {
+    "at": 5
+   },
+   "buoc": [
+    {
+     "ten": "Cho người lạ số phòng",
+     "muc": "5.1",
+     "cau": "Người lạ hỏi số phòng khách: không cung cấp, đề nghị gọi qua lễ tân.",
+     "chon": [
+      {
+       "t": "Không cho số phòng, gọi hỏi chị Lan",
+       "vi": "Chỉ khách mới có quyền quyết định gặp ai.",
+       "dung": true
+      },
+      {
+       "t": "Cho số phòng vì người ta biết tên",
+       "vi": "Biết tên không có nghĩa là quen."
+      },
+      {
+       "t": "Nói nhỏ tầng mấy cho dễ tìm",
+       "vi": "Nói tầng cũng là tiết lộ thông tin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ket",
+   "viTri": "sanh",
+   "ten": "Thang máy kẹt",
+   "t": "Bốn khách kẹt giữa tầng 2 và 3, một người bắt đầu hoảng.",
+   "nhom": "ky",
+   "mat": {
+    "hl": -15,
+    "at": -8
+   },
+   "duoc": {
+    "hl": 8
+   },
+   "buoc": [
+    {
+     "ten": "Tự cạy cửa thang máy",
+     "muc": "4.2",
+     "cau": "Thang máy kẹt: nói chuyện với khách, chờ kỹ thuật, không tự cạy cửa.",
+     "chon": [
+      {
+       "t": "Nói chuyện với khách, chờ kỹ thuật",
+       "vi": "Nghe được tiếng người giúp khách bình tĩnh.",
+       "dung": true
+      },
+      {
+       "t": "Cạy cửa kéo từng người ra",
+       "vi": "Thang có thể chạy lại bất cứ lúc nào."
+      },
+      {
+       "t": "Tắt điện cả tòa rồi bật lại",
+       "vi": "Người trong thang sẽ chìm trong bóng tối."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngo",
+   "viTri": "nha",
+   "ten": "Ba khách đau bụng",
+   "t": "Bàn 9 có ba người cùng đau bụng sau món hàu.",
+   "nhom": "bep",
+   "mat": {
+    "at": -18,
+    "hl": -8
+   },
+   "duoc": {
+    "at": 7
+   },
+   "buoc": [
+    {
+     "ten": "Dọn mất mẫu thức ăn",
+     "muc": "3.3",
+     "cau": "Nghi ngộ độc: giữ lại mẫu thức ăn, báo y tế, không dọn bàn.",
+     "chon": [
+      {
+       "t": "Giữ mẫu món ăn, báo y tế",
+       "vi": "Có mẫu mới biết nguyên nhân và chặn kịp.",
+       "dung": true
+      },
+      {
+       "t": "Dọn bàn ngay kẻo bàn khác thấy",
+       "vi": "Dọn xong là mất hết dấu vết."
+      },
+      {
+       "t": "Mời trà gừng và miễn phí bữa ăn",
+       "vi": "Khách cần y tế, không cần giảm giá."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngat",
+   "viTri": "ho",
+   "ten": "Khách bất tỉnh bên hồ",
+   "t": "Một bác lớn tuổi gục xuống ghế, gọi không trả lời.",
+   "nhom": "an",
+   "mat": {
+    "at": -26,
+    "hl": -10
+   },
+   "duoc": {
+    "at": 12,
+    "hl": 5
+   },
+   "buoc": [
+    {
+     "ten": "Chậm gọi cấp cứu",
+     "muc": "2.2",
+     "cau": "Khách bất tỉnh: gọi cấp cứu 115 trước, rồi sơ cứu trong lúc chờ.",
+     "hoi": "Bác nằm im. Việc đầu tiên là gì?",
+     "chon": [
+      {
+       "t": "Gọi 115 trước rồi sơ cứu",
+       "vi": "Xe cần thời gian đi đường, gọi sớm là cứu người.",
+       "dung": true
+      },
+      {
+       "t": "Sơ cứu xong xem sao rồi mới gọi",
+       "vi": "Mỗi phút gọi trễ là xe tới trễ một phút."
+      },
+      {
+       "t": "Dìu bác vào phòng cho mát đã",
+       "vi": "Di chuyển người bất tỉnh có thể nguy hiểm."
+      }
+     ]
+    },
+    {
+     "ten": "Không đón xe cấp cứu",
+     "muc": "5.2",
+     "cau": "Xe chắn lối cứu hỏa: phải dời ngay, không chờ chủ xe ăn xong.",
+     "hoi": "115 báo 8 phút nữa tới. Trong lúc chờ thì sao?",
+     "chon": [
+      {
+       "t": "Cho người ra cổng, dọn lối xe vào",
+       "vi": "Lối trống thì xe vào thẳng tới hồ.",
+       "dung": true
+      },
+      {
+       "t": "Chờ xe tới rồi mới chỉ đường",
+       "vi": "Xe sẽ lòng vòng trong khu nghỉ."
+      },
+      {
+       "t": "Nhờ khách quanh đó ra cổng đón",
+       "vi": "Khách không rành đường trong khu."
+      }
+     ]
+    }
+   ],
+   "gap": 22,
+   "lam": 11
+  },
+  {
+   "id": "dien",
+   "viTri": "phong",
+   "ten": "Cả khu mất điện",
+   "t": "Đèn tắt phụt. Điện thoại lễ tân reo liên tục.",
+   "nhom": "ky",
+   "mat": {
+    "hl": -18,
+    "at": -14
+   },
+   "duoc": {
+    "hl": 8,
+    "at": 8
+   },
+   "buoc": [
+    {
+     "ten": "Quên kiểm tra thang máy",
+     "muc": "4.1",
+     "cau": "Mất điện: kiểm tra thang máy có người kẹt trước tiên.",
+     "hoi": "Mọi người nhìn bạn. Làm gì trước?",
+     "chon": [
+      {
+       "t": "Kiểm tra có ai kẹt trong thang",
+       "vi": "Người kẹt trong thang là việc gấp nhất.",
+       "dung": true
+      },
+      {
+       "t": "Bật máy phát rồi tính tiếp",
+       "vi": "Máy phát quan trọng, nhưng có người đang kẹt."
+      },
+      {
+       "t": "Phát nến cho từng phòng khách",
+       "vi": "Nến trong phòng lại thêm nguy cơ cháy."
+      }
+     ]
+    },
+    {
+     "ten": "Trả lời khách qua loa",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn: nghe hết, xin lỗi, hẹn giờ xử lý cụ thể.",
+     "hoi": "Thang trống. Hai mươi phòng đang gọi.",
+     "chon": [
+      {
+       "t": "Xin lỗi, hẹn 15 phút nữa báo tin",
+       "vi": "Khách bớt lo khi biết lúc nào có tin.",
+       "dung": true
+      },
+      {
+       "t": "Nói mất điện do bên điện lực",
+       "vi": "Đổ lỗi không giúp khách yên tâm."
+      },
+      {
+       "t": "Tạm không nghe máy để lo việc khác",
+       "vi": "Khách sẽ kéo hết xuống sảnh."
+      }
+     ]
+    }
+   ],
+   "gap": 24,
+   "lam": 10
+  },
+  {
+   "id": "chay2",
+   "viTri": "bep",
+   "ten": "Khói từ tủ điện bếp",
+   "t": "Tủ điện sau bếp bốc khói khét, sàn bên dưới có nước.",
+   "nhom": "ky",
+   "mat": {
+    "at": -22
+   },
+   "duoc": {
+    "at": 9
+   },
+   "buoc": [
+    {
+     "ten": "Lau nước gần ổ điện",
+     "muc": "4.3",
+     "cau": "Rò nước gần ổ điện: ngắt điện khu đó trước khi lau.",
+     "chon": [
+      {
+       "t": "Ngắt điện khu bếp trước đã",
+       "vi": "Hết điện rồi mới đến gần được.",
+       "dung": true
+      },
+      {
+       "t": "Lau khô sàn để vào kiểm tra",
+       "vi": "Bước vào vũng nước là có thể bị giật."
+      },
+      {
+       "t": "Mở tủ xem dây nào bị cháy",
+       "vi": "Mở tủ đang có điện rất nguy hiểm."
+      }
+     ]
+    }
+   ],
+   "gap": 20
+  },
+  {
+   "id": "va",
+   "viTri": "bai",
+   "ten": "Hai xe va nhau",
+   "t": "Hai khách cãi to vì va quẹt ở bãi xe, một người đòi gọi thêm bạn tới.",
+   "nhom": "an",
+   "mat": {
+    "hl": -12,
+    "at": -8
+   },
+   "duoc": {
+    "hl": 6
+   },
+   "buoc": [
+    {
+     "ten": "Xử lý phàn nàn qua loa",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn: nghe hết, xin lỗi, hẹn giờ xử lý cụ thể.",
+     "chon": [
+      {
+       "t": "Tách hai người, nghe từng bên",
+       "vi": "Được nghe hết thì người ta mới nguôi.",
+       "dung": true
+      },
+      {
+       "t": "Nói lỗi thuộc về xe đỗ sai",
+       "vi": "Phân xử vội làm một bên nổi nóng thêm."
+      },
+      {
+       "t": "Để hai bên tự giải quyết",
+       "vi": "Chuyện sẽ lớn hơn ngay trong bãi xe."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "nangCap": [
+  {
+   "ten": "Phát bộ đàm cho cả đội",
+   "loai": "nhanh"
+  },
+  {
+   "ten": "Lắp camera các khu",
+   "loai": "cham"
+  },
+  {
+   "ten": "Nhờ thêm bảo vệ trực",
+   "loai": "do"
+  },
+  {
+   "ten": "Tặng trà nóng cho khách",
+   "loai": "hoi"
+  },
+  {
+   "ten": "Dạy chéo việc cho nhau",
+   "loai": "da-nang"
+  }
+ ],
+ "ket": {
+  "tot": {
+   "tieu": "Trời sáng, mọi người an toàn",
+   "t": "Bão tan. Chị Trâm nhắn: “Đêm qua tôi ngủ ngon. Cảm ơn bạn.”"
+  },
+  "xau": {
+   "tieu": "Phải đóng cửa khu nghỉ",
+   "t": "Khách được chuyển đi ngay trong đêm. Sáng ra, việc đầu tiên là viết bản giải trình."
+  }
+ }
+}

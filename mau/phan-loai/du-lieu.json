@@ -1,0 +1,105 @@
+{
+ "kieu": "phan-loai",
+ "tieuDe": "Thứ gì được gửi ra ngoài?",
+ "boiCanh": "Một đối tác xin tài liệu. Trước khi gửi, bạn phải xếp từng thứ vào đúng ngăn.",
+ "nutBatDau": "Bắt đầu xếp",
+ "tim": 4,
+ "giayRoi": 8,
+ "nhom": [
+  {
+   "id": "ck",
+   "ten": "Công khai"
+  },
+  {
+   "id": "nb",
+   "ten": "Nội bộ"
+  },
+  {
+   "id": "mat",
+   "ten": "Mật"
+  }
+ ],
+ "mon": [
+  {
+   "t": "Thông cáo báo chí đã đăng",
+   "nhom": "ck",
+   "ten": "Thông cáo báo chí đã đăng",
+   "muc": "1.1",
+   "cau": "Thông tin đã đăng chính thức được chia sẻ tự do.",
+   "hauQua": "Ai cũng đọc được trên trang web rồi."
+  },
+  {
+   "t": "Bảng lương phòng kinh doanh",
+   "nhom": "mat",
+   "ten": "Bảng lương phòng kinh doanh",
+   "muc": "1.3",
+   "cau": "Dữ liệu cá nhân, lương và giá chưa công bố là thông tin mật.",
+   "hauQua": "Lương là dữ liệu cá nhân."
+  },
+  {
+   "t": "Lịch trực tuần tới",
+   "nhom": "nb",
+   "ten": "Lịch trực tuần tới",
+   "muc": "1.2",
+   "cau": "Thông tin vận hành chỉ chia sẻ trong công ty.",
+   "hauQua": "Người ngoài biết ai trực giờ nào thì mất an toàn."
+  },
+  {
+   "t": "Số điện thoại khách hàng",
+   "nhom": "mat",
+   "ten": "Số điện thoại khách hàng",
+   "muc": "1.3",
+   "cau": "Dữ liệu cá nhân, lương và giá chưa công bố là thông tin mật.",
+   "hauQua": "Đây là dữ liệu cá nhân của khách."
+  },
+  {
+   "t": "Tờ giới thiệu sản phẩm đang phát",
+   "nhom": "ck",
+   "ten": "Tờ giới thiệu sản phẩm đang phát",
+   "muc": "1.1",
+   "cau": "Thông tin đã đăng chính thức được chia sẻ tự do.",
+   "hauQua": "In ra để phát cho khách."
+  },
+  {
+   "t": "Giá bán của mẫu chưa ra mắt",
+   "nhom": "mat",
+   "ten": "Giá bán của mẫu chưa ra mắt",
+   "muc": "1.3",
+   "cau": "Dữ liệu cá nhân, lương và giá chưa công bố là thông tin mật.",
+   "hauQua": "Lộ giá sớm là đối thủ biết trước."
+  },
+  {
+   "t": "Hướng dẫn đặt phòng họp",
+   "nhom": "nb",
+   "ten": "Hướng dẫn đặt phòng họp",
+   "muc": "1.2",
+   "cau": "Thông tin vận hành chỉ chia sẻ trong công ty.",
+   "hauQua": "Chỉ có ích cho người trong công ty."
+  },
+  {
+   "t": "Ảnh căn cước của ứng viên",
+   "nhom": "mat",
+   "ten": "Ảnh căn cước của ứng viên",
+   "muc": "1.3",
+   "cau": "Dữ liệu cá nhân, lương và giá chưa công bố là thông tin mật.",
+   "hauQua": "Giấy tờ tùy thân là dữ liệu cá nhân."
+  },
+  {
+   "t": "Địa chỉ các cửa hàng",
+   "nhom": "ck",
+   "ten": "Địa chỉ các cửa hàng",
+   "muc": "1.1",
+   "cau": "Thông tin đã đăng chính thức được chia sẻ tự do.",
+   "hauQua": "Thông tin này vốn để khách tìm tới."
+  },
+  {
+   "t": "Sơ đồ tổ chức kèm số nội bộ",
+   "nhom": "nb",
+   "ten": "Sơ đồ tổ chức kèm số nội bộ",
+   "muc": "1.2",
+   "cau": "Thông tin vận hành chỉ chia sẻ trong công ty.",
+   "hauQua": "Kẻ lừa đảo hay dùng sơ đồ này để giả danh sếp."
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

@@ -1,0 +1,74 @@
+{
+ "kieu": "ghep-cap",
+ "tieuDe": "Trực khu vui chơi",
+ "boiCanh": "Cuối tuần, khu vui chơi kín khách. Bộ đàm reo liên tục, bạn phải biết ngay cần làm gì.",
+ "nutBatDau": "Bật bộ đàm",
+ "thoiGian": 70,
+ "cap": [
+  {
+   "id": "lac",
+   "a": "Trẻ lạc ba mẹ",
+   "b": "Đứng yên với bé và báo bộ đàm",
+   "ten": "Trẻ lạc",
+   "muc": "1.1",
+   "cau": "Ở nguyên chỗ tìm thấy bé và báo trung tâm."
+  },
+  {
+   "id": "set",
+   "a": "Có sấm sét",
+   "b": "Dừng trò chơi ngoài trời",
+   "ten": "Sấm sét",
+   "muc": "2.1",
+   "cau": "Nghe sấm là dừng mọi trò chơi ngoài trời."
+  },
+  {
+   "id": "cao",
+   "a": "Bé thiếu chiều cao",
+   "b": "Mời sang trò phù hợp hơn",
+   "ten": "Thiếu chiều cao",
+   "muc": "2.3",
+   "cau": "Không cho chơi khi thiếu chiều cao, kể cả có người lớn đi cùng."
+  },
+  {
+   "id": "nga",
+   "a": "Khách ngã, đau cổ",
+   "b": "Không di chuyển, gọi y tế",
+   "ten": "Khách bị ngã",
+   "muc": "3.2",
+   "cau": "Nghi chấn thương cổ thì không di chuyển người bị nạn."
+  },
+  {
+   "id": "tui",
+   "a": "Túi lạ không có chủ",
+   "b": "Không chạm, giữ khách ra xa",
+   "ten": "Túi lạ",
+   "muc": "4.1",
+   "cau": "Không chạm vào vật lạ, giữ khoảng cách và báo an ninh."
+  },
+  {
+   "id": "dien",
+   "a": "Mất điện giữa lượt chơi",
+   "b": "Trấn an khách, chờ kỹ thuật",
+   "ten": "Mất điện",
+   "muc": "2.5",
+   "cau": "Khách ngồi yên tại chỗ cho tới khi kỹ thuật đưa xuống."
+  },
+  {
+   "id": "uot",
+   "a": "Sàn ướt trước cổng",
+   "b": "Đặt biển rồi lau khô",
+   "ten": "Sàn ướt",
+   "muc": "3.1",
+   "cau": "Đặt biển cảnh báo trước, lau sau."
+  },
+  {
+   "id": "chen",
+   "a": "Khách chen hàng, cãi nhau",
+   "b": "Tách hai bên, nói riêng từng người",
+   "ten": "Khách cãi nhau",
+   "muc": "4.3",
+   "cau": "Tách các bên ra trước khi tìm hiểu ai đúng ai sai."
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

@@ -1,0 +1,69 @@
+{
+ "kieu": "con-so",
+ "tieuDe": "Kỹ thuật tòa nhà: nhớ hay đoán?",
+ "boiCanh": "Sếp hỏi nhanh vài con số trong sổ tay vận hành. Không được mở sổ.",
+ "nutBatDau": "Trả lời sếp",
+ "so": [
+  {
+   "hoi": "Thang máy kẹt người. Kỹ thuật phải có mặt trong bao lâu?",
+   "donVi": "phút",
+   "nho": 1,
+   "lon": 30,
+   "buoc": 1,
+   "dung": 10,
+   "ten": "Thang máy kẹt",
+   "muc": "1.2",
+   "cau": "Có mặt tại thang trong 10 phút kể từ khi nhận báo.",
+   "hauQua": "Quá lâu thì người trong thang dễ hoảng loạn."
+  },
+  {
+   "hoi": "Để máy lạnh văn phòng ở mức nào?",
+   "donVi": "độ C",
+   "nho": 18,
+   "lon": 30,
+   "buoc": 1,
+   "dung": 26,
+   "ten": "Nhiệt độ máy lạnh",
+   "muc": "2.1",
+   "cau": "Đặt máy lạnh khu văn phòng ở 26 độ C.",
+   "hauQua": "Để thấp hơn thì tốn điện thấy rõ."
+  },
+  {
+   "hoi": "Bao lâu phải chạy thử máy phát điện một lần?",
+   "donVi": "ngày",
+   "nho": 5,
+   "lon": 60,
+   "buoc": 5,
+   "dung": 30,
+   "ten": "Chạy thử máy phát",
+   "muc": "3.1",
+   "cau": "Chạy thử máy phát điện 30 ngày một lần.",
+   "hauQua": "Máy để lâu không chạy dễ không nổ đúng lúc cần."
+  },
+  {
+   "hoi": "Lối thoát hiểm phải thoáng ít nhất bao nhiêu?",
+   "donVi": "cm",
+   "nho": 40,
+   "lon": 200,
+   "buoc": 10,
+   "dung": 120,
+   "ten": "Bề rộng lối thoát",
+   "muc": "4.2",
+   "cau": "Lối thoát hiểm phải thoáng ít nhất 120 cm.",
+   "hauQua": "Đủ cho hai người đi cạnh nhau."
+  },
+  {
+   "hoi": "Bình chữa cháy xách tay cách nhau tối đa bao xa?",
+   "donVi": "mét",
+   "nho": 5,
+   "lon": 50,
+   "buoc": 5,
+   "dung": 20,
+   "ten": "Khoảng cách bình chữa cháy",
+   "muc": "4.4",
+   "cau": "Mỗi điểm trong tầng cách bình gần nhất không quá 20 mét.",
+   "hauQua": "Xa hơn thì lửa đã lớn trước khi lấy được bình."
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

@@ -1,0 +1,138 @@
+{
+ "kieu": "tiep-khach",
+ "tieuDe": "Quầy tiếp đón, 9 giờ sáng",
+ "boiCanh": "Phòng khám đang đông. Một người mẹ bế con bước nhanh về phía bạn, nét mặt không vui.",
+ "nutBatDau": "Mở quầy",
+ "kienNhan": 55,
+ "khach": {
+  "ten": "Chị Hạnh",
+  "vai": "mẹ của bé Bông, 4 tuổi"
+ },
+ "boVe": "Chị Hạnh bế con sang phòng khám khác. Bé vẫn chưa được khám.",
+ "batDau": "mo",
+ "nut": {
+  "mo": {
+   "canh": "Bé Bông gục đầu trên vai mẹ.",
+   "loi": "Tôi hẹn 8 rưỡi mà giờ này chưa ai gọi. Các bạn làm ăn kiểu gì vậy?",
+   "chon": [
+    {
+     "t": "Em xin lỗi chị. Chị cho em xin tên bé để em xem ngay ạ.",
+     "toi": "tra",
+     "dung": true,
+     "dap": "Nguyễn An Bông. Bạn xem nhanh giúp tôi.",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn thì xin lỗi và hỏi rõ sự việc trước khi giải thích."
+    },
+    {
+     "t": "Dạ hôm nay đông quá, ai cũng phải chờ chị ạ.",
+     "toi": "gat",
+     "dap": "Đông là việc của các bạn. Tôi đã hẹn giờ rồi mà?",
+     "ten": "Giải thích trước khi xin lỗi",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn thì xin lỗi và hỏi rõ sự việc trước khi giải thích."
+    },
+    {
+     "t": "Chị ngồi chờ thêm chút, sắp tới lượt rồi ạ.",
+     "toi": "gat",
+     "dap": "Sắp là bao lâu? Bạn đã xem lịch chưa mà nói?",
+     "ten": "Hứa khi chưa tra lịch",
+     "muc": "2.1",
+     "cau": "Phải tra lịch hẹn trên hệ thống trước khi nói về thời gian chờ."
+    }
+   ]
+  },
+  "gat": {
+   "canh": "Mấy người đang chờ bắt đầu quay lại nhìn.",
+   "loi": "Tôi muốn gặp quản lý.",
+   "chon": [
+    {
+     "t": "Em sẽ mời quản lý. Trong lúc đó chị cho em tên bé để em tra lịch luôn.",
+     "toi": "tra",
+     "dung": true,
+     "dap": "Được. Nguyễn An Bông.",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn thì xin lỗi và hỏi rõ sự việc trước khi giải thích."
+    },
+    {
+     "t": "Quản lý đang họp, chị thông cảm giúp em.",
+     "toi": "tra",
+     "dap": "Thông cảm hoài. Tên bé là Nguyễn An Bông, tra đi.",
+     "ten": "Từ chối mà không đưa cách giải quyết",
+     "muc": "1.2",
+     "cau": "Khách phàn nàn thì xin lỗi và hỏi rõ sự việc trước khi giải thích."
+    }
+   ]
+  },
+  "tra": {
+   "canh": "Lịch hẹn 8:30 của bé có thật. Bác sĩ đang kẹt một ca khó, đã trễ 35 phút.",
+   "loi": "Sao rồi bạn?",
+   "chon": [
+    {
+     "t": "Bé đã trễ 35 phút do bác sĩ có ca khó. Em báo điều dưỡng trưởng đổi bác sĩ cho bé ngay.",
+     "toi": "sot",
+     "dung": true,
+     "dap": "Ừ, nói rõ vậy thì tôi còn biết đường.",
+     "muc": "2.4",
+     "cau": "Chờ quá 30 phút phải báo điều dưỡng trưởng xếp lại lịch."
+    },
+    {
+     "t": "Hệ thống ghi nhận rồi, chị chờ bác sĩ gọi tên nhé.",
+     "toi": "sot",
+     "dap": "Lại chờ? Tôi chờ hơn nửa tiếng rồi đó.",
+     "ten": "Trễ quá 30 phút mà không báo",
+     "muc": "2.4",
+     "cau": "Chờ quá 30 phút phải báo điều dưỡng trưởng xếp lại lịch."
+    },
+    {
+     "t": "Em cho bé vào ngay trong 5 phút nữa ạ.",
+     "toi": "sot",
+     "dap": "5 phút thật không? Tôi bấm giờ đó nha.",
+     "ten": "Hứa giờ khi chưa xác nhận",
+     "muc": "1.5",
+     "cau": "Chỉ hứa giờ khám khi hệ thống đã xác nhận.",
+     "doi": -10
+    }
+   ]
+  },
+  "sot": {
+   "canh": "Bé Bông mặt đỏ bừng, người lả đi.",
+   "loi": "Bé sốt từ đêm qua, giờ cứ lịm đi. Có sao không bạn?",
+   "chon": [
+    {
+     "t": "Em gọi điều dưỡng tới xem bé ngay bây giờ. Chị bế bé theo em.",
+     "toi": "tot",
+     "dung": true,
+     "muc": "3.1",
+     "cau": "Không nhận xét về bệnh tình. Có dấu hiệu nặng phải gọi điều dưỡng ngay."
+    },
+    {
+     "t": "Trẻ sốt thì hay ngủ li bì, chị đừng lo quá.",
+     "toi": "xau",
+     "ten": "Nhận xét bệnh thay bác sĩ",
+     "muc": "3.1",
+     "cau": "Không nhận xét về bệnh tình. Có dấu hiệu nặng phải gọi điều dưỡng ngay."
+    },
+    {
+     "t": "Chị cho bé uống hạ sốt trước, rồi chờ bác sĩ nhé.",
+     "toi": "xau",
+     "ten": "Tự khuyên dùng thuốc",
+     "muc": "3.1",
+     "cau": "Không nhận xét về bệnh tình. Có dấu hiệu nặng phải gọi điều dưỡng ngay."
+    }
+   ]
+  }
+ },
+ "ket": {
+  "tot": {
+   "loai": "tot",
+   "tieu": "Bé được khám kịp",
+   "t": "Điều dưỡng đo bé sốt 39,8 độ và chuyển khám ưu tiên. Chị Hạnh quay lại cảm ơn bạn."
+  },
+  "xau": {
+   "loai": "xau",
+   "tieu": "Bé bị bỏ sót",
+   "t": "Mười phút sau bé co giật ở ghế chờ. Dấu hiệu đã ở ngay trước mặt bạn."
+  }
+ },
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

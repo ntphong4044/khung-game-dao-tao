@@ -1,0 +1,195 @@
+{
+ "kieu": "duyet-nhanh",
+ "tieuDe": "Chốt sổ công tác phí",
+ "boiCanh": "16:45 ngày cuối tháng. Kế toán khóa sổ lúc 17:00 mà hồ sơ trên bàn vẫn còn một chồng.",
+ "nutBatDau": "Mở chồng hồ sơ",
+ "thoiGian": 110,
+ "giayMoiThe": 14,
+ "nhan": {
+  "trai": "Trả lại",
+  "phai": "Duyệt"
+ },
+ "the": [
+  {
+   "noiDung": "Taxi từ sân bay về khách sạn",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "320.000 đ"
+    ],
+    [
+     "Hóa đơn",
+     "Có"
+    ]
+   ],
+   "dung": "phai",
+   "ten": "Taxi có hóa đơn",
+   "muc": "2.1",
+   "cau": "Đi lại trong chuyến công tác được thanh toán theo hóa đơn.",
+   "hauQua": "Đủ hóa đơn, đúng mục đích."
+  },
+  {
+   "noiDung": "Khách sạn 2 đêm tại Đà Nẵng",
+   "chiTiet": [
+    [
+     "Mỗi đêm",
+     "1.900.000 đ"
+    ],
+    [
+     "Hóa đơn",
+     "Có"
+    ]
+   ],
+   "dung": "trai",
+   "ten": "Khách sạn vượt mức",
+   "muc": "2.3",
+   "cau": "Tiền phòng tối đa 1.500.000 đồng mỗi đêm.",
+   "hauQua": "Vượt 400.000 đồng mỗi đêm mà không có phê duyệt riêng."
+  },
+  {
+   "noiDung": "Ăn tối tiếp khách",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "2.400.000 đ"
+    ],
+    [
+     "Danh sách khách",
+     "Để trống"
+    ]
+   ],
+   "dung": "trai",
+   "ten": "Tiếp khách thiếu danh sách",
+   "muc": "3.2",
+   "cau": "Chi phí tiếp khách phải kèm tên và đơn vị của khách.",
+   "hauQua": "Không có danh sách thì không biết đã tiếp ai."
+  },
+  {
+   "noiDung": "Vé máy bay hạng phổ thông",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "3.150.000 đ"
+    ],
+    [
+     "Đặt trước",
+     "12 ngày"
+    ]
+   ],
+   "dung": "phai",
+   "ten": "Vé máy bay hợp lệ",
+   "muc": "2.2",
+   "cau": "Bay hạng phổ thông, đặt trước ít nhất 7 ngày.",
+   "hauQua": "Đúng hạng vé, đặt đủ sớm."
+  },
+  {
+   "noiDung": "Nước uống trong minibar",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "85.000 đ"
+    ],
+    [
+     "Hóa đơn",
+     "Có"
+    ]
+   ],
+   "dung": "trai",
+   "ten": "Đồ trong minibar",
+   "muc": "2.5",
+   "cau": "Không thanh toán đồ dùng trong minibar.",
+   "hauQua": "Có hóa đơn cũng không được, vì đây là chi tiêu cá nhân."
+  },
+  {
+   "noiDung": "Phí gửi xe ở sân bay",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "120.000 đ"
+    ],
+    [
+     "Vé gửi xe",
+     "Có"
+    ]
+   ],
+   "dung": "phai",
+   "ten": "Phí gửi xe",
+   "muc": "2.1",
+   "cau": "Đi lại trong chuyến công tác được thanh toán theo hóa đơn.",
+   "hauQua": "Vé gửi xe được tính như hóa đơn."
+  },
+  {
+   "noiDung": "Khách sạn 1 đêm tại Huế",
+   "chiTiet": [
+    [
+     "Mỗi đêm",
+     "1.450.000 đ"
+    ],
+    [
+     "Hóa đơn",
+     "Có"
+    ]
+   ],
+   "dung": "phai",
+   "ten": "Khách sạn trong mức",
+   "muc": "2.3",
+   "cau": "Tiền phòng tối đa 1.500.000 đồng mỗi đêm.",
+   "hauQua": "Vẫn nằm trong mức cho phép."
+  },
+  {
+   "noiDung": "Vé máy bay gấp",
+   "chiTiet": [
+    [
+     "Đặt trước",
+     "2 ngày"
+    ],
+    [
+     "Phê duyệt gấp",
+     "Không có"
+    ]
+   ],
+   "dung": "trai",
+   "ten": "Vé gấp không có phê duyệt",
+   "muc": "2.2",
+   "cau": "Bay hạng phổ thông, đặt trước ít nhất 7 ngày.",
+   "hauQua": "Đặt sát ngày thì phải có phê duyệt kèm theo."
+  },
+  {
+   "noiDung": "Hồ sơ chuyến đi tháng 11",
+   "chiTiet": [
+    [
+     "Ngày về",
+     "14/11"
+    ],
+    [
+     "Ngày nộp",
+     "28/12"
+    ]
+   ],
+   "dung": "trai",
+   "ten": "Nộp hồ sơ trễ",
+   "muc": "4.1",
+   "cau": "Nộp hồ sơ trong 30 ngày kể từ ngày về.",
+   "hauQua": "Đã qua 44 ngày."
+  },
+  {
+   "noiDung": "Ăn trưa tiếp đối tác",
+   "chiTiet": [
+    [
+     "Số tiền",
+     "900.000 đ"
+    ],
+    [
+     "Danh sách khách",
+     "3 người, đủ đơn vị"
+    ]
+   ],
+   "dung": "phai",
+   "ten": "Tiếp khách đủ hồ sơ",
+   "muc": "3.2",
+   "cau": "Chi phí tiếp khách phải kèm tên và đơn vị của khách.",
+   "hauQua": "Đủ tên và đơn vị của khách."
+  }
+ ],
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}

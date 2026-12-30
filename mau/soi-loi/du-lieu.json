@@ -1,0 +1,156 @@
+{
+ "kieu": "soi-loi",
+ "tieuDe": "Ca trực cuối ngày",
+ "boiCanh": "18:10, văn phòng đã về hết. Bạn đi một vòng kiểm tra trước khi khóa cửa. Có người đã rời bàn quá vội.",
+ "thoiGian": 75,
+ "dat": 0.7,
+ "rong": 1600,
+ "cao": 1000,
+ "anh": "hien-truong.svg",
+ "moTaAnh": "Văn phòng cuối ngày với bàn làm việc, cửa thoát hiểm, bình chữa cháy và máy hủy giấy",
+ "loi": [
+  {
+   "id": "manhinh",
+   "ten": "Màn hình chưa khóa",
+   "thay": "Ghế trống, màn hình vẫn đang mở một bảng tính.",
+   "hauQua": "Ai đi ngang cũng đọc được bảng lương của cả phòng.",
+   "muc": "1.1",
+   "cau": "Rời bàn phải khóa màn hình, kể cả khi chỉ đi vài phút.",
+   "x": 23.6,
+   "y": 35.2,
+   "w": 16.2,
+   "h": 19.6
+  },
+  {
+   "id": "matkhau",
+   "ten": "Mật khẩu dán trên màn hình",
+   "thay": "Một tờ giấy nhớ màu vàng dán ở mép màn hình.",
+   "hauQua": "Có mật khẩu rồi thì khóa màn hình cũng vô ích.",
+   "muc": "1.2",
+   "cau": "Không ghi mật khẩu ra giấy hoặc dán ở nơi người khác nhìn thấy.",
+   "x": 40.0,
+   "y": 40.6,
+   "w": 4.9,
+   "h": 7.6
+  },
+  {
+   "id": "mat",
+   "ten": "Hồ sơ MẬT để trên bàn",
+   "thay": "Một tập hồ sơ bìa đỏ nằm ở góc bàn.",
+   "hauQua": "Tập này đáng lẽ phải nằm trong tủ khóa từ lúc 18 giờ.",
+   "muc": "2.1",
+   "cau": "Tài liệu đóng dấu MẬT phải cất vào tủ khóa trước khi rời bàn.",
+   "x": 12.0,
+   "y": 58.6,
+   "w": 8.8,
+   "h": 7.8
+  },
+  {
+   "id": "rac",
+   "ten": "Danh sách khách trong thùng rác",
+   "thay": "Thùng rác thường có một tờ giấy in thò ra ngoài.",
+   "hauQua": "Máy hủy giấy đặt ngay gần đó mà không ai dùng.",
+   "muc": "2.2",
+   "cau": "Giấy có thông tin khách hàng phải cho vào máy hủy, không bỏ vào thùng rác thường.",
+   "x": 58.6,
+   "y": 76.0,
+   "w": 7.4,
+   "h": 17.4
+  },
+  {
+   "id": "the",
+   "ten": "Thẻ nhân viên bỏ quên",
+   "thay": "Một tấm thẻ có dây đeo nằm trên bàn.",
+   "hauQua": "Ai nhặt được cũng có thể quẹt cửa vào tòa nhà.",
+   "muc": "3.1",
+   "cau": "Thẻ nhân viên phải mang theo người, không để lại trên bàn.",
+   "x": 47.6,
+   "y": 60.2,
+   "w": 7.9,
+   "h": 6.8
+  },
+  {
+   "id": "cua",
+   "ten": "Thùng hàng chắn lối thoát",
+   "thay": "Mấy thùng các-tông xếp trước một cánh cửa.",
+   "hauQua": "Có cháy thì đây là lối ra duy nhất ở phía này.",
+   "muc": "3.2",
+   "cau": "Không để bất cứ vật gì chắn trước lối thoát hiểm.",
+   "x": 66.6,
+   "y": 55.6,
+   "w": 16.2,
+   "h": 25.0
+  },
+  {
+   "id": "dien",
+   "ten": "Ổ cắm nối tiếp nhau",
+   "thay": "Dưới sàn có hai ổ cắm kéo dài.",
+   "hauQua": "Ổ sau cắm vào ổ trước, dây dễ nóng chảy khi không có ai trông.",
+   "muc": "4.1",
+   "cau": "Không cắm ổ điện kéo dài này vào ổ điện kéo dài khác.",
+   "x": 11.2,
+   "y": 88.2,
+   "w": 19.2,
+   "h": 8.4
+  }
+ ],
+ "nhieu": [
+  {
+   "id": "coc",
+   "ten": "Cốc nước có nắp",
+   "thay": "Một cốc nước đặt gần máy tính.",
+   "muc": "4.2",
+   "cau": "Được để đồ uống cạnh máy tính nếu cốc có nắp đậy kín.",
+   "x": 44.2,
+   "y": 53.2,
+   "w": 3.8,
+   "h": 8.0
+  },
+  {
+   "id": "laptop",
+   "ten": "Máy tính xách tay đã khóa",
+   "thay": "Chiếc máy tính xách tay ở bàn bên vẫn sáng màn hình.",
+   "muc": "1.1",
+   "cau": "Rời bàn phải khóa màn hình, kể cả khi chỉ đi vài phút.",
+   "x": 90.4,
+   "y": 52.4,
+   "w": 9.4,
+   "h": 11.8
+  },
+  {
+   "id": "cay",
+   "ten": "Chậu cây trên bàn",
+   "thay": "Một chậu cây nhỏ đặt ở góc bàn.",
+   "muc": "5.1",
+   "cau": "Được để cây nhỏ hoặc ảnh gia đình trên bàn làm việc.",
+   "x": 48.8,
+   "y": 48.6,
+   "w": 4.1,
+   "h": 11.0
+  },
+  {
+   "id": "binh",
+   "ten": "Bình chữa cháy",
+   "thay": "Bình chữa cháy treo trên tường, phía trước để trống.",
+   "muc": "3.3",
+   "cau": "Bình chữa cháy phải ở đúng vị trí và không bị che khuất.",
+   "x": 82.2,
+   "y": 46.0,
+   "w": 5.2,
+   "h": 18.0
+  },
+  {
+   "id": "nhap",
+   "ten": "Giấy nháp",
+   "thay": "Một tờ giấy viết tay để cạnh bàn phím.",
+   "muc": "2.3",
+   "cau": "Giấy nháp không có thông tin khách hàng hoặc số liệu nội bộ được để trên bàn.",
+   "x": 20.8,
+   "y": 59.2,
+   "w": 3.8,
+   "h": 4.4
+  }
+ ],
+ "nutBatDau": "Bắt đầu kiểm tra",
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+}
