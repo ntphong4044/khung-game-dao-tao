@@ -872,5 +872,11 @@
    "tieu": "Phải đóng cửa khu nghỉ",
    "t": "Khách được chuyển đi ngay trong đêm. Sáng ra, việc đầu tiên là viết bản giải trình."
   }
+ },
+ "giaoDien": {
+  "ten": "Trực vận hành",
+  "logo": {
+   "anh": "logo.svg"
+  }
  }
 }

@@ -303,14 +303,48 @@ def nhung(d,tm):
     if kho: r['_anh']=kho
     return r
 
+def _mau(s):
+    s=s.strip().lower()
+    if not re.fullmatch(r'#([0-9a-f]{3}|[0-9a-f]{6})',s): return None
+    h=s[1:]; h=''.join(c*2 for c in h) if len(h)==3 else h
+    v=[int(h[i:i+2],16)/255 for i in (0,2,4)]; v=[c/12.92 if c<=.03928 else ((c+.055)/1.055)**2.4 for c in v]
+    return .2126*v[0]+.7152*v[1]+.0722*v[2]
+
+def ao(d,tm):
+    """Đọc giao-dien.css của đơn vị: chặn thứ làm hỏng game, đo độ tương phản, nhúng ảnh và font."""
+    p=tm/'giao-dien.css'; loi=[]; nhac=[]
+    if not p.exists(): return '',[],['chưa có giao-dien.css, game đang mặc giao diện mặc định']
+    s=re.sub(r'/\*.*?\*/','',p.read_text(encoding='utf-8-sig'),flags=re.S)
+    if '<' in s: loi.append('giao-dien.css: chỉ viết CSS, không có thẻ HTML')
+    if s.count('{')!=s.count('}'): loi.append('giao-dien.css: thiếu hoặc thừa ngoặc nhọn')
+    if '@import' in s or re.search(r'url\(\s*["\']?(https?:)?//',s): loi.append('giao-dien.css: không gọi file trên mạng, tải ảnh và font về thư mục game rồi dùng url(ten-file)')
+    if re.search(r'pointer-events|@layer',s): loi.append('giao-dien.css: không dùng pointer-events hay @layer, dễ làm nút không bấm được')
+    if re.search(r'(#ht|#phieu|#vung|#man|\.man)[^{},]*\{[^}]*(overflow\s*:\s*(hidden|clip)|display\s*:\s*none)',s): loi.append('giao-dien.css: không khóa cuộn hay ẩn #ht, #phieu, #vung, #man')
+    b={'chinh':'#14323a','nhan':'#f2b632','chu-nhan':'#1d2529','chu-nen':'#182024','giay':'#ffffff','muc':'#182024','mo':'#5b666c','tam':'#ffffff','chu-tam':'#182024','sai':'#c2301d','dung':'#17734f',**(d.get('mau') or {})}
+    for r in re.findall(r':root\s*\{([^}]*)\}',s): b.update({k:v for k,v in re.findall(r'--([\w-]+)\s*:\s*([^;]+)',r)})
+    for c,n,t in (('chu-nen','nen','chữ trên nền trang'),('muc','giay','chữ trên thẻ'),('muc','trong','chữ trên ô chọn'),('mo','giay','chữ phụ trên thẻ'),('chu-nhan','nhan','chữ trên nút chính'),('chu-tam','tam','chữ trên thanh đầu trang')):
+        x,y=_mau(b.get(c,'')),_mau(b.get(n,''))
+        if x is None or y is None: continue
+        k=(max(x,y)+.05)/(min(x,y)+.05)
+        if k<4.5: loi.append(f'giao-dien.css: {t} khó đọc, --{c} trên --{n} mới đạt {k:.1f}, cần 4.5')
+    def nh(m):
+        f=m[1]
+        if f.startswith(('data:','#')): return m[0]
+        q=tm/f
+        if not q.is_file(): loi.append(f'giao-dien.css: không thấy file {f}'); return m[0]
+        ma={'.woff2':'font/woff2','.woff':'font/woff','.svg':'image/svg+xml'}.get(q.suffix) or mimetypes.guess_type(f)[0] or 'application/octet-stream'
+        return f'url("data:{ma};base64,{base64.b64encode(q.read_bytes()).decode()}")'
+    return re.sub(r'url\(\s*["\']?([^"\')]+?)["\']?\s*\)',nh,s),loi,nhac
+
 def goi(tm):
     try: d=json.loads((tm/'du-lieu.json').read_text(encoding='utf-8-sig'))
     except Exception as e: print(f'{tm.name}: LỖI đọc du-lieu.json: {e}'); return False
-    loi,nhac=soat(d,tm)
+    loi,nhac=soat(d,tm); css,l2,n2=ao(d,tm); loi+=l2; nhac+=n2
+    if not (d.get('giaoDien') or {}).get('ten'): nhac.append('chưa có "giaoDien": {"ten": tên đơn vị, "logo": {"anh": file}}')
     for x in nhac: print(f'{tm.name}: nhắc: {x}')
     for x in loi: print(f'{tm.name}: LỖI {x}')
     if loi: return False
-    s=(KHUNG/(d['kieu']+'.html')).read_text(encoding='utf-8').replace('<title>Game đào tạo</title>','<title>'+html.escape(d['tieuDe'])+'</title>').replace('/*DU_LIEU*/',json.dumps(nhung(d,tm),ensure_ascii=False).replace('</','<\\/'))
+    s=(KHUNG/(d['kieu']+'.html')).read_text(encoding='utf-8').replace('<title>Game đào tạo</title>','<title>'+html.escape(d['tieuDe'])+'</title>').replace('/*DU_LIEU*/',json.dumps(nhung(d,tm),ensure_ascii=False).replace('</','<\\/')).replace('/*AO*/',css)
     if '/*TRO ' in s:
         dung={x['kieu'] for x in tim(d,'kieu')}
         s=re.sub(r'/\*TRO ([\w-]+)\*/\n(.*?)/\*HET \1\*/\n',lambda m:m[2] if m[1] in dung else '',s,flags=re.S)

@@ -1,11 +1,12 @@
 # Khung game đào tạo
 
-Khung game dựng sẵn để biến quy định, quy trình của một đơn vị thành game chơi trên điện thoại. Chỉ cần viết nội dung vào `du-lieu.json`, không phải sửa code.
+Khung game dựng sẵn để biến quy định, quy trình của một đơn vị thành game chơi trên máy tính và điện thoại. Chỉ cần viết nội dung vào `du-lieu.json`, không phải sửa code. Muốn đổi giao diện thì đặt `giao-dien.css` và logo cạnh `du-lieu.json`.
 
 | File | Việc |
 |---|---|
 | `khung/*.html` | 4 game lớn (`hanh-trinh`, `dieu-tra`, `dieu-hanh`, `dau-tri`) và 8 trò nhỏ |
 | `mau/*/du-lieu.json` | Nội dung mẫu của từng game |
+| `mau/dieu-hanh/giao-dien.css` | Mẫu giao diện riêng: màu, font, kiểu khối |
 | `dong-goi.py` | Kiểm tra nội dung rồi ghép thành một file `game.html` |
 | `anh.py` | Liệt kê ảnh cần tạo, rồi gắn ảnh vào đúng chỗ |
 
@@ -17,4 +18,4 @@ python anh.py ke mau/dieu-tra       # liệt kê ảnh cần tạo
 python anh.py gan mau/dieu-tra      # gắn ảnh đã đặt vào thư mục
 ```
 
-Chỉ cần Python 3, không cài thêm gì. Quy định trong các mẫu là tự soạn để minh họa, không phải của công ty nào.
+Chỉ cần Python 3, không cài thêm gì. Quy định trong các mẫu là tự soạn để minh họa, không phải của công ty nào. Font Chakra Petch trong mẫu theo giấy phép SIL Open Font License 1.1.
