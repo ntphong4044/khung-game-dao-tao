@@ -84,8 +84,14 @@ button:focus-visible{outline:3px solid var(--nhan);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}#moc.dap{animation-duration:1s!important}}
 /* khi không có trò nhỏ, lớp này rỗng và không được chắn chuột của game lớn */
 #vung:empty{pointer-events:none!important}
-.cot{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}.cot .lc{min-height:84px;justify-content:center;text-align:center;font-size:15.5px}.cot .bay_{visibility:hidden}
+/* Hai cột tách hẳn nhau, có tên cột. Cột đang tới lượt chạm thì tên cột sáng lên */
+.cot{display:grid;grid-template-columns:1fr 1fr;gap:12px clamp(30px,13vw,150px);align-content:start}
+.cot h3{font-size:16px;font-weight:700;text-align:center;color:var(--chu-nen);line-height:1.3;padding:0 4px 8px;border-bottom:4px solid color-mix(in srgb,currentColor 25%,transparent);margin-bottom:4px;align-self:end}
+.cot.l1 h3:nth-child(1),.cot.l2 h3:nth-child(2){border-color:var(--nhan)}
+.cot .lc{min-height:84px;justify-content:center;text-align:center;font-size:15.5px}.cot .bay_{visibility:hidden}
+.buocG{align-self:center;background:var(--nhan);color:var(--chu-nhan);font-weight:700;font-size:16px;line-height:1.35;border-radius:999px;padding:9px 20px;text-align:center}
 [data-kieu="ghep-cap"] #vung{justify-content:safe center}
+@media(max-width:600px){.cot .lc{padding:10px;font-size:15px}}
 /* MÀN MỞ ĐẦU, MÀN KẾT, THANH ĐẦU TRANG VÀ BỐ CỤC MÀN HÌNH TO (từ 1000px) */
 h1,h2,.mai,.kq,.ten_chang{font-family:var(--phong-tieu-de)}
 .hieu_ img{display:block;max-height:44px;max-width:190px;object-fit:contain}.hieu_ b{font:800 18px/1.2 var(--phong-tieu-de)}
@@ -245,11 +251,12 @@ return{get D(){return D},get cam(){return cam},choiChang:choiChang,hinh:hinh,tra
 KIEU['ghep-cap']={ten:'Ghép cặp',gio:60,donVi:'cặp đúng ngay lần đầu',xongRoi:'Ghép xong hết',
 cach:function(){return[['tay','Chạm một ô bên trái, rồi chạm ô bên phải khớp với nó.'],['gio','Ghép sai bị trừ 4 giây.'],['luat','Ghép đúng liên tiếp để nhân điểm.']]},
 nhan:function(s){return 'Đã ghép '+s.da+'/'+s.tong+' cặp'},
-bat:function(S){var ds=G.rut(G.D.cap),v=G.$('vung'),n=0;S.tong=ds.length;
- function mo(){var p=ds.slice(n,n+4),A=null,B=null,hong={},con=p.length;v.innerHTML='';var c=G.el('div','cot'),L=G.tron(p),R=G.tron(p);v.appendChild(c);v.appendChild(G.el('p','noi',''));
-  function thu(){if(!A||!B)return;var a=A,b=B;A=B=null;a.e.classList.remove('c');b.e.classList.remove('c');if(a.d===b.d){if(hong[a.d.id]){S.diem+=50;S.chuoi=0;G.nhac([523])}else G.dung();S.da++;con--;[a.e,b.e].forEach(function(e){e.classList.add('d');e.disabled=true;setTimeout(function(){e.classList.add('bay_')},380)});v.lastChild.textContent='Mục '+a.d.muc+': '+a.d.cau;G.ve();if(!con){var T=S;setTimeout(function(){if(T!==G.S||S.het)return;n+=4;n<ds.length?mo():G.ket(true)},1100)}}
-   else{hong[a.d.id]=1;G.bay(G.sai(a.d,4),'#ffb3a4');G.rung(a.e);G.rung(b.e)}}
-  p.forEach(function(_,i){[[L[i],'a'],[R[i],'b']].forEach(function(z){var o={d:z[0]};o.e=G.nut('lc vao',z[0][z[1]],function(){if(S.nghi)return;G.am(600,.05,'sine',.07);var cu=z[1]==='a'?A:B;if(cu)cu.e.classList.remove('c');o.e.classList.add('c');if(z[1]==='a')A=o;else B=o;thu()});c.appendChild(o.e)})})}
+bat:function(S){var D=G.D,ds=G.rut(D.cap),v=G.$('vung'),n=0;S.tong=ds.length;
+ function mo(){var p=ds.slice(n,n+4),A=null,B=null,hong={},con=p.length,L=G.tron(p),R=G.tron(p);v.innerHTML='';var b=G.el('div','buocG'),c=G.el('div','cot');b.setAttribute('role','status');v.appendChild(b);v.appendChild(c);c.appendChild(G.el('h3','',D.cotA||'Cột bên trái'));c.appendChild(G.el('h3','',D.cotB||'Cột bên phải'));v.appendChild(G.el('p','noi',''));
+  function nhacB(){c.className='cot'+(con?A?' l2':' l1':'');b.textContent=!con?'Xong bảng này!':A?'Giờ chọn ô bên phải khớp với nó':B?'Giờ chọn ô bên trái khớp với nó':'Chọn một ô bên trái'}
+  function thu(){if(!A||!B)return;var a=A,z=B;A=B=null;a.e.classList.remove('c');z.e.classList.remove('c');if(a.d===z.d){if(hong[a.d.id]){S.diem+=50;S.chuoi=0;G.nhac([523])}else G.dung();S.da++;con--;[a.e,z.e].forEach(function(e){e.classList.add('d');e.disabled=true;setTimeout(function(){e.classList.add('bay_')},380)});v.lastChild.textContent='Mục '+a.d.muc+': '+a.d.cau;G.ve();if(!con){var T=S;setTimeout(function(){if(T!==G.S||S.het)return;n+=4;n<ds.length?mo():G.ket(true)},1100)}}
+   else{hong[a.d.id]=1;G.bay(G.sai(a.d,4),'#ffb3a4');G.rung(a.e);G.rung(z.e)}}
+  p.forEach(function(_,i){[[L[i],'a'],[R[i],'b']].forEach(function(z){var o={d:z[0]};o.e=G.nut('lc vao',z[0][z[1]],function(){if(S.nghi)return;G.am(600,.05,'sine',.07);var cu=z[1]==='a'?A:B;if(cu)cu.e.classList.remove('c');o.e.classList.add('c');if(z[1]==='a')A=o;else B=o;thu();nhacB()});c.appendChild(o.e)})});nhacB()}
  mo()},
 liet:function(D){return D.cap.map(function(d){return[d.a,d.b,d]})}};
 

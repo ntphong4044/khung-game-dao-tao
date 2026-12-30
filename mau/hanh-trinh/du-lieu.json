@@ -668,7 +668,7 @@
    }
   },
   {
-   "kieu": "ghep-cap",
+   "kieu": "ghep-cap", "cotA": "Tình huống", "cotB": "Cách làm đúng",
    "tieuDe": "Bốn cuộc gọi cùng lúc",
    "boiCanh": "Bộ đàm reo liên tục từ hành lang. Phải biết ngay việc nào xử lý thế nào.",
    "noi": "Hành lang tầng 2",

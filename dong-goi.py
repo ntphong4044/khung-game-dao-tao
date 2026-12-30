@@ -202,7 +202,7 @@ def soat(d,tm):
         for i in ids:
             if not any(x.get('nhom')==i for x in mo): loi.append(f'nhóm {i} không có món nào')
     elif k=='ghep-cap':
-        v=ds('cap',6); trung(v,'id','cap'); trung(v,'a','cap'); trung(v,'b','cap')
+        v=ds('cap',6); can(d,['cotA','cotB'],'ghep-cap (tên hai cột, ví dụ "Tình huống" và "Cách xử lý")'); dai(d.get('cotA'),24,'cotA'); dai(d.get('cotB'),24,'cotB'); trung(v,'id','cap'); trung(v,'a','cap'); trung(v,'b','cap')
         if (d.get('moiLuot') or len(v))%4==1: loi.append('số cặp chia 4 dư 1, màn cuối chỉ còn một cặp. Thêm hoặc bớt một cặp')
         for n,x in enumerate(v,1): c=f'cặp {n}'; quy(x,c); can(x,['id','a','b'],c); dai(x.get('a'),45,c); dai(x.get('b'),45,c)
     elif k=='con-so':

@@ -469,7 +469,7 @@
   },
   {
    "tro": {
-    "kieu": "ghep-cap",
+    "kieu": "ghep-cap", "cotA": "Tình huống", "cotB": "Cách làm đúng",
     "tieuDe": "Câu nào làm người ta im?",
     "boiCanh": "Linh ghi lại vài câu quản lý hay nói khi nghe tin xấu. Ghép mỗi câu với một cách nói khác mở lời hơn.",
     "thoiGian": 150,
