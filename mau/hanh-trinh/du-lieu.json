@@ -1099,5 +1099,169 @@
    }
   ]
  },
- "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật"
+ "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật",
+ "kienThuc": [
+  {
+   "ma": "1.1",
+   "y": "Rời bàn phải khóa màn hình, kể cả khi chỉ đi vài phút.",
+   "muc": "1.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "1.2",
+   "y": "Không ghi mật khẩu ra giấy hoặc dán ở nơi người khác nhìn thấy.",
+   "muc": "1.2",
+   "bac": "nen"
+  },
+  {
+   "ma": "10.1",
+   "y": "Sàn ướt: đặt biển cảnh báo trước, lau sau.",
+   "muc": "10.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "10.2",
+   "y": "Thang cuốn có tiếng lạ: dừng thang, chặn hai đầu, gọi kỹ thuật.",
+   "muc": "10.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "10.3",
+   "y": "Khách bị ngã: không tự di chuyển khách, gọi y tế của tòa nhà.",
+   "muc": "10.3",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "10.4",
+   "y": "Hành lang thoát hiểm không để bất cứ vật gì, dù chỉ vài phút.",
+   "muc": "10.4",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "10.5",
+   "y": "Vật lạ không có chủ: không chạm vào, giữ khách ra xa, báo an ninh.",
+   "muc": "10.5",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "2.1",
+   "y": "Tài liệu đóng dấu MẬT phải cất vào tủ khóa trước khi rời bàn.",
+   "muc": "2.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "2.2",
+   "y": "Giấy có thông tin khách hàng phải cho vào máy hủy, không bỏ vào thùng rác thường.",
+   "muc": "2.2",
+   "bac": "nen"
+  },
+  {
+   "ma": "2.3",
+   "y": "Giấy nháp không có thông tin khách hàng hoặc số liệu nội bộ được để trên bàn.",
+   "muc": "2.3",
+   "bac": "nen"
+  },
+  {
+   "ma": "3.1",
+   "y": "Thẻ nhân viên phải mang theo người, không để lại trên bàn.",
+   "muc": "3.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "3.2",
+   "y": "Không để bất cứ vật gì chắn trước lối thoát hiểm.",
+   "muc": "3.2",
+   "bac": "nen"
+  },
+  {
+   "ma": "3.3",
+   "y": "Bình chữa cháy phải ở đúng vị trí và không bị che khuất.",
+   "muc": "3.3",
+   "bac": "nen"
+  },
+  {
+   "ma": "4.1",
+   "y": "Không cắm ổ điện kéo dài này vào ổ điện kéo dài khác.",
+   "muc": "4.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "4.2",
+   "y": "Được để đồ uống cạnh máy tính nếu cốc có nắp đậy kín.",
+   "muc": "4.2",
+   "bac": "nen"
+  },
+  {
+   "ma": "5.1",
+   "y": "Được để cây nhỏ hoặc ảnh gia đình trên bàn làm việc.",
+   "muc": "5.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "6.1",
+   "y": "Gặp trẻ lạc: ở nguyên tại chỗ với bé và báo trung tâm, không dẫn bé đi nơi khác.",
+   "muc": "6.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "6.2",
+   "y": "Không đọc tên hay đặc điểm của trẻ lạc trên loa.",
+   "muc": "6.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "6.3",
+   "y": "Chỉ trao trẻ khi người nhận nói đúng thông tin và ký biên bản.",
+   "muc": "6.3",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "7.1",
+   "y": "Hàng dễ cháy để ở kho riêng có khóa, xa nguồn nhiệt.",
+   "muc": "7.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "7.2",
+   "y": "Thực phẩm để trên kệ, cách sàn ít nhất 15 cm.",
+   "muc": "7.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "7.3",
+   "y": "Hàng thường xếp kho chung, thấp hơn đầu phun nước 50 cm.",
+   "muc": "7.3",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "8.1",
+   "y": "Có báo cháy: kiểm tra tại chỗ, báo động, gọi 114, sơ tán, rồi mới điểm danh.",
+   "muc": "8.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "8.2",
+   "y": "Thử máy bơm: báo trung tâm, chuyển sang chạy tay, chạy 10 phút, ghi sổ, trả về tự động.",
+   "muc": "8.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "9.1",
+   "y": "Nhà thầu vào cổng phải có giấy phép còn hạn trong ngày.",
+   "muc": "9.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "9.2",
+   "y": "Việc sinh lửa phải có giấy phép riêng và người trực chữa cháy.",
+   "muc": "9.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "9.3",
+   "y": "Xe giao hàng chỉ vào từ 22 giờ đến 9 giờ sáng.",
+   "muc": "9.3",
+   "bac": "bat-buoc"
+  }
+ ]
 }

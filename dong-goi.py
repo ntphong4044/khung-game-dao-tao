@@ -256,7 +256,7 @@ def soat(d,tm):
         for n in N:
             z=f'nhân chứng {n.get("ten")}'; can(n,['id','ten','vai','chao','khai'],z); kh=n.get('khai') or []
             if len(kh)<2: nhac.append(z+': nên có ít nhất 2 lời khai, trong đó có câu thật')
-            if not any(x.get('sai') for x in kh): nhac.append(z+': không có lời khai nào sai')
+            if not any(x.get('sai') for x in kh): nhac.append(z+': không có lời khai nào sai. Tài liệu có lời khai mâu thuẫn thì thêm, không có thì để nguyên, đừng bịa cho người có thật')
             for x in kh:
                 can(x,['id','t'],z); dai(x.get('t'),120,z+' lời khai')
                 if x.get('sai'):
@@ -474,6 +474,8 @@ def ao(d,tm):
     if '@import' in s or re.search(r'url\(\s*["\']?(https?:)?//',s): loi.append('giao-dien.css: không gọi file trên mạng, tải ảnh và font về thư mục game rồi dùng url(ten-file)')
     if re.search(r'pointer-events|@layer',s): loi.append('giao-dien.css: không dùng pointer-events hay @layer, dễ làm nút không bấm được')
     if re.search(r'(#ht|#phieu|#vung|#man|\.man)[^{},]*\{[^}]*(overflow\s*:\s*(hidden|clip)|display\s*:\s*none)',s): loi.append('giao-dien.css: không khóa cuộn hay ẩn #ht, #phieu, #vung, #man')
+    for ch,th in re.findall(r'([^{}]+)\{([^{}]*)\}',s):
+        if re.search(r'(^|;)\s*color\s*:',th) and any(re.fullmatch(r'(\.nut)?\.vien(\.trang)?',c.strip()) for c in ch.split(',')): loi.append('giao-dien.css: bỏ "color" ở .nut.vien. Nút phụ nằm cả trên nền trang lẫn trên thẻ, tô một màu thì có chỗ chữ chìm mất. Khung tự lấy màu chữ của nơi đặt nút')
     b={'chinh':'#14323a','chu-chinh':'#ffffff','nhan':'#f2b632','chu-nhan':'#1d2529','chu-nen':'#182024','giay':'#ffffff','muc':'#182024','mo':'#5b666c','tam':'#ffffff','chu-tam':'#182024','sai':'#c2301d','dung':'#17734f',**(d.get('mau') or {})}
     for r in re.findall(r':root\s*\{([^}]*)\}',s): b.update({k:v for k,v in re.findall(r'--([\w-]+)\s*:\s*([^;]+)',r)})
     for c,n,t in (('chu-nen','nen','chữ trên nền trang'),('muc','giay','chữ trên thẻ'),('muc','trong','chữ trên ô chọn'),('mo','giay','chữ phụ trên thẻ'),('chu-nhan','nhan','chữ trên nút chính'),('chu-tam','tam','chữ trên thanh đầu trang'),('chu-chinh','chinh','chữ trên mảng màu thương hiệu')):
@@ -490,10 +492,47 @@ def ao(d,tm):
         return f'url("data:{ma};base64,{base64.b64encode(q.read_bytes()).decode()}")'
     return re.sub(r'url\(\s*["\']?([^"\')]+?)["\']?\s*\)',nh,s),loi,nhac
 
+def do_phu(d,tm):
+    """Đối chiếu danh sách ý kiến thức với câu hỏi trong game: ý bắt buộc nào chưa ai hỏi tới thì báo LỖI. Ghi bảng ra do-phu.md."""
+    K=d.get('kienThuc')
+    if not K: return [],['chưa có "kienThuc": chưa biết game hỏi hết tài liệu hay chưa']
+    loi,nhac=[],[]; ma=[str(k.get('ma')) for k in K]; o={m:[] for m in ma}
+    for m in {m for m in ma if ma.count(m)>1}: loi.append(f'kienThuc: mã "{m}" bị trùng')
+    for k in K:
+        for z in ('ma','y','muc'):
+            if not k.get(z): loi.append(f'kienThuc "{k.get("ma")}": thiếu "{z}"')
+        if k.get('bac') not in ('bat-buoc','nen','tra-cuu'): loi.append(f'kienThuc "{k.get("ma")}": bac phải là bat-buoc, nen hoặc tra-cuu')
+    def di(x,duong):
+        if isinstance(x,list):
+            for i,y in enumerate(x,1): di(y,duong+[i])
+        elif isinstance(x,dict):
+            ph=x.get('phu'); ph=[ph] if isinstance(ph,str) else ph
+            for m in ph if ph is not None else [x['muc']] if x.get('muc') in o else []:
+                if m not in o: loi.append(f'"phu" ghi ý "{m}" không có trong kienThuc'); continue
+                o[m].append((duong,next((str(x[z]) for z in ('hoi','canh','noiDung','a','t','thay','ten') if isinstance(x.get(z),str)),'')))
+            for a,b in x.items(): di(b,duong+[a])
+    # thẻ của dau-tri là đáp án cầm trên tay, không tính là câu hỏi
+    di({a:b for a,b in d.items() if a not in ('kienThuc',)+(('the',) if d.get('kieu')=='dau-tri' else ())},[])
+    ten={'bat-buoc':'bắt buộc','nen':'nên có','tra-cuu':'tra cứu'}; dong=['# Độ phủ kiến thức','','| Mã | Ý trong tài liệu | Mục | Bậc | Số lần gặp | Gặp ở đâu |','|---|---|---|---|---|---|']
+    sach=lambda t:re.sub(r'\s+',' ',str(t)).replace('|','/')
+    for k in K:
+        m=str(k.get('ma')); g=o[m]; bo=k.get('bo'); b=k.get('bac')
+        if b=='bat-buoc' and bo and not k.get('duyetBo'): loi.append(f'ý bắt buộc {m} bị bỏ ra: phải được người dùng đồng ý rồi mới thêm "duyetBo": true')
+        elif b=='bat-buoc' and not bo and not g: loi.append(f'ý bắt buộc {m} chưa có câu nào hỏi tới: {sach(k.get("y"))[:80]}')
+        elif b=='bat-buoc' and not bo and len(g)<2: nhac.append(f'ý bắt buộc {m} mới gặp một lần, nên gặp lại ở một màn khác')
+        elif b=='nen' and not bo and not g: nhac.append(f'ý nên có {m} chưa dùng: thêm vào câu gần nhất, hoặc ghi lý do bỏ ở "bo"')
+        cho='<br>'.join('.'.join(map(str,dd))+': '+sach(t)[:70] for dd,t in g) or (f'bỏ ra: {sach(bo)}' if bo else 'chưa dùng')
+        dong.append(f'| {m} | {sach(k.get("y"))} | {sach(k.get("muc"))} | {ten.get(b,b)} | {len(g)} | {cho} |')
+    dem=lambda b:(sum(bool(o[str(k.get("ma"))]) for k in K if k.get('bac')==b),sum(k.get('bac')==b for k in K))
+    tom=', '.join(f'{ten[b]} {x}/{y}' for b in ten for x,y in [dem(b)] if y); dong[1]='\nĐã hỏi tới: '+tom+'\n'
+    (tm/'do-phu.md').write_text('\n'.join(dong)+'\n',encoding='utf-8'); print(f'  độ phủ: {tom} (bảng ở do-phu.md)')
+    return loi,nhac
+
 def goi(tm):
     try: d=json.loads((tm/'du-lieu.json').read_text(encoding='utf-8-sig'))
     except Exception as e: print(f'{tm.name}: LỖI đọc du-lieu.json: {e}'); return False
     loi,nhac=soat(d,tm); css,l2,n2=ao(d,tm); loi+=l2; nhac+=n2
+    l3,n3=do_phu(d,tm); loi+=l3; nhac+=n3; d.pop('kienThuc',None)
     if (d.get('giaoDien') or {}).get('ten') and not d['giaoDien'].get('logo'): nhac.append('giaoDien chưa có "logo": đơn vị có thật thì lấy file logo chính thức')
     if not (d.get('giaoDien') or {}).get('ten'): nhac.append('chưa có "giaoDien": {"ten": tên đơn vị, "logo": {"anh": file}}')
     for x in nhac: print(f'{tm.name}: nhắc: {x}')

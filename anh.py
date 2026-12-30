@@ -49,7 +49,7 @@ def ke(tm):
         while th and len(a['o'])<a['luoi'][0]*a['luoi'][1]:
             p,ten,ta,_=th.pop(0); j=len(a['o']); a['o'].append({'o':[j%3,j//3],'cho':p,'truong':'','ta':f'{ten}. {ta}'})
     for i in range(0,len(th),6):
-        g=th[i:i+6]; A.append({'file':f'chan-dung-{i//6+1}','tiLe':'3:2','luoi':[3,2],'o':[{'o':[j%3,j//3],'cho':p,'truong':'','ta':f'{ten}. {ta}'} for j,(p,ten,ta,_) in enumerate(g)]})
+        g=th[i:i+6]; ti,co,ha=('1:1',1,1) if len(g)==1 else ('16:9',2,1) if len(g)==2 else ('3:2',3,2); A.append({'file':f'chan-dung-{i//6+1}','tiLe':ti,'luoi':[co,ha],'o':[{'o':[j%co,j//co],'cho':p,'truong':'','ta':f'{ten}. {ta}'} for j,(p,ten,ta,_) in enumerate(g)]})
     for i in range(0,len(C),4):
         g=C[i:i+4]; A.append({'file':f'boi-canh-{i//4+1}','tiLe':'16:9','luoi':[2,2],'o':[{'o':[j%2,j//2],'cho':p,'truong':t,'ta':f'{ten}. {ta}'} for j,(p,ten,ta,t) in enumerate(g)]})
     for i,(p,t,ten,ta) in enumerate(R,1): A.append({'file':f'hien-truong-{i}','tiLe':'16:9','luoi':[1,1],'o':[{'o':[0,0],'cho':p,'truong':t,'ta':f'{ten}. {ta}'}]})

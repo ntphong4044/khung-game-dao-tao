@@ -4,6 +4,86 @@
  "boiCanh": "Khu nghỉ dưỡng kín phòng, bão đang vào gần. Quản lý trực bị ốm, tối nay bạn thay.",
  "nutBatDau": "Nhận ca trực",
  "nguon": "Tài liệu mẫu tự soạn, không phải quy định của công ty có thật",
+ "kienThuc": [
+  {
+   "ma": "1.1",
+   "y": "Mất chìa khóa: xác minh tên và giấy tờ trước khi mở cửa phòng cho khách.",
+   "muc": "1.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "1.2",
+   "y": "Khách phàn nàn: nghe hết, xin lỗi, hẹn giờ xử lý cụ thể.",
+   "muc": "1.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "2.1",
+   "y": "Trẻ em dưới 12 tuổi xuống hồ bơi phải có người lớn đi cùng.",
+   "muc": "2.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "2.2",
+   "y": "Khách bất tỉnh: gọi cấp cứu 115 trước, rồi sơ cứu trong lúc chờ.",
+   "muc": "2.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "2.3",
+   "y": "Có sét trong bán kính 10 km thì mời mọi người lên khỏi hồ.",
+   "muc": "2.3",
+   "bac": "nen"
+  },
+  {
+   "ma": "3.1",
+   "y": "Dầu cháy: tắt bếp, đậy nắp, không bao giờ tạt nước.",
+   "muc": "3.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "3.2",
+   "y": "Khách báo dị ứng: báo bếp trưởng, đổi dụng cụ, không chỉ gắp món đó ra.",
+   "muc": "3.2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "3.3",
+   "y": "Nghi ngộ độc: giữ lại mẫu thức ăn, báo y tế, không dọn bàn.",
+   "muc": "3.3",
+   "bac": "nen"
+  },
+  {
+   "ma": "4.1",
+   "y": "Mất điện: kiểm tra thang máy có người kẹt trước tiên.",
+   "muc": "4.1",
+   "bac": "nen"
+  },
+  {
+   "ma": "4.2",
+   "y": "Thang máy kẹt: nói chuyện với khách, chờ kỹ thuật, không tự cạy cửa.",
+   "muc": "4.2",
+   "bac": "nen"
+  },
+  {
+   "ma": "4.3",
+   "y": "Rò nước gần ổ điện: ngắt điện khu đó trước khi lau.",
+   "muc": "4.3",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "5.1",
+   "y": "Người lạ hỏi số phòng khách: không cung cấp, đề nghị gọi qua lễ tân.",
+   "muc": "5.1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "5.2",
+   "y": "Xe chắn lối cứu hỏa: phải dời ngay, không chờ chủ xe ăn xong.",
+   "muc": "5.2",
+   "bac": "bat-buoc"
+  }
+ ],
  "quanLy": {
   "ten": "Chị Trâm",
   "vai": "giám đốc khu nghỉ",

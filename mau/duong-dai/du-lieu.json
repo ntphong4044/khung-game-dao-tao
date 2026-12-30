@@ -4,6 +4,50 @@
  "boiCanh": "Bạn vừa nhận chức quản đốc xưởng cán. Đơn hàng đang trễ, sếp đang giục. Mọi báo cáo trên bàn đều màu xanh, và đó là điều đáng lo nhất.",
  "nutBatDau": "Nhận xưởng",
  "nguon": "Tài liệu mẫu tự soạn: “Tin xấu phải đi nhanh hơn tin tốt”. Tình huống và con số là giả định.",
+ "kienThuc": [
+  {
+   "ma": "1",
+   "y": "Cảm ơn người báo trước, hỏi nguyên nhân sau.",
+   "muc": "1",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "2",
+   "y": "Hỏi về sự việc, không mở đầu bằng tìm người có lỗi.",
+   "muc": "2",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "3",
+   "y": "Không ai được sửa ngày hoặc kết quả trong sổ kiểm tra sau khi đã ký.",
+   "muc": "3",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "4",
+   "y": "Được báo vấn đề khi chưa có giải pháp.",
+   "muc": "4",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "5",
+   "y": "Mỗi tin báo phải có người trả lời và ngày trả lời.",
+   "muc": "5",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "6",
+   "y": "Dấu hiệu lạ được xem xét, kể cả khi trước đó chưa có sự cố.",
+   "muc": "6",
+   "bac": "bat-buoc"
+  },
+  {
+   "ma": "7",
+   "y": "Chưa chắc chắn vẫn được báo; việc xác minh là của quản lý.",
+   "muc": "7",
+   "bac": "bat-buoc"
+  }
+ ],
  "nguoiDan": {
   "ten": "Chị Vân",
   "vai": "quản đốc cũ, vừa nghỉ hưu",
@@ -228,6 +272,10 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "6",
+      "7"
      ]
     }
    ]
@@ -313,6 +361,9 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "4"
      ]
     }
    ]
@@ -408,7 +459,11 @@
         ]
        }
       ]
-     }
+     },
+     "phu": [
+      "5",
+      "6"
+     ]
     }
    ]
   },
@@ -557,6 +612,9 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "6"
      ]
     },
     {
@@ -654,6 +712,10 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "1",
+      "4"
      ]
     }
    ]
@@ -738,6 +800,9 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "3"
      ]
     }
    ]
@@ -842,6 +907,10 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "1",
+      "2"
      ]
     }
    ]
@@ -910,6 +979,10 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "1",
+      "2"
      ]
     },
     {
@@ -961,6 +1034,10 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "6",
+      "7"
      ]
     }
    ]
@@ -1042,6 +1119,9 @@
         }
        ]
       }
+     ],
+     "phu": [
+      "5"
      ]
     }
    ]
