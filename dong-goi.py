@@ -474,7 +474,9 @@ def ao(d,tm):
     if '@import' in s or re.search(r'url\(\s*["\']?(https?:)?//',s): loi.append('giao-dien.css: không gọi file trên mạng, tải ảnh và font về thư mục game rồi dùng url(ten-file)')
     if re.search(r'pointer-events|@layer',s): loi.append('giao-dien.css: không dùng pointer-events hay @layer, dễ làm nút không bấm được')
     if re.search(r'(#ht|#phieu|#vung|#man|\.man)[^{},]*\{[^}]*(overflow\s*:\s*(hidden|clip)|display\s*:\s*none)',s): loi.append('giao-dien.css: không khóa cuộn hay ẩn #ht, #phieu, #vung, #man')
+    if re.search(r'(^|[},;\s])(#ht|#man|\.man|\.lonT)\s*(,[^{}]*)?\{[^}]*(?<![\w-])(max-width|width)\s*:',s): loi.append('giao-dien.css: bỏ width, max-width ở #ht, #man, .lonT. Khung tự trải theo màn hình, đặt cứng thì bảng chơi dồn về bên trái và trống bên phải')
     for ch,th in re.findall(r'([^{}]+)\{([^{}]*)\}',s):
+        if re.search(r'(^|;)\s*(background(-color|-image)?|color)\s*:',th) and any(re.fullmatch(r'\.nd_(\s+(h1|\.nho|p|b|span))?',c.strip()) for c in ch.split(',')): loi.append(f'giao-dien.css: bỏ background và color ở {ch.strip()}. Khối chữ này dùng chung cho màn mở đầu và màn kết, tô nền riêng thì điểm số và danh sách cần đọc lại ở màn kết bị chìm. Có ảnh mở đầu thì khung tự đặt chữ trên mảng --chinh')
         if re.search(r'(^|;)\s*color\s*:',th) and any(re.fullmatch(r'(\.nut)?\.vien(\.trang)?',c.strip()) for c in ch.split(',')): loi.append('giao-dien.css: bỏ "color" ở .nut.vien. Nút phụ nằm cả trên nền trang lẫn trên thẻ, tô một màu thì có chỗ chữ chìm mất. Khung tự lấy màu chữ của nơi đặt nút')
     b={'chinh':'#14323a','chu-chinh':'#ffffff','nhan':'#f2b632','chu-nhan':'#1d2529','chu-nen':'#182024','giay':'#ffffff','muc':'#182024','mo':'#5b666c','tam':'#ffffff','chu-tam':'#182024','sai':'#c2301d','dung':'#17734f',**(d.get('mau') or {})}
     for r in re.findall(r':root\s*\{([^}]*)\}',s): b.update({k:v for k,v in re.findall(r'--([\w-]+)\s*:\s*([^;]+)',r)})
