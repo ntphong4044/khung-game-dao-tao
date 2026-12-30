@@ -4,7 +4,7 @@
   --giay:   ;  --trong:    ;   /* thẻ, hộp thoại; ô chọn */
   --muc:    ;  --mo:       ;   /* chữ và chữ phụ trên thẻ */
   --tam:    ;  --chu-tam:  ;   /* thanh đầu trang, bảng bên */
-  --chinh:  ;                  /* màu thương hiệu: khung nhà, số thẻ */
+  --chinh:  ;  --chu-chinh:;   /* màu thương hiệu: mảng chữ mở đầu, khung nhà; chữ trên đó */
   --nhan:   ;  --chu-nhan: ;   /* nút chính và chữ trên nút */
   --dung:   ;  --sai:      ;   /* đúng, sai: phải khác hẳn nhau */
   --bo: 16px;                  /* bo góc */

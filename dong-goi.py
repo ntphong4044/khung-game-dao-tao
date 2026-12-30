@@ -324,9 +324,9 @@ def ao(d,tm):
     if '@import' in s or re.search(r'url\(\s*["\']?(https?:)?//',s): loi.append('giao-dien.css: không gọi file trên mạng, tải ảnh và font về thư mục game rồi dùng url(ten-file)')
     if re.search(r'pointer-events|@layer',s): loi.append('giao-dien.css: không dùng pointer-events hay @layer, dễ làm nút không bấm được')
     if re.search(r'(#ht|#phieu|#vung|#man|\.man)[^{},]*\{[^}]*(overflow\s*:\s*(hidden|clip)|display\s*:\s*none)',s): loi.append('giao-dien.css: không khóa cuộn hay ẩn #ht, #phieu, #vung, #man')
-    b={'chinh':'#14323a','nhan':'#f2b632','chu-nhan':'#1d2529','chu-nen':'#182024','giay':'#ffffff','muc':'#182024','mo':'#5b666c','tam':'#ffffff','chu-tam':'#182024','sai':'#c2301d','dung':'#17734f',**(d.get('mau') or {})}
+    b={'chinh':'#14323a','chu-chinh':'#ffffff','nhan':'#f2b632','chu-nhan':'#1d2529','chu-nen':'#182024','giay':'#ffffff','muc':'#182024','mo':'#5b666c','tam':'#ffffff','chu-tam':'#182024','sai':'#c2301d','dung':'#17734f',**(d.get('mau') or {})}
     for r in re.findall(r':root\s*\{([^}]*)\}',s): b.update({k:v for k,v in re.findall(r'--([\w-]+)\s*:\s*([^;]+)',r)})
-    for c,n,t in (('chu-nen','nen','chữ trên nền trang'),('muc','giay','chữ trên thẻ'),('muc','trong','chữ trên ô chọn'),('mo','giay','chữ phụ trên thẻ'),('chu-nhan','nhan','chữ trên nút chính'),('chu-tam','tam','chữ trên thanh đầu trang')):
+    for c,n,t in (('chu-nen','nen','chữ trên nền trang'),('muc','giay','chữ trên thẻ'),('muc','trong','chữ trên ô chọn'),('mo','giay','chữ phụ trên thẻ'),('chu-nhan','nhan','chữ trên nút chính'),('chu-tam','tam','chữ trên thanh đầu trang'),('chu-chinh','chinh','chữ trên mảng màu thương hiệu')):
         x,y=_mau(b.get(c,'')),_mau(b.get(n,''))
         if x is None or y is None: continue
         k=(max(x,y)+.05)/(min(x,y)+.05)
@@ -344,6 +344,7 @@ def goi(tm):
     try: d=json.loads((tm/'du-lieu.json').read_text(encoding='utf-8-sig'))
     except Exception as e: print(f'{tm.name}: LỖI đọc du-lieu.json: {e}'); return False
     loi,nhac=soat(d,tm); css,l2,n2=ao(d,tm); loi+=l2; nhac+=n2
+    if (d.get('giaoDien') or {}).get('ten') and not d['giaoDien'].get('logo'): nhac.append('giaoDien chưa có "logo": đơn vị có thật thì lấy file logo chính thức')
     if not (d.get('giaoDien') or {}).get('ten'): nhac.append('chưa có "giaoDien": {"ten": tên đơn vị, "logo": {"anh": file}}')
     for x in nhac: print(f'{tm.name}: nhắc: {x}')
     for x in loi: print(f'{tm.name}: LỖI {x}')
