@@ -29,6 +29,10 @@ def nguoi_canh(d):
         for i,x in enumerate(d['doiThu']): ng(f'doiThu.{i}',x,True)
         ng('nguoiChoi',d['nguoiChoi'],False)
     elif k=='soi-loi': R.append(('','anh',d['tieuDe'],d.get('moTaAnh','')))
+    def tim(x,p): # khách trong trò Tiếp khách, kể cả khi trò nằm trong game lớn
+        if isinstance(x,dict) and x.get('kieu')=='tiep-khach' and 'khach' in x: ng('.'.join(p+['khach']),x['khach'],False)
+        for a,b in x.items() if isinstance(x,dict) else enumerate(x) if isinstance(x,list) else (): tim(b,p+[str(a)])
+    tim(d,[])
     return N,C,R
 def ke(tm):
     d=json.loads((tm/'du-lieu.json').read_text(encoding='utf-8-sig')); N,C,R=nguoi_canh(d); A=[]
