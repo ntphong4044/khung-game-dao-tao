@@ -271,6 +271,7 @@ def soat(d,tm):
     cho={'dieu-tra':d.get('canh'),'dieu-hanh':d.get('ca'),'dau-tri':[x for h in d.get('duong') or [] if isinstance(h,list) for x in h]}.get(k) or []
     for o in tim({a:b for a,b in d.items() if a!='tro'},'tro'):
         if not any(o is c for c in cho): loi.append(f'"tro" đặt sai chỗ ở "{o.get("ten") or o.get("tieuDe") or o.get("id")}", game sẽ không bao giờ hiện trò này. Xem mục "Ghép ở đâu" trong chon-game.md')
+    if not .5<=(d.get('dat') or .6)<=1: loi.append('dat phải từ 0.5 tới 1, ví dụ 0.6 là đúng 60% mới đạt')
     if 'tro' in d: loi.append('"tro" đặt sai chỗ ở đầu file, game sẽ không bao giờ hiện trò này')
     anh(d); return loi,nhac
 
