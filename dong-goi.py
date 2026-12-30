@@ -133,7 +133,8 @@ def soat(d,tm):
                 b=x.get('buoc',1)
                 if not x['nho']<=x['dung']<=x['lon']: loi.append(c+': đáp án nằm ngoài khoảng')
                 if abs((x['dung']-x['nho'])/b-round((x['dung']-x['nho'])/b))>1e-6: loi.append(c+': bước nhảy không tới được đáp án')
-                if (x['lon']-x['nho'])/b<8: nhac.append(c+': khoảng quá hẹp, dễ đoán')
+                if (x['lon']-x['nho'])/b<2: loi.append(c+': khoảng nho đến lon phải rộng ít nhất hai bước')
+                elif (x['lon']-x['nho'])/b<8: nhac.append(c+': khoảng quá hẹp, dễ đoán')
                 if x['dung'] in (x['nho'],x['lon']): nhac.append(c+': đáp án nằm ngay đầu mút')
             except (KeyError,TypeError,ZeroDivisionError): loi.append(c+': nho, lon, dung, buoc phải là số')
     elif k=='hanh-trinh':
