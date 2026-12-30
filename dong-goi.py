@@ -231,7 +231,6 @@ def soat(d,tm):
             if not 3<=len(c.get('suCo') or [])<=9: loi.append(f'ca {n}: cần 3 tới 9 sự cố')
             if c.get('tro'):
                 nho(c['tro'],f'ca {n} thử thách')
-                if n==len(CA): nhac.append('thử thách sau ca cuối sẽ không được chơi')
         for i in set(dung)-I(SC): loi.append(f'ca dùng sự cố không tồn tại: {i}')
         for i in I(SC)-set(dung): nhac.append(f'sự cố "{i}" không nằm trong ca nào')
     elif k=='dau-tri':
@@ -269,6 +268,10 @@ def soat(d,tm):
                 else: anh(b)
         elif isinstance(o,list):
             for b in o: anh(b)
+    cho={'dieu-tra':d.get('canh'),'dieu-hanh':d.get('ca'),'dau-tri':[x for h in d.get('duong') or [] if isinstance(h,list) for x in h]}.get(k) or []
+    for o in tim({a:b for a,b in d.items() if a!='tro'},'tro'):
+        if not any(o is c for c in cho): loi.append(f'"tro" đặt sai chỗ ở "{o.get("ten") or o.get("tieuDe") or o.get("id")}", game sẽ không bao giờ hiện trò này. Xem mục "Ghép ở đâu" trong chon-game.md')
+    if 'tro' in d: loi.append('"tro" đặt sai chỗ ở đầu file, game sẽ không bao giờ hiện trò này')
     anh(d); return loi,nhac
 
 def kich_thuoc(p):
