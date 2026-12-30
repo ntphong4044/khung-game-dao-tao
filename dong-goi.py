@@ -1,11 +1,11 @@
 """Soát du-lieu.json rồi đóng gói thành game.html mở được ngay, không cần mạng.
 Dùng: python dong-goi.py <thư mục chứa du-lieu.json> [thư mục khác...]
 Có dòng LỖI thì không tạo game. Sửa du-lieu.json rồi chạy lại, không sửa file trong khung/."""
-import base64,html,json,mimetypes,re,sys
+import base64,html,json,mimetypes,random,re,sys
 from pathlib import Path
 KHUNG=Path(__file__).with_name('khung')
 
-LON=('hanh-trinh','dieu-tra','dieu-hanh','dau-tri')
+LON=('hanh-trinh','dieu-tra','dieu-hanh','dau-tri','duong-dai')
 MON=('bo-sai','do-don','gap-doi','doi-cau','them-tin')
 
 def tim(o,k):
@@ -14,6 +14,85 @@ def tim(o,k):
         for b in o.values(): yield from tim(b,k)
     elif isinstance(o,list):
         for b in o: yield from tim(b,k)
+
+def khop(n,cs,co):
+    n=n or {}
+    return all(a<=cs[i]<=b for i,(a,b) in (n.get('chiSo') or {}).items()) and all(x in co for x in n.get('co') or []) and not any(x in co for x in n.get('khong') or [])
+
+def mo_phong(d,cach,R,buoc=None):
+    """Chơi một ván duong-dai. cach: mã một cách chơi, 'bua' chọn bừa, 'truoc-mat' luôn lấy lợi ngay. Luật phải khớp với nguon/kieu/D-duong-dai.js.
+    Trả về (thắng?, tên kết, các lựa chọn, tình huống đã gặp, chỉ số cuối)."""
+    C={c['id']:c for c in d['chiSo']}; cs={i:c['dau'] for i,c in C.items()}; co=set(); cho=[]; pham=0; di=[]; gap=set(); n=len(d['luot'])
+    def cong(doi,k=1):
+        for i,v in (doi or {}).items(): cs[i]=max(0,min(C[i].get('lon',100),cs[i]+v*k))
+    def hen(ds,i,k=1): cho.extend((i+h['sau'],h,k) for h in ds or [])
+    def den(i,het=False):
+        o=sorted([x for x in cho if het or x[0]==i],key=lambda x:x[0]); cho[:]=[x for x in cho if not(het or x[0]==i)]
+        for _,h,k in o:
+            if not khop(h.get('neu'),cs,co) or ('may' in h and R.random()>=h['may']): continue
+            cong(h.get('doi'),k); co.update(h.get('co') or [])
+    def thua(): return next((c for c in C.values() if c.get('thua') and cs[c['id']]<=0),None)
+    def ngay(doi): return sum(v/C[i].get('lon',100) for i,v in (doi or {}).items() if not C[i].get('an'))
+    def xong(c): return False,'thua:'+c['id'],di,gap,dict(cs)
+    for i,u in enumerate(d['luot']):
+        if i: cong(d.get('troiLuot'))
+        den(i)
+        if thua(): return xong(thua())
+        if u.get('tro'):
+            cong(u.get('troDuoc') if cach not in('bua',) or R.random()<.5 else u.get('troMat'))
+            if thua(): return xong(thua())
+        m,t=next((m,t) for m,t in enumerate(u['tinhHuong']) if khop(t.get('neu'),cs,co)); gap.add((i,m))
+        if t.get('chia'):
+            K=t['chia']; X=K['cho']; a={x['id']:0 for x in X}
+            if buoc: a.update(buoc[i])
+            elif cach in (K.get('mau') or {}): a.update(K['mau'][cach])
+            else:
+                for _ in range(K['tong']):
+                    v=[x for x in X if a[x['id']]<x.get('max',K['tong'])]; a[(max(v,key=lambda x:ngay(x.get('doi'))) if cach=='truoc-mat' else R.choice(v))['id']]+=1
+            di.append(tuple(a.items()))
+            for x in X:
+                k=a[x['id']]; c=x.get('can')
+                if k:
+                    cong(x.get('doi'),k)
+                    if not c or k>=c['it']: hen(x.get('hau'),i,k)
+                if c and k<c['it']: cong(c.get('doi')); hen(c.get('hau'),i)
+                if c and k>=c['it']: co.update(c.get('co') or [])
+        else:
+            v=[x for x in t['chon'] if khop(x.get('neu'),cs,co)]
+            x=t['chon'][buoc[i]] if buoc else R.choice(v) if cach=='bua' else max(v,key=lambda x:ngay(x.get('doi'))) if cach=='truoc-mat' else next((x for x in v if cach in (x.get('cach') or [])),None) or R.choice(v)
+            di.append(x['t']); cong(x.get('doi')); co.update(x.get('co') or []); pham+=bool(x.get('pham')); hen(x.get('hau'),i)
+        if thua(): return xong(thua())
+    i=n; den(n,True)
+    if thua(): return xong(thua())
+    k=next(k for k in d['ket'] if khop(k.get('neu'),cs,co)); tot=k['loai']=='tot'
+    if tot and pham>=d.get('gioiHanPham',1): return False,'vuotRanh',di,gap,dict(cs)
+    return tot,k['tieu'],di,gap,dict(cs)
+
+def can_bang(d,loi,nhac):
+    """Cho máy chơi nhiều ván để bắt game lệch: mẹo tham vẫn thắng, chỉ có một đường thắng, kết thúc không bao giờ tới."""
+    R=random.Random(7); N=400; ds=d['cach']; kq={}
+    for c in [x['id'] for x in ds]+['truoc-mat']: kq[c]=[mo_phong(d,c,R) for _ in range(N)]
+    kq['bua']=[mo_phong(d,'bua',R) for _ in range(4000)]
+    tl={c:sum(v[0] for v in k)/len(k) for c,k in kq.items()}
+    print('  cân bằng (máy chơi thử): '+', '.join(f'{c} thắng {round(t*100)}%' for c,t in tl.items()))
+    for x in ds:
+        t=tl[x['id']]
+        if x.get('thang') and t<.7: loi.append(f'cách chơi "{x["ten"]}" đáng lẽ về đích tốt nhưng mới thắng {t:.0%}, cần từ 70%')
+        if not x.get('thang') and t>.15: loi.append(f'cách chơi "{x["ten"]}" là thói quen cần sửa mà vẫn thắng {t:.0%}, tối đa 15%')
+    if tl['truoc-mat']>.15: loi.append(f'luôn chọn thứ lợi ngay trước mắt vẫn thắng {tl["truoc-mat"]:.0%}, tối đa 15%. Cho lựa chọn đó hậu quả về sau')
+    if tl['bua']>.5: loi.append(f'bấm bừa cũng thắng {tl["bua"]:.0%}, tối đa 50%')
+    if tl['bua']<.02: nhac.append(f'chọn ngẫu nhiên gần như không bao giờ thắng ({tl["bua"]:.1%}), có thể quá khó')
+    tot=[x['id'] for x in ds if x.get('thang')]
+    for i,a in enumerate(tot):
+        for b in tot[i+1:]:
+            p,q=kq[a][0][2],kq[b][0][2]; k=sum(x!=y for x,y in zip(p,q))
+            if k<len(d['luot'])/3: loi.append(f'hai cách thắng "{a}" và "{b}" chỉ khác nhau {k} lượt, thực ra là một')
+    ra=[v for k in kq.values() for v in k]; toi={v[1] for v in ra}; gap=set().union(*(v[3] for v in ra))
+    for k in d['ket']:
+        if k['tieu'] not in toi: loi.append(f'kết thúc "{k["tieu"]}" không ván nào tới được')
+    for i,u in enumerate(d['luot']):
+        for m,t in enumerate(u['tinhHuong']):
+            if (i,m) not in gap: loi.append(f'lượt {i+1}: tình huống "{t["ten"]}" không ván nào gặp')
 
 def soat(d,tm):
     loi,nhac=[],[]
@@ -259,6 +338,76 @@ def soat(d,tm):
                     if x.get('tro'): nho(x['tro'],f'chặng {n} thử thách')
                     else: loi.append(f'chặng {n}: thiếu "tro"')
         if DU and not (len(DU[-1])==1 and DU[-1][0].get('loai')=='dau'): loi.append('chặng cuối phải là một trận đấu duy nhất')
+    elif k=='duong-dai':
+        can(d,['nguoiDan','donViLuot','chiSo','cach','canh','nhanVat','luot','ket','vuotRanh'],'đầu file'); can(d.get('nguoiDan'),['ten','vai','loi'],'nguoiDan'); can(d.get('vuotRanh'),['tieu','t'],'vuotRanh')
+        CS=ds('chiSo',3); CH=ds('cach',3); CN=ds('canh',2); NV=ds('nhanVat',2); LU=ds('luot',6); KT=ds('ket',4); I=lambda v:{x.get('id') for x in v}; da=len(loi)
+        for v,t in ((CS,'chiSo'),(CH,'cach'),(CN,'canh'),(NV,'nhanVat')): trung(v,'id',t)
+        if not 2<=len(CS)<=5: loi.append('chiSo: cần 2 tới 5 chỉ số')
+        if sum(not c.get('an') for c in CS)>4: loi.append('chiSo: tối đa 4 chỉ số hiện ra')
+        if len(LU)>12: loi.append('luot: tối đa 12 lượt')
+        if not any(c.get('an') for c in CS): nhac.append('chưa có chỉ số ẩn ("an": true). Thứ người ta hay bỏ quên nên để ẩn')
+        for c in CS:
+            can(c,['id','ten','dau'],'chiSo'); dai(c.get('ten'),20,'tên chỉ số')
+            if c.get('thua'): can(c.get('ketThua'),['tieu','t'],f'chỉ số "{c.get("ten")}" có thua nên cần ketThua')
+        for x in CH: can(x,['id','ten'],'cach')
+        if sum(bool(x.get('thang')) for x in CH)<2: loi.append('cach: cần ít nhất 2 cách có "thang": true, để không chỉ có một đáp án')
+        if all(x.get('thang') for x in CH): loi.append('cach: cần ít nhất 1 cách là thói quen cần sửa (không có "thang")')
+        CO=set(); HOI=[]
+        def dk(n,z):
+            if not n: return
+            for i,g in (n.get('chiSo') or {}).items():
+                if i not in I(CS): loi.append(f'{z}: neu có chỉ số lạ "{i}"')
+                if not(isinstance(g,list) and len(g)==2 and g[0]<=g[1]): loi.append(f'{z}: neu.chiSo phải là [từ, đến]')
+            HOI.extend((c,z) for c in (n.get('co') or [])+(n.get('khong') or []))
+        def doi(o,z):
+            for i,v in (o or {}).items():
+                if i not in I(CS): loi.append(f'{z}: chỉ số lạ "{i}"')
+                elif not isinstance(v,int): loi.append(f'{z}: thay đổi phải là số nguyên')
+        def hau(v,z):
+            for h in v or []:
+                can(h,['sau','tin'],z+' hau'); doi(h.get('doi'),z); dk(h.get('neu'),z); CO.update(h.get('co') or []); dai(h.get('tin'),190,z+' tin')
+                if not isinstance(h.get('sau'),int) or h['sau']<1: loi.append(z+': sau phải từ 1 lượt trở lên')
+                if 'may' in h and not 0<h['may']<1: loi.append(z+': may phải nằm giữa 0 và 1')
+        doi(d.get('troiLuot'),'troiLuot')
+        for n,u in enumerate(LU,1):
+            can(u,['tinhHuong'],f'lượt {n}'); TT=u.get('tinhHuong') or []
+            if u.get('tro'): nho(u['tro'],f'lượt {n} thử thách'); doi(u.get('troDuoc'),f'lượt {n}'); doi(u.get('troMat'),f'lượt {n}')
+            if TT and TT[-1].get('neu'): loi.append(f'lượt {n}: tình huống cuối danh sách phải không có "neu", để lúc nào cũng có việc xảy ra')
+            for t in TT:
+                z=f'lượt {n} "{t.get("ten")}"'; can(t,['ten','t','canh'],z); dk(t.get('neu'),z); dai(t.get('t'),260,z); dai(t.get('loi'),170,z+' lời nói')
+                if t.get('canh') not in I(CN): loi.append(z+': canh không tồn tại')
+                if t.get('nguoi') and t['nguoi'] not in I(NV): loi.append(z+': nguoi không tồn tại')
+                if t.get('chia'):
+                    K=t['chia']; X=K.get('cho') or []; can(K,['tong','donVi','cho','mau'],z+' chia'); can(t,['dap','vi'],z); trung(X,'id',z)
+                    if not 2<=len(X)<=5: loi.append(z+': chia cho 2 tới 5 chỗ')
+                    if sum(x.get('max',K.get('tong') or 0) for x in X)<(K.get('tong') or 0): loi.append(z+': tổng max nhỏ hơn số phải chia, không bao giờ chia hết')
+                    for x in X:
+                        can(x,['id','ten','t'],z); doi(x.get('doi'),z); hau(x.get('hau'),z); c=x.get('can')
+                        if c: can(c,['it'],z+' can'); doi(c.get('doi'),z); hau(c.get('hau'),z); CO.update(c.get('co') or [])
+                    for h in CH:
+                        a=(K.get('mau') or {}).get(h.get('id'))
+                        if not a: loi.append(f'{z}: chia.mau thiếu cách "{h.get("id")}"')
+                        elif set(a)-I(X) or sum(a.values())!=K.get('tong') or any(a.get(x['id'],0)>x.get('max',99) for x in X): loi.append(f'{z}: chia.mau "{h["id"]}" sai tên hoặc tổng khác {K.get("tong")}')
+                else:
+                    O=t.get('chon') or []
+                    if not 2<=len(O)<=4 or sum(not x.get('neu') for x in O)<2: loi.append(z+': cần 2 tới 4 lựa chọn, ít nhất 2 cái không kèm "neu"')
+                    for x in O:
+                        can(x,['t','dap','vi'],z); dai(x.get('t'),95,z+' lựa chọn'); doi(x.get('doi'),z); dk(x.get('neu'),z); hau(x.get('hau'),z); CO.update(x.get('co') or [])
+                        if 'dung' in x: loi.append(z+': game này không có "dung". Dùng "pham" cho lằn ranh cứng')
+                        if x.get('pham'): quy(x['pham'],z+' pham')
+                        for h in x.get('cach') or []:
+                            if h not in I(CH): loi.append(f'{z}: cách lạ "{h}"')
+                    for h in CH:
+                        if not any(h.get('id') in (x.get('cach') or []) for x in O): nhac.append(f'{z}: không lựa chọn nào thuộc cách "{h.get("id")}", máy sẽ chọn bừa')
+        for x in KT:
+            can(x,['loai','tieu','t'],'ket'); dk(x.get('neu'),'ket')
+            if x.get('loai') not in ('tot','xau'): loi.append('ket.loai phải là tot hoặc xau')
+        if KT and KT[-1].get('neu'): loi.append('ket: kết thúc cuối danh sách phải không có "neu"')
+        if sum(x.get('loai')=='tot' for x in KT)<2: loi.append('ket: cần ít nhất 2 kết thúc "tot" khác nhau')
+        for c,z in HOI:
+            if c not in CO: loi.append(f'{z}: hỏi cờ "{c}" nhưng không chỗ nào đặt cờ này')
+        if d.get('camKet'): can(d['camKet'],['hoi','goiY'],'camKet')
+        if len(loi)==da and LU: can_bang(d,loi,nhac)
     else: loi.append(f'kieu "{k}" không có trong khung')
     def anh(o):
         if isinstance(o,dict):
@@ -269,7 +418,7 @@ def soat(d,tm):
                 else: anh(b)
         elif isinstance(o,list):
             for b in o: anh(b)
-    cho={'dieu-tra':d.get('canh'),'dieu-hanh':d.get('ca'),'dau-tri':[x for h in d.get('duong') or [] if isinstance(h,list) for x in h]}.get(k) or []
+    cho={'dieu-tra':d.get('canh'),'dieu-hanh':d.get('ca'),'duong-dai':d.get('luot'),'dau-tri':[x for h in d.get('duong') or [] if isinstance(h,list) for x in h]}.get(k) or []
     for o in tim({a:b for a,b in d.items() if a!='tro'},'tro'):
         if not any(o is c for c in cho): loi.append(f'"tro" đặt sai chỗ ở "{o.get("ten") or o.get("tieuDe") or o.get("id")}", game sẽ không bao giờ hiện trò này. Xem mục "Ghép ở đâu" trong chon-game.md')
     if not .5<=(d.get('dat') or .6)<=1: loi.append('dat phải từ 0.5 tới 1, ví dụ 0.6 là đúng 60% mới đạt')

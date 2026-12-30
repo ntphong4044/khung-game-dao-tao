@@ -1,0 +1,933 @@
+{
+ "kieu": "duong-dai",
+ "tieuDe": "Năm năm, một túi tiền",
+ "boiCanh": "Bạn điều hành một nhóm bốn công ty. Đơn vị nào cũng nói mình cần vốn nhất. Tiền chỉ có chừng này, và quyết định hôm nay hai năm sau mới lộ kết quả.",
+ "nutBatDau": "Vào phòng họp",
+ "nguon": "Tài liệu mẫu tự soạn: “Nguyên tắc phân bổ vốn”. Doanh nghiệp và mọi con số là giả định.",
+ "nguoiDan": {
+  "ten": "Bà Hạnh",
+  "vai": "chủ tịch hội đồng",
+  "loi": "Tôi không cần anh chị đoán đúng tương lai. Tôi cần biết khi đoán sai thì ta còn đứng được không.",
+  "kinh": true,
+  "toc": "#6d6a6b",
+  "kieuToc": "bui",
+  "ao": "#33363f",
+  "ta": "Nữ, 62 tuổi, tóc xám búi thấp, kính gọng mảnh, vest đen."
+ },
+ "donViLuot": "Kỳ",
+ "gioiHanPham": 1,
+ "troiLuot": {
+  "tien": 40,
+  "suc": -3
+ },
+ "chiSo": [
+  {
+   "id": "tien",
+   "ten": "Tiền mặt",
+   "dau": 900,
+   "lon": 3000,
+   "donVi": "tỷ",
+   "thua": true,
+   "ketThua": {
+    "tieu": "Hết tiền trước khi hết ý tưởng",
+    "t": "Hai dự án tốt dang dở, nhưng tháng này không trả nổi lương. Hội đồng bán gấp một công ty với giá rẻ."
+   }
+  },
+  {
+   "id": "lai",
+   "ten": "Lợi nhuận năm",
+   "dau": 300,
+   "lon": 1000,
+   "donVi": "tỷ"
+  },
+  {
+   "id": "tin",
+   "ten": "Niềm tin hội đồng",
+   "dau": 60,
+   "thua": true,
+   "ketThua": {
+    "tieu": "Hội đồng thay người",
+    "t": "Bà Hạnh cảm ơn bạn rất lịch sự. Người mới bắt đầu vào thứ Hai."
+   }
+  },
+  {
+   "id": "suc",
+   "ten": "Sức cạnh tranh",
+   "dau": 50,
+   "an": true
+  }
+ ],
+ "cach": [
+  {
+   "id": "mui-nhon",
+   "ten": "Dồn vốn cho một mũi nhọn, có điểm dừng",
+   "thang": true
+  },
+  {
+   "id": "giu-chac",
+   "ten": "Giữ chắc phần lõi, để dành tiền chờ thời",
+   "thang": true
+  },
+  {
+   "id": "chay-theo",
+   "ten": "Chạy theo con số đẹp trước mắt"
+  },
+  {
+   "id": "tran-deu",
+   "ten": "Chia đều cho khỏi mất lòng"
+  }
+ ],
+ "canh": [
+  {
+   "id": "hop",
+   "ten": "Phòng họp hội đồng",
+   "noiThat": "van-phong",
+   "ta": "Phòng họp trên cao, bàn dài gỗ sẫm, cửa kính nhìn ra thành phố."
+  },
+  {
+   "id": "nha-may",
+   "ten": "Nhà máy pin",
+   "noiThat": "ky-thuat",
+   "ta": "Nhà máy pin đang xây, dây chuyền mới lắp một nửa."
+  },
+  {
+   "id": "cua-hang",
+   "ten": "Chuỗi bán lẻ",
+   "noiThat": "cua-hang",
+   "ta": "Cửa hàng bán lẻ sáng đèn, kệ hàng đầy."
+  }
+ ],
+ "nhanVat": [
+  {
+   "id": "khoa",
+   "ten": "Anh Khoa",
+   "vai": "giám đốc công ty pin",
+   "ao": "#2f7f86",
+   "kieuToc": "ngan",
+   "ta": "Nam, 38 tuổi, áo khoác kỹ thuật xanh cổ vịt."
+  },
+  {
+   "id": "my",
+   "ten": "Chị My",
+   "vai": "giám đốc chuỗi bán lẻ",
+   "ao": "#a8503a",
+   "kieuToc": "dai",
+   "ta": "Nữ, 44 tuổi, tóc dài, áo vest đỏ gạch."
+  },
+  {
+   "id": "phuc",
+   "ten": "Anh Phúc",
+   "vai": "giám đốc tài chính",
+   "ao": "#4f6470",
+   "kinh": true,
+   "ta": "Nam, 49 tuổi, đeo kính, sơ mi xám."
+  }
+ ],
+ "luot": [
+  {
+   "ten": "Năm 1, đầu năm",
+   "tinhHuong": [
+    {
+     "ten": "Chia 600 tỷ đầu tiên",
+     "canh": "hop",
+     "nguoi": "phuc",
+     "mat": 1,
+     "t": "Bán lẻ đang lãi nhưng khách giảm dần. Pin lỗ ba năm, cần ít nhất 3 phần mới đủ để chạy. Phần giữ lại vẫn là tiền của bạn.",
+     "loi": "Ai cũng gửi cho tôi một biểu đồ đi lên.",
+     "dap": "Bốn giám đốc rời phòng. Có người vui, có người không.",
+     "vi": "Vốn dưới mức tối thiểu gần như mất trắng. Chia đều nghe công bằng, nhưng không nơi nào đủ sức chạy.",
+     "chia": {
+      "tong": 6,
+      "donVi": "phần 100 tỷ",
+      "mau": {
+       "mui-nhon": {
+        "pin": 4,
+        "giu": 2
+       },
+       "giu-chac": {
+        "loi": 3,
+        "giu": 3
+       },
+       "chay-theo": {
+        "le": 5,
+        "giu": 1
+       },
+       "tran-deu": {
+        "le": 2,
+        "pin": 2,
+        "loi": 2
+       }
+      },
+      "cho": [
+       {
+        "id": "le",
+        "ten": "Mở thêm cửa hàng",
+        "t": "Mỗi phần thêm ngay 25 tỷ lợi nhuận",
+        "doi": {
+         "tien": -100,
+         "lai": 25
+        },
+        "hau": [
+         {
+          "sau": 2,
+          "tin": "Khách chuyển sang mua trên mạng. Cửa hàng mới vắng hơn dự tính.",
+          "doi": {
+           "lai": -32,
+           "suc": -3
+          }
+         }
+        ]
+       },
+       {
+        "id": "pin",
+        "ten": "Công ty pin",
+        "t": "Cần từ 3 phần. Hai năm nữa mới có kết quả",
+        "doi": {
+         "tien": -100
+        },
+        "hau": [
+         {
+          "sau": 4,
+          "tin": "Lô pin đầu tiên đạt chuẩn và có khách đặt.",
+          "doi": {
+           "suc": 4,
+           "lai": 18
+          },
+          "co": [
+           "pin"
+          ]
+         }
+        ],
+        "can": {
+         "it": 3,
+         "hau": [
+          {
+           "sau": 2,
+           "tin": "Công ty pin thiếu vốn nên chỉ làm được mẫu thử.",
+           "doi": {
+            "suc": -3
+           }
+          }
+         ]
+        }
+       },
+       {
+        "id": "loi",
+        "ten": "Nâng cấp phần lõi",
+        "t": "Kho vận và phần mềm chung cho cả nhóm",
+        "doi": {
+         "tien": -100
+        },
+        "hau": [
+         {
+          "sau": 2,
+          "tin": "Hệ thống kho mới giảm hẳn hàng tồn.",
+          "doi": {
+           "lai": 22,
+           "suc": 5
+          }
+         }
+        ]
+       },
+       {
+        "id": "giu",
+        "ten": "Giữ lại tiền mặt",
+        "t": "Không sinh lời, nhưng dùng được bất cứ lúc nào",
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Ngân hàng xếp nhóm vào hạng khách hàng an toàn.",
+          "doi": {
+           "tin": 1
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ten": "Năm 1, cuối năm",
+   "tinhHuong": [
+    {
+     "ten": "Ngân hàng mời vay",
+     "canh": "hop",
+     "nguoi": "phuc",
+     "mat": 1,
+     "t": "Lãi suất đang thấp. Vay thêm 500 tỷ thì nợ lên 1,7 lần vốn. Nguyên tắc ghi trần là 1,5.",
+     "loi": "Họ nói chỉ vượt vài tháng thôi. Tôi thì đã nghe câu đó hai lần rồi.",
+     "chon": [
+      {
+       "t": "Vay 200 tỷ, vẫn dưới trần, chỉ dành cho mũi nhọn",
+       "cach": [
+        "mui-nhon"
+       ],
+       "dap": "Anh Phúc gật đầu: “Mức này tôi ngủ được.”",
+       "vi": "Đòn bẩy vừa phải, có mục đích rõ.",
+       "doi": {
+        "tien": 200
+       },
+       "hau": [
+        {
+         "sau": 3,
+         "tin": "Đến kỳ trả nợ gốc và lãi.",
+         "doi": {
+          "tien": -230
+         }
+        }
+       ]
+      },
+      {
+       "t": "Không vay. Thu hồi công nợ cũ trước",
+       "cach": [
+        "giu-chac"
+       ],
+       "dap": "Ba tuần gọi điện, khách trả gần hết.",
+       "vi": "Tiền rẻ nhất là tiền của mình đang nằm chỗ người khác.",
+       "doi": {
+        "tien": 90,
+        "tin": 3
+       }
+      },
+      {
+       "t": "Vay đủ 500 tỷ khi lãi còn thấp",
+       "cach": [
+        "chay-theo"
+       ],
+       "dap": "Tiền về tài khoản trong mười ngày.",
+       "vi": "Lãi thấp hôm nay không có nghĩa là trả nổi khi thị trường xấu.",
+       "doi": {
+        "tien": 500,
+        "tin": 3
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Lãi suất tăng gấp rưỡi. Ngân hàng đòi thêm tài sản đảm bảo.",
+         "doi": {
+          "tien": -420,
+          "tin": -18,
+          "lai": -40
+         }
+        }
+       ],
+       "pham": {
+        "ten": "Vượt trần nợ",
+        "muc": "2.1",
+        "cau": "Nợ vay không vượt 1,5 lần vốn chủ sở hữu trong mọi trường hợp."
+       }
+      },
+      {
+       "t": "Vay 300 tỷ rồi chia cho cả bốn công ty",
+       "cach": [
+        "tran-deu"
+       ],
+       "dap": "Bốn giám đốc đều nhắn tin cảm ơn.",
+       "vi": "Vay để giữ hòa khí thì không ai chịu trách nhiệm trả.",
+       "doi": {
+        "tien": 60,
+        "tin": 4
+       },
+       "hau": [
+        {
+         "sau": 3,
+         "tin": "Đến kỳ trả nợ. Không công ty nào có sẵn tiền.",
+         "doi": {
+          "tien": -340,
+          "tin": -8
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm 2",
+   "tinhHuong": [
+    {
+     "ten": "Hợp đồng lớn, trả tiền chậm",
+     "canh": "cua-hang",
+     "nguoi": "my",
+     "mat": 0,
+     "t": "Một đối tác đặt đơn gấp đôi, nhưng 120 ngày sau mới trả tiền. Báo cáo năm nay sẽ rất đẹp.",
+     "loi": "Ký là năm nay ta vượt kế hoạch luôn.",
+     "chon": [
+      {
+       "t": "Ký một nửa, yêu cầu đặt cọc 30%",
+       "cach": [
+        "giu-chac",
+        "mui-nhon"
+       ],
+       "dap": "Đối tác mặc cả hai tuần rồi đồng ý.",
+       "vi": "Bạn đổi một phần doanh số lấy sự chắc chắn.",
+       "doi": {
+        "lai": 30,
+        "tien": 30
+       }
+      },
+      {
+       "t": "Ký hết, đưa vào báo cáo năm nay",
+       "cach": [
+        "chay-theo"
+       ],
+       "dap": "Cổ đông vỗ tay trong buổi họp cuối năm.",
+       "vi": "Lợi nhuận trên giấy không trả được lương.",
+       "doi": {
+        "lai": 90,
+        "tin": 8
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Đối tác xin lùi hạn trả lần thứ ba. Phải ghi giảm một phần.",
+         "doi": {
+          "tien": -330,
+          "lai": -95,
+          "tin": -12
+         }
+        }
+       ]
+      },
+      {
+       "t": "Để từng công ty tự quyết theo cách của mình",
+       "cach": [
+        "tran-deu"
+       ],
+       "dap": "Bốn công ty ký bốn kiểu điều khoản khác nhau.",
+       "vi": "Trao quyền mà không có khung chung thì rủi ro cộng dồn.",
+       "doi": {
+        "lai": 45
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Hai trong bốn hợp đồng bị trả chậm.",
+         "doi": {
+          "tien": -190,
+          "lai": -35
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm 3, đầu năm",
+   "tinhHuong": [
+    {
+     "ten": "Pin chậm mười tháng",
+     "canh": "nha-may",
+     "nguoi": "khoa",
+     "mat": 2,
+     "t": "Công ty pin đã tiêu hết vốn mà chưa có hàng bán. Anh Khoa xin thêm 300 tỷ. Bộ phận khảo sát nói khách vẫn chờ, nhưng chỉ chờ đến cuối năm.",
+     "loi": "Dừng bây giờ thì mất hết những gì đã đổ vào.",
+     "chon": [
+      {
+       "t": "Cấp 150 tỷ, có mốc: sáu tháng không đạt chuẩn thì dừng",
+       "cach": [
+        "mui-nhon"
+       ],
+       "dap": "Anh Khoa đọc kỹ mốc, rồi ký.",
+       "vi": "Tiền đã tiêu không phải lý do. Khách còn chờ và có điểm dừng mới là lý do.",
+       "doi": {
+        "tien": -150
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Pin đạt chuẩn trước hạn ba tuần. Hai khách lớn ký hợp đồng dài hạn.",
+         "doi": {
+          "lai": 190,
+          "suc": 26
+         },
+         "may": 0.85,
+         "neu": {
+          "co": [
+           "pin"
+          ]
+         }
+        },
+        {
+         "sau": 2,
+         "tin": "Pin không đạt mốc. Dự án dừng đúng như đã thỏa thuận, bán lại được dây chuyền.",
+         "doi": {
+          "tien": 80,
+          "tin": 4
+         },
+         "neu": {
+          "khong": [
+           "pin"
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "t": "Không rót thêm. Tìm đối tác góp vốn, ta giữ phần nhỏ",
+       "cach": [
+        "giu-chac"
+       ],
+       "dap": "Hai tháng sau, một quỹ mua 60% công ty pin.",
+       "vi": "Bạn bớt phần lãi có thể có để khỏi gánh hết rủi ro.",
+       "doi": {
+        "tien": 160
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Công ty pin bắt đầu chia lãi cho cổ đông.",
+         "doi": {
+          "lai": 25,
+          "suc": 6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Cấp đủ 300 tỷ, đã đi xa thế này rồi",
+       "cach": [
+        "tran-deu"
+       ],
+       "dap": "Anh Khoa thở phào. Không ai nhắc tới thời hạn.",
+       "vi": "Đây là bẫy chi phí chìm: lấy số tiền đã mất làm lý do để mất thêm.",
+       "doi": {
+        "tien": -300,
+        "tin": 3
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Pin vẫn chưa đạt chuẩn. Anh Khoa gửi đơn xin vốn lần nữa.",
+         "doi": {
+          "tin": -16,
+          "suc": -3
+         }
+        }
+       ]
+      },
+      {
+       "t": "Đóng cửa ngay, báo cáo năm nay sẽ đẹp hơn",
+       "cach": [
+        "chay-theo"
+       ],
+       "dap": "Khoản lỗ biến mất khỏi báo cáo quý.",
+       "vi": "Cắt lỗ có thể đúng, nhưng ở đây lý do chỉ là con số quý này.",
+       "doi": {
+        "lai": 35,
+        "tien": 40
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Đối thủ thuê lại cả đội kỹ thuật pin và ra hàng trước.",
+         "doi": {
+          "suc": -22
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm 3, cuối năm",
+   "tinhHuong": [
+    {
+     "ten": "Thị trường đảo chiều",
+     "canh": "hop",
+     "nguoi": "my",
+     "mat": 2,
+     "t": "Sức mua giảm một phần ba. Lợi nhuận bán lẻ rơi nhanh. Giám đốc nào cũng xin được miễn cắt giảm.",
+     "loi": "Bên em mà cắt là mất khách luôn, không lấy lại được đâu.",
+     "chon": [
+      {
+       "t": "Đóng cửa hàng lỗ, giữ nguyên tiền cho mũi nhọn",
+       "cach": [
+        "mui-nhon"
+       ],
+       "dap": "Mười một cửa hàng đóng. Người giỏi được chuyển sang mảng pin.",
+       "vi": "Cắt có chọn lọc thì đau hơn cắt đều, nhưng giữ được sức.",
+       "doi": {
+        "tien": 60,
+        "lai": -25,
+        "tin": -3
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Nhóm hồi phục nhanh hơn thị trường.",
+         "doi": {
+          "lai": 50,
+          "suc": 8
+         }
+        }
+       ]
+      },
+      {
+       "t": "Dùng tiền để dành mua lại một đối thủ đang yếu",
+       "cach": [
+        "giu-chac"
+       ],
+       "dap": "Giá chỉ bằng nửa năm ngoái.",
+       "vi": "Tiền mặt trông lười biếng suốt hai năm, cho tới đúng tuần này.",
+       "doi": {
+        "tien": -300
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Chuỗi vừa mua có lãi trở lại.",
+         "doi": {
+          "lai": 170,
+          "suc": 20
+         }
+        }
+       ],
+       "neu": {
+        "chiSo": {
+         "tien": [
+          450,
+          3000
+         ]
+        }
+       }
+      },
+      {
+       "t": "Tạm dừng mọi khoản chi mới trong sáu tháng",
+       "cach": [
+        "giu-chac"
+       ],
+       "dap": "Không ai vui, nhưng lương vẫn trả đúng ngày.",
+       "vi": "An toàn, đổi lại bạn bỏ lỡ lúc mọi thứ đang rẻ.",
+       "doi": {
+        "tien": 80
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Vài khách quen chuyển sang chỗ có hàng mới.",
+         "doi": {
+          "suc": -5
+         }
+        }
+       ]
+      },
+      {
+       "t": "Mỗi công ty cắt đều 15%",
+       "cach": [
+        "tran-deu",
+        "chay-theo"
+       ],
+       "dap": "Email gửi đi trong một buổi sáng.",
+       "vi": "Cắt đều là cách né việc phải chọn.",
+       "doi": {
+        "tien": 110,
+        "tin": 3
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Người giỏi nghỉ trước. Mảng tốt nhất cũng yếu đi.",
+         "doi": {
+          "suc": -15,
+          "lai": -55
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm 4",
+   "tinhHuong": [
+    {
+     "ten": "Hội đồng muốn chia cổ tức",
+     "canh": "hop",
+     "nguoi": "phuc",
+     "mat": 1,
+     "t": "Cổ đông đã chờ ba năm. Chia nhiều thì họ yên lòng, nhưng năm sau còn phải trả nợ và đầu tư.",
+     "loi": "Bà Hạnh hỏi con số, và hỏi cả lý do.",
+     "chon": [
+      {
+       "t": "Chia ít, kèm bản giải thích số tiền giữ lại để làm gì",
+       "cach": [
+        "mui-nhon",
+        "giu-chac"
+       ],
+       "dap": "Bà Hạnh đọc hai lần. “Tôi không thích, nhưng tôi hiểu.”",
+       "vi": "Giải thích được đánh đổi thì có thêm thời gian.",
+       "doi": {
+        "tien": -60,
+        "tin": 5
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Kết quả đi đúng như bản giải thích.",
+         "doi": {
+          "tin": 8,
+          "suc": 3
+         }
+        }
+       ]
+      },
+      {
+       "t": "Chia thật nhiều để lấy lại niềm tin",
+       "cach": [
+        "chay-theo"
+       ],
+       "dap": "Cổ phiếu tăng ngay tuần đó.",
+       "vi": "Niềm tin mua bằng tiền mặt thường chỉ kéo dài một quý.",
+       "doi": {
+        "tien": -320,
+        "tin": 16
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Báo chí hỏi vì sao nhóm chia cổ tức rồi lại đi vay.",
+         "doi": {
+          "tin": -15,
+          "suc": -6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Hẹn sang năm rồi tính, năm nay khó nói",
+       "cach": [
+        "tran-deu"
+       ],
+       "dap": "Cuộc họp kết thúc sớm hơn dự kiến.",
+       "vi": "Im lặng khiến người ta tự nghĩ ra câu trả lời xấu hơn.",
+       "doi": {
+        "tin": -8
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Hai cổ đông lớn đòi họp bất thường.",
+         "doi": {
+          "tin": -12
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Năm 5",
+   "tinhHuong": [
+    {
+     "ten": "Chia 400 tỷ cuối cùng",
+     "canh": "hop",
+     "nguoi": "my",
+     "mat": 1,
+     "t": "Bà Hạnh sẽ nhìn vào thứ còn lại sau khi bạn rời ghế. Nơi nào nhận vốn cũng cần ít nhất 2 phần mới tới nơi.",
+     "loi": "Năm cuối rồi, ai cũng muốn có quà.",
+     "dap": "Biên bản được ký. Phần còn lại là của người sau.",
+     "vi": "Lượt cuối là lúc dễ vay mượn tương lai nhất, vì người trả sẽ không phải bạn.",
+     "chia": {
+      "tong": 4,
+      "donVi": "phần 100 tỷ",
+      "mau": {
+       "mui-nhon": {
+        "nhan": 2,
+        "giu": 2
+       },
+       "giu-chac": {
+        "nhan": 2,
+        "giu": 2
+       },
+       "chay-theo": {
+        "dep": 4
+       },
+       "tran-deu": {
+        "dep": 1,
+        "nhan": 1,
+        "moi": 1,
+        "giu": 1
+       }
+      },
+      "cho": [
+       {
+        "id": "dep",
+        "ten": "Khuyến mãi lớn cuối năm",
+        "t": "Mỗi phần thêm ngay 30 tỷ lợi nhuận",
+        "doi": {
+         "tien": -100,
+         "lai": 30
+        },
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Khách đã mua dồn trước, quý sau gần như không ai mua.",
+          "doi": {
+           "lai": -45,
+           "suc": -4
+          }
+         }
+        ]
+       },
+       {
+        "id": "nhan",
+        "ten": "Đào tạo lớp quản lý kế cận",
+        "t": "Từ 2 phần mới đủ một khóa trọn vẹn",
+        "doi": {
+         "tien": -100
+        },
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Hai người trẻ sẵn sàng thay ghế giám đốc.",
+          "doi": {
+           "suc": 5,
+           "tin": 2
+          }
+         }
+        ],
+        "can": {
+         "it": 2,
+         "hau": [
+          {
+           "sau": 1,
+           "tin": "Lớp quản lý kế cận học dở rồi giải tán.",
+           "doi": {
+            "suc": -4
+           }
+          }
+         ]
+        }
+       },
+       {
+        "id": "moi",
+        "ten": "Thử một mảng mới",
+        "t": "Có thể mở ra đường mới, cũng có thể mất trắng",
+        "doi": {
+         "tien": -100
+        },
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Mảng thử nghiệm có khách trả tiền thật.",
+          "doi": {
+           "suc": 9
+          },
+          "may": 0.3
+         }
+        ]
+       },
+       {
+        "id": "giu",
+        "ten": "Để lại cho người sau",
+        "t": "Tiền mặt bàn giao",
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Người kế nhiệm có tiền để tự quyết ngay ngày đầu.",
+          "doi": {
+           "tin": 2
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "ket": [
+  {
+   "loai": "tot",
+   "neu": {
+    "co": [
+     "pin"
+    ],
+    "chiSo": {
+     "suc": [
+      72,
+      100
+     ],
+     "lai": [
+      380,
+      1000
+     ],
+     "tien": [
+      100,
+      3000
+     ]
+    }
+   },
+   "tieu": "Một mũi nhọn sắc",
+   "t": "Công ty pin giờ là lý do đối tác tìm đến nhóm. Bà Hạnh nhớ lại cái mốc sáu tháng: “Lúc đó tôi đã nghĩ anh chị sẽ không dám dừng.”"
+  },
+  {
+   "loai": "tot",
+   "neu": {
+    "chiSo": {
+     "suc": [
+      58,
+      100
+     ],
+     "tien": [
+      380,
+      3000
+     ],
+     "tin": [
+      55,
+      100
+     ],
+     "lai": [
+      330,
+      1000
+     ]
+    }
+   },
+   "tieu": "Vẫn đứng vững khi người khác ngã",
+   "t": "Không có câu chuyện nào lên trang nhất. Chỉ là sau cơn bão, nhóm còn nguyên người, còn tiền, và mua được thứ người khác phải bán."
+  },
+  {
+   "loai": "xau",
+   "neu": {
+    "chiSo": {
+     "suc": [
+      0,
+      38
+     ]
+    }
+   },
+   "tieu": "Báo cáo đẹp, nền móng mỏng",
+   "t": "Có năm con số rất đẹp. Nhưng đối thủ đã đi trước hai bước, và người kế nhiệm phải làm lại gần như từ đầu."
+  },
+  {
+   "loai": "xau",
+   "tieu": "Không ai mất lòng, không ai thắng",
+   "t": "Nhóm vẫn còn đó. Mỗi công ty được một ít, và không công ty nào đủ mạnh để kéo các công ty khác đi."
+  }
+ ],
+ "vuotRanh": {
+  "tieu": "Có lãi, nhưng đã vượt trần nợ",
+  "t": "Kết quả không tệ. Nhưng trần nợ đã bị phá để đạt được nó, và lần sau sẽ khó giữ trần hơn nữa."
+ },
+ "camKet": {
+  "hoi": "Trong quyết định vốn sắp tới, bạn sẽ thêm điều gì?",
+  "goiY": [
+   "Viết sẵn mốc dừng trước khi rót tiền",
+   "Hỏi: nếu chưa bỏ đồng nào, ta có làm không?",
+   "Ghi lại lý do hôm nay để hai năm sau đối chiếu"
+  ],
+  "hen": "Xem lại sau 30 ngày."
+ }
+}

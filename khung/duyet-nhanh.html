@@ -115,6 +115,7 @@ h1,h2,.mai,.kq,.ten_chang{font-family:var(--phong-tieu-de)}
 @media(max-width:999px){.man:has(.trang_){padding:0;background:var(--giay)}.trang_{width:100%;min-height:100%;margin:0;border-radius:0;box-shadow:none}}
 @media(min-width:1000px){
 :root{--thanh:64px}
+#duyet{padding-top:calc(var(--thanh) + 22px)}
 #dau{position:fixed;display:flex;align-items:center;gap:18px;left:0;right:0;top:0;height:var(--thanh);padding:0 84px 0 28px;z-index:1;background:var(--tam);color:var(--chu-tam);box-shadow:0 1px 0 var(--vien)}#dau:not(:has(.hieu_))>.tua_{font-weight:800}.tua_{font-weight:600;white-space:nowrap}
 #tieng{top:10px;right:24px;color:var(--chu-tam)}body:not(:has(#dau)) #tieng{color:var(--chu-nen)}
 .man{padding:0}.trang_{width:100%;min-height:100%;margin:0;border-radius:0;box-shadow:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(460px,1fr)}
@@ -236,7 +237,7 @@ function ket(xong,o){if(S.het)return;o=o||{};S.het=true;S.nghi=false;$('phieu').
  var c=el('div','cuoi');c.appendChild(nut('nut chinh','Chơi lại',bat));if(K.nutCuoi)K.nutCuoi(c,m,S);t.appendChild(c);if(D.nguon)t.appendChild(el('p','nho',D.nguon));trang(t,'ketman_');m.appendChild(t)}
 /* mở với #soat: bảng đọc nhanh toàn bộ nội dung để người dùng duyệt */
 function bangDuyet(){var w=el('div');w.id='duyet';var i=el('div');i.appendChild(el('h1','',D.tieuDe));i.appendChild(el('p','','Thể loại: '+K.ten+'. '+D.boiCanh));var t=el('table'),h=el('tr');['Nội dung','Đáp án','Quy định'].forEach(function(x){h.appendChild(el('th','',x))});t.appendChild(h);
- K.liet(D).forEach(function(x){var r=el('tr');r.appendChild(el('td','',x[0]));r.appendChild(el('td','',x[1]));r.appendChild(el('td','','Mục '+x[2].muc+': “'+x[2].cau+'”'));t.appendChild(r)});i.appendChild(t);w.appendChild(i);document.body.appendChild(w)}
+ K.liet(D).forEach(function(x){var r=el('tr');r.appendChild(el('td','',x[0]));r.appendChild(el('td','',x[1]));r.appendChild(el('td','',x[2].chu||'Mục '+x[2].muc+': “'+x[2].cau+'”'));t.appendChild(r)});i.appendChild(t);w.appendChild(i);document.body.appendChild(w)}
 /* chơi một chặng bên trong khung lớn: d là nội dung chặng, t={con,phat,nhip,noi,xong} */
 function choiChang(d,t){D=d;K=KIEU[d.kieu];TRA=t;document.body.dataset.kieu=d.kieu;hien('san',!!K.canh);K.mo?K.mo(bat):bat()}
 function mo(){K=KIEU[D.kieu];if(!K){document.body.textContent='File này là khung '+Object.keys(KIEU)[0]+', nhưng nội dung ghi kieu là "'+D.kieu+'".';return}

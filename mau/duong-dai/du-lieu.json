@@ -1,0 +1,1124 @@
+{
+ "kieu": "duong-dai",
+ "tieuDe": "Tám tuần im lặng",
+ "boiCanh": "Bạn vừa nhận chức quản đốc xưởng cán. Đơn hàng đang trễ, sếp đang giục. Mọi báo cáo trên bàn đều màu xanh, và đó là điều đáng lo nhất.",
+ "nutBatDau": "Nhận xưởng",
+ "nguon": "Tài liệu mẫu tự soạn: “Tin xấu phải đi nhanh hơn tin tốt”. Tình huống và con số là giả định.",
+ "nguoiDan": {
+  "ten": "Chị Vân",
+  "vai": "quản đốc cũ, vừa nghỉ hưu",
+  "loi": "Xưởng này ít tin xấu lắm em ạ. Chị mất ba năm mới hiểu là không phải vì ít chuyện.",
+  "toc": "#8a8580",
+  "kieuToc": "bui",
+  "ao": "#4f6470",
+  "ta": "Nữ, 56 tuổi, tóc hoa râm búi gọn, áo khoác xám xanh."
+ },
+ "donViLuot": "Tuần",
+ "troiLuot": {
+  "may": -4,
+  "tien": -2
+ },
+ "gioiHanPham": 1,
+ "chiSo": [
+  {
+   "id": "tien",
+   "ten": "Tiến độ giao hàng",
+   "dau": 52,
+   "donVi": "%",
+   "thua": true,
+   "ketThua": {
+    "tieu": "Khách hủy đơn",
+    "t": "Xưởng trễ quá lâu. Khách chuyển đơn sang nhà máy khác, và bạn phải giải trình từ đầu."
+   }
+  },
+  {
+   "id": "suc",
+   "ten": "Sức của tổ",
+   "dau": 66,
+   "thua": true,
+   "ketThua": {
+    "tieu": "Tổ cán tan rã",
+    "t": "Ba người giỏi nhất xin nghỉ cùng tuần. Không ai nói lý do thật."
+   }
+  },
+  {
+   "id": "tin",
+   "ten": "Mức dám nói thật",
+   "dau": 45,
+   "an": true
+  },
+  {
+   "id": "may",
+   "ten": "An toàn thực tế",
+   "dau": 58,
+   "an": true,
+   "thua": true,
+   "ketThua": {
+    "tieu": "Có người bị thương",
+    "t": "Trục cán gãy giữa ca đêm, một công nhân phải nhập viện. Khi điều tra, bốn người nói đã thấy dấu hiệu từ trước. Không ai báo."
+   }
+  }
+ ],
+ "cach": [
+  {
+   "id": "lang-nghe",
+   "ten": "Trực tiếp lắng nghe",
+   "thang": true
+  },
+  {
+   "id": "he-thong",
+   "ten": "Dựng cách làm để ai cũng báo được",
+   "thang": true
+  },
+  {
+   "id": "ep",
+   "ten": "Ép cho kịp tiến độ"
+  },
+  {
+   "id": "xoa-diu",
+   "ten": "Xoa dịu rồi để đó"
+  }
+ ],
+ "canh": [
+  {
+   "id": "xuong",
+   "ten": "Xưởng cán",
+   "noiThat": "ky-thuat",
+   "ta": "Xưởng cán thép, dây chuyền trục cán, ánh cam từ phôi nóng."
+  },
+  {
+   "id": "giao-ban",
+   "ten": "Phòng giao ban",
+   "noiThat": "van-phong",
+   "ta": "Phòng họp nhỏ cạnh xưởng, bảng tiến độ trên tường."
+  },
+  {
+   "id": "nha-an",
+   "ten": "Nhà ăn ca",
+   "noiThat": "nha-hang",
+   "ta": "Nhà ăn công nhân giờ đổi ca."
+  }
+ ],
+ "nhanVat": [
+  {
+   "id": "hai",
+   "ten": "Anh Hải",
+   "vai": "tổ trưởng cán",
+   "ao": "#b5583a",
+   "kieuToc": "ngan",
+   "ta": "Nam, 45 tuổi, da rám, áo bảo hộ cam sẫm."
+  },
+  {
+   "id": "linh",
+   "ten": "Linh",
+   "vai": "kỹ sư an toàn",
+   "ao": "#2f7f86",
+   "kieuToc": "dai",
+   "ta": "Nữ, 26 tuổi, tóc dài buộc sau, áo bảo hộ xanh."
+  },
+  {
+   "id": "son",
+   "ten": "Anh Sơn",
+   "vai": "giám đốc nhà máy",
+   "ao": "#33363f",
+   "kinh": true,
+   "ta": "Nam, 50 tuổi, đeo kính, áo sơ mi tối màu."
+  }
+ ],
+ "luot": [
+  {
+   "tinhHuong": [
+    {
+     "ten": "Tiếng kêu ở máy số 3",
+     "canh": "xuong",
+     "nguoi": "hai",
+     "mat": 1,
+     "t": "Đơn hàng đang trễ hai ngày. Dừng máy kiểm tra thì mất thêm nửa ca.",
+     "loi": "Máy số 3 hai hôm nay kêu lạ. Chắc cũng không sao đâu, nhưng em cứ nói.",
+     "chon": [
+      {
+       "t": "Anh dẫn tôi ra nghe thử, rồi hai anh em tính",
+       "cach": [
+        "lang-nghe"
+       ],
+       "dap": "Hai người đứng cạnh máy mười lăm phút. Anh Hải chỉ cho bạn nghe từng nhịp.",
+       "vi": "Câu đầu tiên của bạn quyết định lần sau anh Hải có nói nữa không.",
+       "doi": {
+        "tien": -5
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Một thợ trẻ gặp bạn ở cửa xưởng: “Anh Hải bảo em cứ nói với anh.” Bu lông chân máy 2 bị lỏng.",
+         "doi": {
+          "tin": 14,
+          "may": 8
+         }
+        }
+       ]
+      },
+      {
+       "t": "Dừng nửa ca, gọi bảo trì theo đúng phiếu",
+       "cach": [
+        "he-thong"
+       ],
+       "dap": "Bảo trì xuống trong một giờ. Phiếu ghi tên anh Hải là người phát hiện.",
+       "vi": "Quy trình chạy được, và người báo được ghi nhận.",
+       "doi": {
+        "tien": -8
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Bảo trì thay một vòng bi sắp vỡ. Phiếu được dán ở bảng tin.",
+         "doi": {
+          "may": 14,
+          "tin": 7
+         }
+        }
+       ]
+      },
+      {
+       "t": "Chạy hết đơn này đã, xong rồi ta xem",
+       "cach": [
+        "ep"
+       ],
+       "dap": "Anh Hải gật đầu, quay lại máy.",
+       "vi": "Nghe rất hợp lý khi đang trễ. Nhưng anh Hải học được rằng báo cũng vậy thôi.",
+       "doi": {
+        "tien": 9
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Giao ban sáng nay ngắn hơn mọi khi. Không ai có ý kiến gì.",
+         "doi": {
+          "tin": -14
+         }
+        },
+        {
+         "sau": 3,
+         "tin": "Máy số 3 dừng đột ngột giữa ca. Mất trọn hai ngày.",
+         "doi": {
+          "tien": -22,
+          "may": -16,
+          "suc": -6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Cảm ơn anh, để tôi ghi lại rồi xem sau",
+       "cach": [
+        "xoa-diu"
+       ],
+       "dap": "Bạn ghi một dòng vào sổ tay. Anh Hải đứng thêm một lát rồi đi.",
+       "vi": "Lời cảm ơn là thật, nhưng không có gì xảy ra sau đó.",
+       "doi": {
+        "tien": 3
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Anh Hải không nhắc lại chuyện máy số 3 nữa.",
+         "doi": {
+          "tin": -9,
+          "may": -8
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Sếp gọi lúc bảy giờ tối",
+     "canh": "giao-ban",
+     "nguoi": "son",
+     "mat": 2,
+     "t": "Anh Sơn vừa họp với khách. Con số thật là chậm bốn ngày, nhiều hơn mức bạn đã báo tuần trước.",
+     "loi": "Nói gọn thôi: cuối tuần có kịp không? Tôi cần nghe chữ kịp.",
+     "chon": [
+      {
+       "t": "Chưa kịp. Chậm bốn ngày, và đây là hai phương án",
+       "cach": [
+        "lang-nghe",
+        "he-thong"
+       ],
+       "dap": "Đầu dây bên kia im vài giây. “Gửi tôi hai phương án trước chín giờ.”",
+       "vi": "Bạn làm với sếp đúng điều bạn muốn cấp dưới làm với mình.",
+       "doi": {
+        "suc": -3
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Khách đồng ý nhận hàng làm hai đợt.",
+         "doi": {
+          "tien": 12
+         }
+        },
+        {
+         "sau": 2,
+         "tin": "Chuyện bạn nói thật với sếp đã tới tai cả xưởng.",
+         "doi": {
+          "tin": 10
+         }
+        }
+       ]
+      },
+      {
+       "t": "Kịp ạ. Tôi sẽ cho tổ tăng ca",
+       "cach": [
+        "ep"
+       ],
+       "dap": "“Tốt.” Anh Sơn cúp máy. Bạn mở bảng phân ca.",
+       "vi": "Bạn vừa chuyển một tin xấu thành gánh nặng cho người khác.",
+       "doi": {
+        "tien": 10,
+        "suc": -14
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Hai người ngủ gật trong ca đêm. Không ai ghi vào sổ.",
+         "doi": {
+          "may": -13,
+          "suc": -8,
+          "tin": -6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Cũng gần kịp rồi anh, chỉ vướng chút thôi",
+       "cach": [
+        "xoa-diu"
+       ],
+       "dap": "“Chút là bao nhiêu?” Bạn nói sẽ báo lại sau.",
+       "vi": "Tin xấu được làm mềm đi, nên không ai giúp được bạn.",
+       "doi": {
+        "tien": 2
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Khách phát hiện chậm bốn ngày. Anh Sơn hỏi vì sao không ai nói sớm.",
+         "doi": {
+          "tien": -13
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Hai mươi giờ kỹ thuật",
+     "canh": "giao-ban",
+     "t": "Tuần này đội kỹ thuật chỉ rảnh 20 giờ. Bảo dưỡng cần ít nhất 2 phần mới làm trọn được một máy. Bạn chia thế nào?",
+     "dap": "Bảng phân công được dán lên. Ai cũng nhìn xem bạn để thứ gì lên trước.",
+     "vi": "Cách chia giờ nói với cả xưởng điều gì thật sự quan trọng, rõ hơn mọi khẩu hiệu.",
+     "chia": {
+      "tong": 5,
+      "donVi": "phần 4 giờ",
+      "mau": {
+       "lang-nghe": {
+        "nghe": 2,
+        "bao-duong": 2,
+        "chay": 1
+       },
+       "he-thong": {
+        "nghe": 1,
+        "bao-duong": 3,
+        "chay": 1
+       },
+       "ep": {
+        "chay": 5
+       },
+       "xoa-diu": {
+        "chay": 4,
+        "nghe": 1
+       }
+      },
+      "cho": [
+       {
+        "id": "chay",
+        "ten": "Tăng tốc dây chuyền",
+        "t": "Mỗi phần thêm ngay 4% tiến độ",
+        "doi": {
+         "tien": 4
+        },
+        "hau": [
+         {
+          "sau": 2,
+          "tin": "Dây chuyền chạy quá tốc độ khuyến nghị.",
+          "doi": {
+           "may": -4
+          }
+         }
+        ]
+       },
+       {
+        "id": "bao-duong",
+        "ten": "Bảo dưỡng máy",
+        "t": "Từ 2 phần trở lên mới xong trọn một máy",
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Máy được bảo dưỡng chạy êm hơn hẳn.",
+          "doi": {
+           "may": 5
+          }
+         }
+        ],
+        "can": {
+         "it": 2,
+         "hau": [
+          {
+           "sau": 2,
+           "tin": "Máy bảo dưỡng dở dang phải tháo ra làm lại.",
+           "doi": {
+            "tien": -6,
+            "may": -6
+           }
+          }
+         ]
+        }
+       },
+       {
+        "id": "nghe",
+        "ten": "Đi xưởng nghe thợ nói",
+        "t": "Kỹ sư đứng cạnh máy cùng thợ, không cầm sổ",
+        "hau": [
+         {
+          "sau": 1,
+          "tin": "Thợ chỉ cho kỹ sư mấy chỗ hay bị kẹt mà chưa ai ghi lại.",
+          "doi": {
+           "tin": 6,
+           "may": 2
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tro": {
+    "kieu": "ghep-cap",
+    "tieuDe": "Câu nào làm người ta im?",
+    "boiCanh": "Linh ghi lại vài câu quản lý hay nói khi nghe tin xấu. Ghép mỗi câu với một cách nói khác mở lời hơn.",
+    "thoiGian": 150,
+    "cap": [
+     {
+      "id": "a",
+      "a": "“Sao giờ mới báo?”",
+      "b": "“May mà anh báo. Còn gì nữa không?”",
+      "ten": "Trách người báo muộn",
+      "muc": "1",
+      "cau": "Cảm ơn người báo trước, hỏi nguyên nhân sau."
+     },
+     {
+      "id": "b",
+      "a": "“Ai làm chuyện này?”",
+      "b": "“Chuyện xảy ra thế nào?”",
+      "ten": "Hỏi ai trước khi hỏi vì sao",
+      "muc": "2",
+      "cau": "Hỏi về sự việc, không mở đầu bằng tìm người có lỗi."
+     },
+     {
+      "id": "c",
+      "a": "“Đừng mang vấn đề, mang giải pháp đến”",
+      "b": "“Chưa có cách cũng cứ nói sớm”",
+      "ten": "Đòi giải pháp mới được báo",
+      "muc": "4",
+      "cau": "Được báo vấn đề khi chưa có giải pháp."
+     },
+     {
+      "id": "d",
+      "a": "“Chuyện nhỏ, để sau”",
+      "b": "“Thứ Năm tôi trả lời anh chuyện này”",
+      "ten": "Nhận tin rồi để đó",
+      "muc": "5",
+      "cau": "Mỗi tin báo phải có người trả lời và ngày trả lời."
+     },
+     {
+      "id": "e",
+      "a": "“Mọi khi vẫn chạy được mà”",
+      "b": "“Lần này khác mọi khi ở chỗ nào?”",
+      "ten": "Lấy thói quen gạt cảnh báo",
+      "muc": "6",
+      "cau": "Dấu hiệu lạ được xem xét, kể cả khi trước đó chưa có sự cố."
+     },
+     {
+      "id": "f",
+      "a": "“Anh có chắc không đấy?”",
+      "b": "“Anh thấy gì, chỉ cho tôi xem”",
+      "ten": "Bắt người báo phải chứng minh",
+      "muc": "7",
+      "cau": "Chưa chắc chắn vẫn được báo; việc xác minh là của quản lý."
+     }
+    ]
+   },
+   "troDuoc": {
+    "tin": 4
+   },
+   "troMat": {},
+   "tinhHuong": [
+    {
+     "ten": "Một tuần toàn màu xanh",
+     "canh": "giao-ban",
+     "nguoi": "hai",
+     "mat": 1,
+     "neu": {
+      "chiSo": {
+       "tin": [
+        0,
+        38
+       ]
+      }
+     },
+     "t": "Cả bốn tổ đều báo không có gì bất thường. Tháng trước, trung bình mỗi tuần có năm tin.",
+     "loi": "Dạ, tổ em bình thường. Không có gì ạ.",
+     "chon": [
+      {
+       "t": "Tuần trước tôi đã gạt đi, là tôi sai. Ta nói lại nhé",
+       "cach": [
+        "lang-nghe"
+       ],
+       "dap": "Im lặng khá lâu. Rồi có người ở cuối phòng giơ tay.",
+       "vi": "Nhận lỗi trước mặt mọi người là cách nhanh nhất để mở lại một cánh cửa đã đóng.",
+       "doi": {
+        "tien": -3
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Bốn tin báo trong một ngày, có tin từ hai tuần trước.",
+         "doi": {
+          "tin": 20,
+          "may": 9
+         }
+        }
+       ]
+      },
+      {
+       "t": "Đặt mục tiêu mới: mỗi tổ ít nhất một tin mỗi tuần",
+       "cach": [
+        "he-thong"
+       ],
+       "dap": "Các tổ trưởng nhìn nhau rồi ghi vào sổ.",
+       "vi": "Không có tin cũng trở thành điều phải giải thích.",
+       "doi": {
+        "suc": -3
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Tin báo quay lại, dù vài tin viết cho có.",
+         "doi": {
+          "tin": 12,
+          "may": 7
+         }
+        }
+       ],
+       "co": [
+        "kenh"
+       ]
+      },
+      {
+       "t": "Tốt. Xưởng đang ổn, dồn sức cho đơn hàng",
+       "cach": [
+        "ep",
+        "xoa-diu"
+       ],
+       "dap": "Cuộc họp kết thúc sau bốn phút.",
+       "vi": "Im lặng rất dễ bị nhìn nhầm thành ổn.",
+       "doi": {
+        "tien": 7
+       },
+       "hau": [
+        {
+         "sau": 2,
+         "tin": "Cáp cẩu trục sờn một nửa, đã ba tuần. “Tưởng anh biết rồi.”",
+         "doi": {
+          "may": -18,
+          "tien": -5
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Linh mang tới một danh sách",
+     "canh": "giao-ban",
+     "nguoi": "linh",
+     "mat": 1,
+     "t": "Mười hai mối nguy, thợ kể trong giờ nghỉ. Xử lý hết thì chậm ba ngày. Cuộc họp với anh Sơn còn hai mươi phút nữa.",
+     "loi": "Em biết là đang gấp. Nhưng em không dám để tới tuần sau.",
+     "chon": [
+      {
+       "t": "Ngồi xuống, chỉ tôi ba cái nguy hiểm nhất",
+       "cach": [
+        "lang-nghe"
+       ],
+       "dap": "Linh khoanh ba dòng. Bạn vào họp muộn năm phút, cầm theo tờ giấy.",
+       "vi": "Không làm được hết vẫn có thể cho thấy là mình đã nghe.",
+       "doi": {
+        "tien": -5
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Ba mối nguy lớn nhất đã xử lý xong. Linh báo từng việc cho người đã kể.",
+         "doi": {
+          "may": 15,
+          "tin": 8
+         }
+        }
+       ]
+      },
+      {
+       "t": "Dán cả danh sách lên bảng, mỗi dòng một tên và một ngày",
+       "cach": [
+        "he-thong"
+       ],
+       "dap": "Đến chiều, mười hai dòng có đủ tên. Có dòng ghi tên bạn.",
+       "vi": "Ai cũng thấy tin mình báo đang đi tới đâu.",
+       "doi": {
+        "tien": -7
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Tám trên mười hai dòng đã gạch. Có thêm hai dòng mới do thợ tự viết.",
+         "doi": {
+          "may": 14,
+          "tin": 8
+         }
+        }
+       ],
+       "co": [
+        "kenh"
+       ]
+      },
+      {
+       "t": "Gửi email cho tôi, họp xong tôi đọc",
+       "cach": [
+        "xoa-diu"
+       ],
+       "dap": "Linh gửi ngay. Email nằm giữa bốn mươi thư khác.",
+       "vi": "Bạn không từ chối, nhưng với Linh thì kết quả giống nhau.",
+       "doi": {
+        "tien": 2
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Linh thôi ghé phòng bạn sau giờ nghỉ.",
+         "doi": {
+          "tin": -12,
+          "may": -7
+         }
+        }
+       ]
+      },
+      {
+       "t": "Lúc này mà mười hai việc? Chọn lúc khác đi em",
+       "cach": [
+        "ep"
+       ],
+       "dap": "Linh gấp tờ giấy lại, xin lỗi rồi ra ngoài.",
+       "vi": "Một câu gắt lúc vội đủ để tắt nguồn tin tốt nhất của bạn.",
+       "doi": {
+        "tien": 7
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Linh thôi ghé phòng bạn sau giờ nghỉ.",
+         "doi": {
+          "tin": -20,
+          "may": -9
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Một ngày trong sổ kiểm tra",
+     "canh": "xuong",
+     "nguoi": "hai",
+     "mat": 2,
+     "t": "Tuần trước tổ quên kiểm tra cẩu trục. Thứ Sáu đoàn đánh giá tới. Thiếu một chữ ký là bị ghi lỗi.",
+     "loi": "Hay em ghi bù ngày thứ Ba? Ai mà biết được.",
+     "chon": [
+      {
+       "t": "Để trống. Tôi ký xác nhận là tổ bỏ sót, kiểm ngay hôm nay",
+       "cach": [
+        "lang-nghe",
+        "he-thong"
+       ],
+       "dap": "Anh Hải nhìn bạn ký. “Thế thì em cũng ký.”",
+       "vi": "Khi người đứng đầu nhận phần mình, cấp dưới không cần giấu nữa.",
+       "doi": {
+        "tien": -4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Đoàn ghi một lỗi nhỏ, kèm nhận xét: hồ sơ trung thực.",
+         "doi": {
+          "tin": 12,
+          "may": 6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Ghi bù đi, tuần sau nhớ kiểm tra thật",
+       "cach": [
+        "ep"
+       ],
+       "dap": "Ô trống được lấp đầy. Trông rất gọn.",
+       "vi": "Hồ sơ đẹp lên, xưởng không an toàn hơn chút nào.",
+       "doi": {
+        "tien": 4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Đoàn đánh giá không ghi lỗi nào."
+        },
+        {
+         "sau": 2,
+         "tin": "Một ô ngày tháng khác cũng được ghi bù. Lần này không ai hỏi bạn.",
+         "doi": {
+          "may": -12,
+          "tin": -12
+         }
+        }
+       ],
+       "pham": {
+        "ten": "Sửa hồ sơ kiểm tra",
+        "muc": "3",
+        "cau": "Không ai được sửa ngày hoặc kết quả trong sổ kiểm tra sau khi đã ký."
+       }
+      },
+      {
+       "t": "Việc này anh tự cân nhắc nhé",
+       "cach": [
+        "xoa-diu"
+       ],
+       "dap": "Anh Hải đứng yên một lúc, rồi cầm bút lên.",
+       "vi": "Né quyết định cũng là một quyết định, và anh Hải phải gánh thay bạn.",
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Sổ không còn ô trống nào. Bạn cũng không hỏi.",
+         "doi": {
+          "tin": -12,
+          "may": -7
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Lỗi do chính người báo",
+     "canh": "xuong",
+     "nguoi": "hai",
+     "mat": 2,
+     "t": "Một cuộn thép hỏng, thiệt hại lớn. Cậu thợ Tuấn tự nhận mình cài sai thông số. Cả tổ đang nhìn bạn.",
+     "loi": "Nó tự khai, chứ không thì chẳng ai biết.",
+     "chon": [
+      {
+       "t": "Cảm ơn Tuấn đã nói. Em kể lại từng bước cho anh",
+       "cach": [
+        "lang-nghe"
+       ],
+       "dap": "Tuấn kể. Tới bước thứ tư, ba người khác nói họ cũng từng nhầm ở đó.",
+       "vi": "Bạn mất một cuộn thép và biết được chỗ cả tổ hay sai.",
+       "doi": {
+        "tien": -4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Màn hình cài đặt được dán nhãn lại. Tuần này không ai nhầm nữa.",
+         "doi": {
+          "tin": 13,
+          "may": 8,
+          "tien": 6
+         }
+        }
+       ]
+      },
+      {
+       "t": "Mở buổi rút kinh nghiệm chung, không ghi tên ai",
+       "cach": [
+        "he-thong"
+       ],
+       "dap": "Hai mươi phút, một tấm bảng, năm gạch đầu dòng.",
+       "vi": "Bài học được giữ lại mà không cần có người chịu trận.",
+       "doi": {
+        "tien": -6
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Tổ khác xin bản ghi của buổi rút kinh nghiệm.",
+         "doi": {
+          "tin": 9,
+          "may": 9,
+          "tien": 5
+         }
+        }
+       ],
+       "co": [
+        "kenh"
+       ]
+      },
+      {
+       "t": "Trừ thưởng tháng. Sai thì phải chịu, cho công bằng",
+       "cach": [
+        "ep"
+       ],
+       "dap": "Tuấn cúi đầu. Không ai nói gì.",
+       "vi": "Nghe công bằng, nhưng cả tổ vừa học được: đừng tự khai.",
+       "doi": {
+        "tien": 3,
+        "suc": -8
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Một cuộn thép hỏng nữa. Lần này “không rõ nguyên nhân”.",
+         "doi": {
+          "tien": -9,
+          "tin": -18
+         }
+        }
+       ]
+      },
+      {
+       "t": "Thôi lần này bỏ qua, đừng để lặp lại",
+       "cach": [
+        "xoa-diu"
+       ],
+       "dap": "Tuấn thở phào. Mọi người quay lại làm việc.",
+       "vi": "Tuấn không bị phạt, nhưng chỗ dễ nhầm vẫn còn nguyên.",
+       "doi": {
+        "suc": 3
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Một thợ khác cài sai đúng thông số đó.",
+         "doi": {
+          "tien": -9,
+          "may": -5
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Tin đến lúc nửa đêm",
+     "canh": "xuong",
+     "nguoi": "linh",
+     "mat": 1,
+     "neu": {
+      "chiSo": {
+       "tin": [
+        58,
+        100
+       ]
+      }
+     },
+     "t": "Linh gọi lúc 11 giờ đêm. Trục cán có vết nứt nhỏ, chính thợ ca đêm phát hiện. Dừng bây giờ thì chậm một ngày.",
+     "loi": "Bạn ấy gọi thẳng cho em, không đợi tới sáng.",
+     "chon": [
+      {
+       "t": "Dừng máy. Cho tôi nói chuyện với bạn thợ ấy",
+       "cach": [
+        "lang-nghe",
+        "he-thong"
+       ],
+       "dap": "Bạn cảm ơn người thợ qua điện thoại. Cậu ấy tên Đức, mới vào ba tháng.",
+       "vi": "Vết nứt được thấy sớm vì những tuần trước đó, không phải nhờ may.",
+       "doi": {
+        "tien": -7
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Trục được thay trong đêm. Chi phí bằng một phần mười một vụ gãy trục.",
+         "doi": {
+          "may": 14,
+          "tien": 8,
+          "suc": 5
+         }
+        }
+       ]
+      },
+      {
+       "t": "Theo dõi tới sáng, có gì gọi lại cho tôi",
+       "cach": [
+        "ep",
+        "xoa-diu"
+       ],
+       "dap": "Linh im một lúc. “Vâng ạ.”",
+       "vi": "Có người dám báo rồi, nhưng tin dừng lại ở bạn.",
+       "doi": {
+        "tien": 4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Vết nứt dài thêm bốn phân. Phải dừng hai ngày.",
+         "doi": {
+          "tien": -14,
+          "may": -14,
+          "tin": -14
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ten": "Tiếng động lạ trong ca đêm",
+     "canh": "xuong",
+     "t": "Bạn tình cờ ghé xưởng lúc 11 giờ đêm và nghe trục cán kêu. Hai người thợ tránh nhìn bạn. Sổ ca ghi: bình thường.",
+     "chon": [
+      {
+       "t": "Dừng máy. “Tôi không trách ai, tôi cần biết từ bao giờ”",
+       "cach": [
+        "lang-nghe",
+        "he-thong"
+       ],
+       "dap": "“Từ thứ Ba ạ.” Hôm nay là thứ Sáu.",
+       "vi": "Lần này bạn gặp may. Không thể lần nào cũng tình cờ ghé qua.",
+       "doi": {
+        "tien": -10
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Trục nứt sâu, phải thay cả bộ.",
+         "doi": {
+          "may": 12,
+          "tin": 9
+         }
+        }
+       ]
+      },
+      {
+       "t": "Nhắc tổ để ý, sáng mai cho kiểm tra",
+       "cach": [
+        "xoa-diu",
+        "ep"
+       ],
+       "dap": "Hai người gật đầu. Máy chạy tiếp.",
+       "vi": "Họ đã để ý từ thứ Ba. Thứ còn thiếu là người chịu dừng máy.",
+       "doi": {
+        "tien": 4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Trục cán gãy lúc bốn giờ sáng.",
+         "doi": {
+          "may": -32,
+          "tien": -18
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tinhHuong": [
+    {
+     "ten": "Tuần cuối trước ngày giao",
+     "canh": "nha-an",
+     "nguoi": "son",
+     "mat": 1,
+     "t": "Đơn hàng sắp xong. Anh Sơn muốn bạn chọn một việc để làm tiếp sau đợt này.",
+     "loi": "Xưởng khác cũng đang hỏi. Cậu giữ lại điều gì?",
+     "chon": [
+      {
+       "t": "Mỗi sáng mười phút đứng ở xưởng, chỉ để nghe",
+       "cach": [
+        "lang-nghe"
+       ],
+       "dap": "“Không cầm sổ à?” Anh Sơn hỏi. “Không cầm sổ.”",
+       "vi": "Thói quen nhỏ, nhưng phụ thuộc vào việc bạn có mặt.",
+       "doi": {
+        "suc": 3
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Thợ bắt đầu đứng đợi bạn ở máy số 3 mỗi sáng.",
+         "doi": {
+          "tin": 8,
+          "may": 3
+         }
+        }
+       ]
+      },
+      {
+       "t": "Bảng tin báo: mỗi dòng một tên, một ngày trả lời",
+       "cach": [
+        "he-thong"
+       ],
+       "dap": "Anh Sơn chụp lại tấm bảng gửi cho hai xưởng khác.",
+       "vi": "Bạn nghỉ phép thì tấm bảng vẫn làm việc.",
+       "doi": {
+        "suc": 2
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Tuần bạn đi công tác, vẫn có sáu tin báo và sáu câu trả lời.",
+         "doi": {
+          "tin": 6,
+          "may": 5
+         }
+        }
+       ],
+       "co": [
+        "kenh"
+       ]
+      },
+      {
+       "t": "Thưởng cho tổ nào không có sự cố nào trong tháng",
+       "cach": [
+        "ep",
+        "xoa-diu"
+       ],
+       "dap": "“Nghe được đấy.” Các tổ trưởng cũng vui.",
+       "vi": "Thưởng cho số 0 thường làm người ta giấu, chứ không làm sự cố ít đi.",
+       "doi": {
+        "suc": 4
+       },
+       "hau": [
+        {
+         "sau": 1,
+         "tin": "Tháng sau, báo cáo toàn số 0. Phòng y tế vẫn hết băng gạc.",
+         "doi": {
+          "tin": -14,
+          "may": -8
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ket": [
+  {
+   "loai": "tot",
+   "neu": {
+    "co": [
+     "kenh"
+    ],
+    "chiSo": {
+     "may": [
+      50,
+      100
+     ],
+     "tien": [
+      20,
+      100
+     ]
+    }
+   },
+   "tieu": "Không ai cần phải dũng cảm",
+   "t": "Báo tin xấu giờ là việc bình thường như chấm công. Có dòng trên bảng ghi tên bạn, và cũng có ngày phải trả lời."
+  },
+  {
+   "loai": "tot",
+   "neu": {
+    "chiSo": {
+     "tin": [
+      70,
+      100
+     ],
+     "tien": [
+      25,
+      100
+     ],
+     "may": [
+      45,
+      100
+     ]
+    }
+   },
+   "tieu": "Tin xấu tìm đến bạn trước",
+   "t": "Đơn hàng giao xong. Trên đường ra cổng, ba người chặn bạn lại để nói về ba chuyện chưa ổn. Bạn dừng lại nghe cả ba."
+  },
+  {
+   "loai": "xau",
+   "neu": {
+    "chiSo": {
+     "tin": [
+      0,
+      38
+     ]
+    }
+   },
+   "tieu": "Mọi báo cáo đều màu xanh",
+   "t": "Đơn hàng xong. Không ai phàn nàn điều gì. Bạn ngồi trước bốn bản báo cáo sạch bong và nhớ tới lời chị Vân."
+  },
+  {
+   "loai": "xau",
+   "tieu": "Qua được, nhưng chưa vững",
+   "t": "Xưởng giao được hàng. Có người đã thử nói với bạn, có người vẫn đợi xem. Đợt hàng sau sẽ cho biết họ chọn bên nào."
+  }
+ ],
+ "vuotRanh": {
+  "tieu": "Giao được hàng, mất cuốn sổ",
+  "t": "Xưởng về đích, nhưng một ngày trong sổ kiểm tra là giả, và cả tổ đều biết. Từ giờ không ai tin cuốn sổ đó nữa, kể cả bạn."
+ },
+ "camKet": {
+  "hoi": "Lần tới nghe tin xấu, câu đầu tiên của bạn sẽ là gì?",
+  "goiY": [
+   "“Cảm ơn đã nói với tôi. Còn gì nữa không?”",
+   "“Chuyện xảy ra thế nào?”",
+   "“Tôi sẽ trả lời bạn vào thứ Năm.”"
+  ],
+  "hen": "Tự xem lại sau 30 ngày."
+ }
+}

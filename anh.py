@@ -28,6 +28,10 @@ def nguoi_canh(d):
     elif k=='dau-tri':
         for i,x in enumerate(d['doiThu']): ng(f'doiThu.{i}',x,True)
         ng('nguoiChoi',d['nguoiChoi'],False)
+    elif k=='duong-dai':
+        ng('nguoiDan',d['nguoiDan'],True)
+        for i,x in enumerate(d['nhanVat']): ng(f'nhanVat.{i}',x,True)
+        for i,x in enumerate(d['canh']): no(f'canh.{i}',x,'anhCanh','ten')
     elif k=='soi-loi': R.append(('','anh',d['tieuDe'],d.get('moTaAnh','')))
     def tim(x,p): # khách trong trò Tiếp khách, kể cả khi trò nằm trong game lớn
         if isinstance(x,dict) and x.get('kieu')=='tiep-khach' and 'khach' in x: ng('.'.join(p+['khach']),x['khach'],False)
@@ -49,7 +53,7 @@ def ke(tm):
     for i in range(0,len(C),4):
         g=C[i:i+4]; A.append({'file':f'boi-canh-{i//4+1}','tiLe':'16:9','luoi':[2,2],'o':[{'o':[j%2,j//2],'cho':p,'truong':t,'ta':f'{ten}. {ta}'} for j,(p,ten,ta,t) in enumerate(g)]})
     for i,(p,t,ten,ta) in enumerate(R,1): A.append({'file':f'hien-truong-{i}','tiLe':'16:9','luoi':[1,1],'o':[{'o':[0,0],'cho':p,'truong':t,'ta':f'{ten}. {ta}'}]})
-    if d['kieu'] in ('dieu-tra','dieu-hanh','dau-tri'): A.append({'file':'anh-bia','tiLe':'16:9','luoi':[1,1],'o':[{'o':[0,0],'cho':'','truong':'anhBia','ta':d['boiCanh']}]})
+    if d['kieu'] in ('dieu-tra','dieu-hanh','dau-tri','duong-dai'): A.append({'file':'anh-bia','tiLe':'16:9','luoi':[1,1],'o':[{'o':[0,0],'cho':'','truong':'anhBia','ta':d['boiCanh']}]})
     (tm/'ke-anh.json').write_text(json.dumps(A,ensure_ascii=False,indent=1),encoding='utf-8')
     print(f'{len(A)} ảnh cần tạo:')
     for a in A:

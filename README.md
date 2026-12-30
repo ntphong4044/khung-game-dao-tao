@@ -4,10 +4,10 @@ Khung game dựng sẵn để biến quy định, quy trình của một đơn v
 
 | File | Việc |
 |---|---|
-| `khung/*.html` | 4 game lớn (`hanh-trinh`, `dieu-tra`, `dieu-hanh`, `dau-tri`) và 8 trò nhỏ |
+| `khung/*.html` | 5 game lớn (`hanh-trinh`, `dieu-tra`, `dieu-hanh`, `dau-tri`, `duong-dai`) và 8 trò nhỏ |
 | `mau/*/du-lieu.json` | Nội dung mẫu của từng game |
 | `mau/dieu-hanh/giao-dien.css` | Mẫu giao diện riêng: màu, font, kiểu khối |
-| `dong-goi.py` | Kiểm tra nội dung rồi ghép thành một file `game.html` |
+| `dong-goi.py` | Kiểm tra nội dung (với `duong-dai` còn tự chơi thử hàng nghìn ván để bắt game lệch) rồi ghép thành một file `game.html` |
 | `anh.py` | Liệt kê ảnh cần tạo, rồi gắn ảnh vào đúng chỗ |
 
 ## Dùng
