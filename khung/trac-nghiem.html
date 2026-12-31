@@ -89,7 +89,7 @@ button:focus-visible{outline:3px solid var(--nhan);outline-offset:2px}
 /* MÀN MỞ ĐẦU, MÀN KẾT, THANH ĐẦU TRANG VÀ BỐ CỤC MÀN HÌNH TO (từ 1000px) */
 h1,h2,.mai,.kq,.ten_chang{font-family:var(--phong-tieu-de)}
 .hieu_ img{display:block;max-height:44px;max-width:190px;object-fit:contain}.hieu_ b{font:800 18px/1.2 var(--phong-tieu-de)}
-.trang_{padding:0;overflow:hidden}.bia_{position:relative;min-height:190px;background:var(--chinh);color:#fff;overflow:hidden}.bia_>svg,.bia_>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trang_{padding:0;overflow:hidden;overflow:clip;align-self:flex-start}.bia_{position:relative;min-height:190px;background:var(--chinh);color:#fff;overflow:hidden}.bia_>svg,.bia_>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bia_ .hieu_{position:absolute;left:16px;top:16px;z-index:1;background:var(--tam);color:var(--chu-tam);border-radius:calc(var(--bo)*.6);padding:9px 14px}
 .ds div,.luat,.gap_{color:var(--muc)}.nd_{padding:24px 22px}.nd_>p{margin-top:12px}.trang_ h1{color:var(--muc)}
 /* có ảnh mở đầu: ảnh phủ kín, chữ nằm trên mảng màu thương hiệu, logo trên thẻ riêng */
@@ -115,7 +115,7 @@ h1,h2,.mai,.kq,.ten_chang{font-family:var(--phong-tieu-de)}
 #tieng{top:10px;right:24px;color:var(--chu-tam)}body:not(:has(#dau)) #tieng{color:var(--chu-nen)}
 .man{padding:0}.trang_{width:100%;min-height:100%;margin:0;border-radius:0;box-shadow:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(460px,1fr)}
 .nd_{align-self:stretch;align-content:center;padding:36px max(44px,calc((100% - 512px)/2))}.nd_ h1{font-size:clamp(36px,3.6vw,54px);line-height:1.08}.nd_>p{font-size:17px}.nd_>.nho{font-size:14px;text-align:left}.bia_ .hieu_{left:28px;top:28px}.bia_ .hieu_ img{max-height:60px;max-width:260px}
-.phu_{position:relative;grid-template-columns:1fr;height:100%;overflow:auto}.phu_ .bia_{position:absolute;inset:0;min-height:0}.phu_ .nd_{position:relative;z-index:1;width:min(540px,46vw);margin:auto auto auto max(40px,5vw);padding:30px 34px;border-radius:var(--bo);box-shadow:0 18px 60px rgba(0,0,0,.3)}.phu_ .nd_ h1{font-size:clamp(34px,3.4vw,50px)}.phu_:has(.hieu_) .nd_{margin-top:132px;margin-bottom:28px}.phu_ .hieu_{left:max(40px,5vw);top:24px;padding:12px 18px}.phu_ .bia_ .hieu_ img{max-height:68px}
+.phu_{position:relative;grid-template-columns:1fr}.phu_ .bia_{position:absolute;inset:0;min-height:0}.phu_ .nd_{position:relative;z-index:1;width:min(540px,46vw);margin:auto auto auto max(40px,5vw);padding:30px 34px;border-radius:var(--bo);box-shadow:0 18px 60px rgba(0,0,0,.3)}.phu_ .nd_ h1{font-size:clamp(34px,3.4vw,50px)}.phu_:has(.hieu_) .nd_{margin-top:132px;margin-bottom:28px}.phu_ .hieu_{left:max(40px,5vw);top:24px;padding:12px 18px}.phu_ .bia_ .hieu_ img{max-height:68px}
 @media(max-height:820px){.phu_ .nd_{padding:20px 28px}.phu_ .nd_ h1{font-size:34px}.phu_ .nd_>p{font-size:16px;margin-top:8px}.phu_:has(.hieu_) .nd_{margin-top:104px;margin-bottom:16px}.phu_ .hieu_{top:14px;padding:9px 16px}.phu_ .bia_ .hieu_ img{max-height:58px}}
 .cs>div{background:var(--giay);color:var(--muc);border-radius:var(--bo);box-shadow:var(--bong);padding:10px 14px}
 .ketman_ .bia_{position:sticky;top:0;height:100vh}
